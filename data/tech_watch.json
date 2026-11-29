@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-11-28",
-  "note": "The Analytics connector returned an empty account summary again on 28 Nov 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-11-29",
+  "note": "The Analytics connector returned an empty account summary again on 29 Nov 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -191,6 +191,12 @@
   }
  ],
  "daily_log": [
+  {
+   "date": "2026-11-29",
+   "what": "Site Market Brief refresh - second weekend carry, no trading session",
+   "detail": "Calendar gate: trading_day.py exit 3 (Sunday 29 November 2026 - weekend). No close was set today, so the page carries Friday 27 November 2026's close and labels it as such: Nifty 50 25,607.20 (-277.30, -1.07%), Sensex 83,339.26 (-989.33, -1.17%), USD/INR 92.98, IBJA 24K gold 1,25,316 per 10 g (AM), silver 1,53,275 per kg (AM). All five re-verified on 29 Nov against two independent sources carrying the 27 Nov session date: NSE's own end-of-day index file (ind_close_all_27112026.csv) plus The Hindu BusinessLine, Capital Market and Upstox for the two closes; PTI via The Hindu and The Hindu BusinessLine plus HDFC Sky's 28 Nov weekly wrap and Brickwork Ratings for the rupee (Reuters has 92.99, a one-paisa spread, stated on the page); ETV Bharat and Zee News, with Prabhat Khabar agreeing, for the IBJA AM gold and silver levels. One payload rebuilt 48 snapshot-bearing pages, the homepage lead and glance table, the markets heading, brief, movers, bullion, key points and sources, the news snapshot block, data/market.json and the feed entry, all in one pass. The re-verification date in the brief, the key fact and the sources block moved from Saturday 28 to Sunday 29 November 2026; no level changed, and nothing is presented as a Sunday price. site_check.py PASS: 5 quotes, 23 news cards, no dated string older than the session, feed agrees. Sitemap lastmod left at the session date 2026-11-27 by design and resubmitted.",
+   "seo": "GSC pulled for the 28 days to 27 Nov (window 2026-11-01 to 2026-11-27, identical to the 28 Nov pull because Search Console lags 2-3 days): 9 queries, 48 impressions, 0 clicks, position 46.5, no striking-distance query (ninth flat week). Sitemap resubmitted (success; 45 URLs, 0 errors, 0 warnings). Two priority pages inspected: what-is-ipo NEUTRAL (crawled 17 Nov, not indexed, seventh pull unchanged), xirr-vs-cagr PASS. GA4 connector returned an empty account summary again - still no property, sessions not measurable."
+  },
   {
    "date": "2026-11-28",
    "what": "Site Market Brief refresh - weekend carry, no trading session",
