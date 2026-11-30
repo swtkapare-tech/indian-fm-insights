@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-11-29",
-  "note": "The Analytics connector returned an empty account summary again on 29 Nov 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-11-30",
+  "note": "The Analytics connector returned an empty account summary again on 30 Nov 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -116,6 +116,13 @@
    "root_cause": "The D12 fix was applied to the paragraphs and the news card and the headline was checked by eye, not by the checker; site_check.py asserts levels and dates, never the direction words around a level.",
    "fix": "Headline now reads 'as the rupee strengthens below 93 to the dollar', which is unambiguous against a level of 92.67. Both the homepage h1 and the markets h1 come from the same payload field, so they cannot diverge.",
    "status": "fixed - the missing guard is a checker assertion that flags a direction word contradicted by the level next to it"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "D-1130a",
+   "what": "Search Console reports /articles/what-is-ipo.html as 'Crawled - currently not indexed' (verdict NEUTRAL, crawled 17 Nov 2026, robots ALLOWED) - and it is the site's single biggest impression earner, 20 impressions at position 52.4 in the 2-29 Nov window. The page is served and crawlable but not in the index.",
+   "status": "open",
+   "next": "Review the page for thin or duplicated content against the other IPO lesson pages, add internal links from what-is-share / what-is-demat-account, and request indexing again after the next content edit. Do not request indexing repeatedly before the page changes."
   }
  ],
  "open_items": [
@@ -220,6 +227,16 @@
    "what": "Site Market Brief refresh - full trading session",
    "detail": "Calendar gate exit 0. Nifty 50 25,819.25, Sensex 83,938.28, USD/INR 92.23, IBJA 24K gold 1,21,310, silver 1,43,522, each from two independent 25 Nov sources. Three 25 Nov news cards added (20 -> 23). site_check.py PASS.",
    "seo": "GSC pulled for 28 days to 24 Nov: 9 queries, 48 impressions, 0 clicks, position 46.5, no striking-distance query. Sitemap resubmitted (success). Three priority pages inspected: what-is-ipo NEUTRAL (crawled, not indexed), xirr-vs-cagr PASS, why-gold-prices-move PASS. GA4 still no property."
+  }
+ ],
+ "site_brief_log": [
+  {
+   "date": "2026-11-30",
+   "session": "2026-11-30",
+   "gate": "trading_day.py exit 0 - Monday, a trading day",
+   "figures": "Nifty 50 26,150.55 / Sensex 85,021.02 / USD-INR 92.35 / gold 24K 1,25,292 per 10 g / silver 999 1,53,850 per kg",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml",
+   "note": "IBJA's own daily PDF carried the previous session's figures in its AM column while its live rates page and three independent mirrors gave 1,25,292 / 1,53,850; the majority figure was published and the discrepancy is recorded on the page's Sources panel."
   }
  ]
 }

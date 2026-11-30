@@ -1,112 +1,131 @@
 {
- "week_ending": "2026-11-27",
+ "week_ending": "2026-11-29",
  "property": "https://indianfminsights.site/",
- "window": "2026-11-01 to 2026-11-27",
- "pulled": "2026-11-29T16:30:00+05:30",
- "first_rows_date": "2026-11-03",
+ "window": "2026-11-02 to 2026-11-29",
+ "pulled": "2026-11-30T16:30:00+05:30",
+ "source": "Google Search Console, searchAnalytics by query and by page, search_type web",
  "striking_distance": [],
+ "striking_distance_note": "No query sits in the 5-20 band this week: every query with impressions is at position 36 or worse. The nearest page to the band is /articles/xirr-vs-cagr.html at position 21.8 on 12 impressions, which is the page to watch next week.",
  "page_striking_distance": [
   {
    "page": "https://indianfminsights.site/articles/why-gold-prices-move.html",
    "impressions": 2,
    "position": 4.5,
    "band": "page 1 - top of the results",
-   "note": "Two impressions at position 4.5, unchanged for a fifth week. Still the strongest position of any article page, and still a lead on tiny numbers rather than a trend."
+   "note": "Two impressions at position 4.5, unchanged for a sixth week. The strongest position of any article page, on tiny numbers - a lead, not a trend."
+  },
+  {
+   "page": "https://indianfminsights.site/articles/xirr-vs-cagr.html",
+   "impressions": 12,
+   "position": 21.8,
+   "band": "page 2-5 - visible but far from page 1",
+   "note": "Closest page to the striking-distance band and the clearest candidate for an internal link and a title rewrite."
   }
  ],
  "queries": [
   {
    "query": "ipo in share market",
    "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 39.0,
+   "impressions": 3,
+   "ctr": 0.0,
+   "position": 36.67,
    "band": "page 2-5 - visible but far from page 1"
   },
   {
-   "query": "monthly sip meaning",
+   "query": "what is ipo in india",
    "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 81.0,
+   "impressions": 9,
+   "ctr": 0.0,
+   "position": 46.56,
+   "band": "page 2-5 - visible but far from page 1"
+  },
+  {
+   "query": "public issue of shares",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0.0,
+   "position": 66.25,
+   "band": "far - beyond position 50"
+  },
+  {
+   "query": "what is ipo in share market",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0.0,
+   "position": 57.0,
+   "band": "far - beyond position 50"
+  },
+  {
+   "query": "xirr vs cagr",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0.0,
+   "position": 76.0,
    "band": "far - beyond position 50"
   },
   {
    "query": "monthly sip means",
    "clicks": 0,
    "impressions": 2,
-   "ctr": 0,
+   "ctr": 0.0,
    "position": 74.5,
-   "band": "far - beyond position 50"
-  },
-  {
-   "query": "public issue of shares",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 67.0,
    "band": "far - beyond position 50"
   },
   {
    "query": "what is ipo",
    "clicks": 0,
    "impressions": 1,
-   "ctr": 0,
+   "ctr": 0.0,
    "position": 83.0,
    "band": "far - beyond position 50"
   },
   {
-   "query": "what is ipo in india",
+   "query": "monthly sip meaning",
    "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 46.6,
-   "band": "page 2-5 - visible but far from page 1"
-  },
-  {
-   "query": "what is ipo in share market",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 57.0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 81.0,
    "band": "far - beyond position 50"
   },
   {
    "query": "what is xirr and cagr",
    "clicks": 0,
    "impressions": 1,
-   "ctr": 0,
+   "ctr": 0.0,
    "position": 75.0,
-   "band": "far - beyond position 50"
-  },
-  {
-   "query": "xirr vs cagr",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 80.0,
    "band": "far - beyond position 50"
   }
  ],
  "pages": [
   {
+   "page": "https://indianfminsights.site/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 1.0,
+   "band": "page 1 - top of the results"
+  },
+  {
    "page": "https://indianfminsights.site/articles/what-is-ipo.html",
    "clicks": 0,
-   "impressions": 25,
-   "position": 54.6,
+   "impressions": 20,
+   "ctr": 0.0,
+   "position": 52.4,
    "band": "far - beyond position 50"
   },
   {
    "page": "https://indianfminsights.site/articles/xirr-vs-cagr.html",
    "clicks": 0,
-   "impressions": 13,
-   "position": 26.8,
+   "impressions": 12,
+   "ctr": 0.0,
+   "position": 21.8,
    "band": "page 2-5 - visible but far from page 1"
   },
   {
    "page": "https://indianfminsights.site/articles/what-is-sip.html",
    "clicks": 0,
    "impressions": 6,
+   "ctr": 0.0,
    "position": 57.0,
    "band": "far - beyond position 50"
   },
@@ -114,6 +133,7 @@
    "page": "https://indianfminsights.site/articles/market-falls-sip.html",
    "clicks": 0,
    "impressions": 3,
+   "ctr": 0.0,
    "position": 57.3,
    "band": "far - beyond position 50"
   },
@@ -121,24 +141,16 @@
    "page": "https://indianfminsights.site/articles/why-gold-prices-move.html",
    "clicks": 0,
    "impressions": 2,
+   "ctr": 0.0,
    "position": 4.5,
-   "band": "page 1 - top of the results"
-  },
-  {
-   "page": "https://indianfminsights.site/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1.0,
    "band": "page 1 - top of the results"
   }
  ],
  "totals": {
-  "impressions_sum_of_returned_query_rows": 48,
+  "impressions_sum_of_returned_query_rows": 26,
+  "impressions_sum_of_returned_page_rows": 44,
   "clicks": 0,
-  "queries_returned": 9,
-  "pages_with_impressions": 6,
-  "note": "48 impressions and 0 clicks across 9 query rows and 6 pages for the window, unchanged from the 25-28 Nov pulls. No query sits in the striking-distance band (position 5-20): the closest is 'ipo in share market' at position 39. Query rows exclude anonymised queries and need not sum to the property total."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with them; both sums are shown separately. Clicks are zero across the whole property."
  },
- "ga4": "no property - the Analytics connector returned an empty account summary again on 29 Nov 2026 (no account, no property); sessions not measurable and never estimated",
- "action": "Pulled 29 Nov 2026 at 16:30 IST for the 28 days to 27 Nov 2026 (Search Console data lags 2-3 days, so the window is unchanged from the weekend pull and the rows are identical). No striking-distance query to file: the strongest query, 'ipo in share market', sits at position 39 with 4 impressions. Sitemap resubmitted the same run (success: true; 45 URLs submitted, 0 errors, 0 warnings, last downloaded by Google 28 Nov 2026). Priority lesson pages inspected sparingly, two only: what-is-ipo.html is still NEUTRAL, 'Crawled - currently not indexed', last crawl 17 Nov 2026 11:52 UTC, unchanged for a seventh pull; xirr-vs-cagr.html is PASS, 'Submitted and indexed' (last crawl 31 Oct 2026 11:44 UTC) with breadcrumb rich results detected. GA4 still returns no account and no property."
+ "changes_vs_previous_week": "First week in which a page other than the gold article carries real volume: /articles/what-is-ipo.html took 20 impressions at position 52.4. Search Console reports that page as 'Crawled - currently not indexed', so its impressions are being earned without an indexable page behind them - the defect logged in tech_watch.json today."
 }
