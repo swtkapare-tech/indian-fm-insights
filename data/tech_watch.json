@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-11-30",
-  "note": "The Analytics connector returned an empty account summary again on 30 Nov 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-01",
+  "note": "The Analytics connector returned an empty account summary again on 1 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -227,6 +227,12 @@
    "what": "Site Market Brief refresh - full trading session",
    "detail": "Calendar gate exit 0. Nifty 50 25,819.25, Sensex 83,938.28, USD/INR 92.23, IBJA 24K gold 1,21,310, silver 1,43,522, each from two independent 25 Nov sources. Three 25 Nov news cards added (20 -> 23). site_check.py PASS.",
    "seo": "GSC pulled for 28 days to 24 Nov: 9 queries, 48 impressions, 0 clicks, position 46.5, no striking-distance query. Sitemap resubmitted (success). Three priority pages inspected: what-is-ipo NEUTRAL (crawled, not indexed), xirr-vs-cagr PASS, why-gold-prices-move PASS. GA4 still no property."
+  },
+  {
+   "date": "2026-12-01",
+   "what": "Site Market Brief refresh - full trading session",
+   "detail": "Calendar gate exit 0 (Tuesday 1 December 2026). Nifty 50 25,893.25 (-257.30, -0.98%), Sensex 84,483.08 (-537.94, -0.63%), USD/INR 92.50 (+0.20), IBJA 24K gold 1,24,006 per 10 g (AM), silver 1,50,616 per kg (AM), each from two independent 1 Dec sources. All 46 snapshot-bearing pages rebuilt from one payload, so no page carries a stale level; markets.html provenance text is the only place the 30 Nov levels still appear, and only as previous close and as the bullion comparison baseline.",
+   "seo": "GSC pulled for the 28 days to 30 Nov: 8 queries, 20 query impressions, 0 clicks; 6 pages, 38 page impressions. No striking-distance QUERY for a tenth week, but the band opened at page level - xirr-vs-cagr moved from 21.8 to 11.2. Sitemap resubmitted (success, 45 URLs, 0 errors, 0 warnings). Three priority pages inspected: xirr-vs-cagr PASS (indexed), what-is-ipo NEUTRAL (crawled 17 Nov, not indexed, eighth pull unchanged), what-is-sip NEUTRAL (crawled 15 Nov, not indexed). GA4 still no property."
   }
  ],
  "site_brief_log": [
@@ -237,6 +243,14 @@
    "figures": "Nifty 50 26,150.55 / Sensex 85,021.02 / USD-INR 92.35 / gold 24K 1,25,292 per 10 g / silver 999 1,53,850 per kg",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml",
    "note": "IBJA's own daily PDF carried the previous session's figures in its AM column while its live rates page and three independent mirrors gave 1,25,292 / 1,53,850; the majority figure was published and the discrepancy is recorded on the page's Sources panel."
+  },
+  {
+   "date": "2026-12-01",
+   "session": "2026-12-01",
+   "gate": "trading_day.py exit 0 - Tuesday, a trading day",
+   "figures": "Nifty 50 25,893.25 / Sensex 84,483.08 / USD-INR 92.50 / gold 24K 1,24,006 per 10 g / silver 999 1,50,616 per kg",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml + the inline snapshot JSON on all 46 snapshot-bearing pages",
+   "note": "First session of December, the day after November's record month. The rupee needed a judgement call: Reuters and CNBC-TV18 both close it at 92.50 while PTI's provisional series says 92.40 unchanged, so the level two independent sources agree on (92.50) was published and the PTI spread is recorded in the Sources panel rather than averaged. Gold and silver are IBJA's AM benchmark; a PM-to-AM comparison would have shown a smaller fall, so AM-to-AM is used and the 30 Nov PM fixing is quoted for transparency."
   }
  ]
 }
