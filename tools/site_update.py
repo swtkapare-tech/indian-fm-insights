@@ -285,7 +285,8 @@ def render_news_snapshot(p):
          _delta(q, "nifty")[0] + " pts (" + _pct_txt(q, "nifty") + ") &middot; close " + stub,
          _pct(q, "nifty")[1]),
         ("USD / INR", "&#8377;" + _num(q, "usdinr"),
-         _delta(q, "usdinr")[0] + " (" + _pct_txt(q, "usdinr") + ") &middot; " + stub + " close (PTI, Reuters)",
+         _delta(q, "usdinr")[0] + " (" + _pct_txt(q, "usdinr") + ") &middot; " + stub + " close ("
+         + _esc(p.get("fx_src") or "PTI, Reuters") + ")",
          "up" if (_delta(q, "usdinr")[0] or "+").startswith("-") else "down"),
         ("Gold 24K (10g)", _num(q, "gold", money=True),
          _delta(q, "gold", money=True)[0] + " (" + _pct_txt(q, "gold") + ") &middot; IBJA " + stub + " AM benchmark",

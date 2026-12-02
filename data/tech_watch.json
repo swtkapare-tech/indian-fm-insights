@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-01",
-  "note": "The Analytics connector returned an empty account summary again on 1 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-02",
+  "note": "The Analytics connector returned an empty account summary again on 2 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -145,9 +145,18 @@
    "item": "No page of the site carries the ARN-366695 / NSE AP-2069591891 disclosure block that the social captions carry.",
    "why_it_matters": "The footer says 'Educational only - not investment advice', but the MFD registration line that AMFI's master circular expects in all communication is absent from the website itself.",
    "owner": "needs Swati's decision - it is a compliance line, not a data fix, and a run must not invent a registration number"
+  },
+  {
+   "item": "The bullion change is measured from IBJA's previous PM fixing, while the two sessions' AM fixings are what this page publishes.",
+   "why_it_matters": "On 2 Dec the two baselines diverged sharply (-1,275 on IBJA's PM baseline against -10 AM-to-AM), so the card's change does not reconcile with the level the previous page carried unless the reader opens the Sources panel.",
+   "owner": "a method decision for Swati - either publish both sessions' PM fixings as the level, or keep AM levels and show the AM-to-AM change"
   }
  ],
  "improvements": [
+  {
+   "date": "2026-12-02",
+   "what": "news.html's snapshot table hard-coded the rupee attribution as '(PTI, Reuters)' inside render_news_snapshot. On 2 Dec Reuters was not one of the two sources used for the close (PTI and Twelve Data were), so the page would have credited a source it had not checked. The attribution is now a payload field (fx_src, defaulting to the old string) so every run names the sources it actually used."
+  },
   {
    "date": "2026-11-15",
    "what": "Sunday carry refreshed across all 46 snapshot-bearing pages: the weekend sentence now reads 'Markets are closed today, Sunday 15 November 2026' everywhere instead of Saturday 14 November, and the snapshot build stamp moved to 15 Nov 16:30 IST. The five levels are unchanged because the last session is still Friday 13 November 2026, and all five were re-verified from two same-dated sources before the carry (NSE close file + Moneycontrol/Hindu BusinessLine; BSE via PTI + Moneycontrol; Reuters + ECB reference rate; IBJA PM + Rozbhav/TrendRipperX/Niharika Times). site_check.py PASS; sitemap lastmod deliberately left at the session date 2026-11-13 so the site never claims a fresher session than it has."
@@ -251,6 +260,14 @@
    "figures": "Nifty 50 25,893.25 / Sensex 84,483.08 / USD-INR 92.50 / gold 24K 1,24,006 per 10 g / silver 999 1,50,616 per kg",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml + the inline snapshot JSON on all 46 snapshot-bearing pages",
    "note": "First session of December, the day after November's record month. The rupee needed a judgement call: Reuters and CNBC-TV18 both close it at 92.50 while PTI's provisional series says 92.40 unchanged, so the level two independent sources agree on (92.50) was published and the PTI spread is recorded in the Sources panel rather than averaged. Gold and silver are IBJA's AM benchmark; a PM-to-AM comparison would have shown a smaller fall, so AM-to-AM is used and the 30 Nov PM fixing is quoted for transparency."
+  },
+  {
+   "date": "2026-12-02",
+   "session": "2026-12-02",
+   "gate": "trading_day.py exit 0 - Wednesday, a trading day",
+   "figures": "Nifty 50 25,670.00 / Sensex 83,630.69 / USD-INR 92.97 / gold 24K 1,23,996 per 10 g / silver 999 1,50,271 per kg",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all 46 snapshot-bearing pages), data/seo-weekly.json, data/tech_watch.json, tools/site_update.py",
+   "note": "Rupee: PTI 92.97 and Twelve Data 92.9731 agree; Moneycontrol, ET Forex and HDFC Sky carry 92.98, one paisa higher - 92.97 published, spread recorded. Bullion: Bhavflow's IBJA table and rozbhav's IBJA card both give 1,23,996 / 1,50,271; one IBJA mirror (Haribhoomi) repeated the previous session's figures. Baseline note: the published gold and silver change is IBJA's own, measured from the previous session's PM fixing (1,25,271 / 1,53,350); on a like-for-like AM-to-AM basis against 1,24,006 / 1,50,616 the move is only -10 / -345, because bullion rallied through the previous afternoon. Both readings are on the page's Sources panel."
   }
  ]
 }

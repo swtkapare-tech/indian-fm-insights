@@ -1,8 +1,8 @@
 {
- "week_ending": "2026-11-30",
+ "week_ending": "2026-12-01",
  "property": "https://indianfminsights.site/",
- "window": "2026-11-03 to 2026-11-30",
- "pulled": "2026-12-01T16:30:00+05:30",
+ "window": "2026-11-04 to 2026-12-01",
+ "pulled": "2026-12-02T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query and by page, search_type web, data_state final",
  "totals": {
   "query_rows": 8,
@@ -10,10 +10,10 @@
   "page_rows": 6,
   "page_impressions": 38,
   "clicks": 0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with them; both sums are shown separately. Clicks are zero across the whole property."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with them; both sums are shown separately. Clicks are zero across the whole property for a ninth consecutive week. The window is one day longer than last week's and the totals are unchanged to the impression, so the property is flat, not falling."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY sits in the 5-20 band for a tenth consecutive week: every query with impressions is at position 45 or worse. The band did open at PAGE level - /articles/xirr-vs-cagr.html moved from position 21.8 to 11.2 and is now the first page in striking distance; it is the week's one item to act on.",
+ "striking_distance_note": "No QUERY sits in the 5-20 band for an eleventh consecutive week: the best query position is 45.7 ('what is ipo in india', 7 impressions). At PAGE level the band still holds one page - /articles/xirr-vs-cagr.html at 11.2 on 10 impressions - and /articles/why-gold-prices-move.html is now the site's strongest ranking at position 4.5 on 2 impressions, which is page 1 rather than striking distance but the clearest thing to defend.",
  "page_striking_distance": [
   {
    "page": "https://indianfminsights.site/articles/xirr-vs-cagr.html",
@@ -38,7 +38,7 @@
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
-   "position": 66.25,
+   "position": 66.2,
    "band": "far - beyond position 50"
   },
   {
@@ -120,7 +120,7 @@
    "clicks": 0,
    "impressions": 3,
    "ctr": 0,
-   "position": 57.33,
+   "position": 57.3,
    "band": "far - beyond position 50"
   },
   {
@@ -142,14 +142,13 @@
  ],
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-01",
-  "note": "The Analytics connector returned an empty account summary again (no account, no property). Sessions are not measurable and are never estimated."
+  "checked": "2026-12-02",
+  "note": "The Analytics connector returned an empty account summary again on 2 Dec 2026 - no account, no property. Sessions stay unmeasurable and are never estimated."
  },
  "actions": [
-  "Sitemap https://indianfminsights.site/sitemap.xml resubmitted 2026-12-01 16:43 IST: success, 45 URLs submitted, 0 errors, 0 warnings.",
-  "Inspected /articles/xirr-vs-cagr.html - PASS, submitted and indexed, canonical self, robots allowed, last crawled 31 Oct 2026.",
-  "Inspected /articles/what-is-ipo.html - NEUTRAL, 'Crawled - currently not indexed', last crawled 17 Nov 2026 (unchanged for an eighth pull); still the site's biggest impression source (16) and its weakest position (55.3).",
-  "Inspected /articles/what-is-sip.html - NEUTRAL, 'Crawled - currently not indexed', last crawled 15 Nov 2026.",
+  "Submitted https://indianfminsights.site/sitemap.xml again on 2 Dec 2026; Search Console still reports 45 URLs submitted, 0 errors, 0 warnings.",
+  "Inspected /articles/why-gold-prices-move.html - PASS, submitted and indexed, canonical self, robots allowed, last crawled 31 Oct 2026. It is the site's only page-1 position (4.5) on 2 impressions and has not been re-crawled in a month, so it is the page to link to from the brief on any gold-led day.",
+  "Inspected /articles/xirr-vs-cagr.html - PASS, submitted and indexed, canonical self, robots allowed, last crawled 31 Oct 2026; still the only page in the 5-20 band at 11.2.",
   "GA4 not available - no account and no property returned, so no session or source read is possible this week."
  ]
 }
