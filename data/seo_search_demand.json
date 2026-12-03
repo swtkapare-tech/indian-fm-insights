@@ -1,19 +1,19 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-03",
-  "end": "2026-11-30",
+  "start": "2026-11-05",
+  "end": "2026-12-02",
   "days": 28
  },
- "pulled": "2026-12-01T16:30:00+05:30",
+ "pulled": "2026-12-03T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query and by page",
  "totals": {
-  "query_rows": 8,
-  "query_impressions": 20,
+  "query_rows": 7,
+  "query_impressions": 17,
   "page_rows": 6,
-  "page_impressions": 38,
+  "page_impressions": 34,
   "clicks": 0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with them; both sums are shown separately. Clicks are zero across the whole property."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with them; both sums are shown separately, and the property total is 32 impressions at an average position of 41.28. Clicks are zero across the whole property."
  },
  "striking_distance_5_to_20": [],
  "any_impression": [
@@ -28,17 +28,17 @@
   {
    "query": "public issue of shares",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 66.25,
+   "position": 66.33,
    "band": "far - beyond position 50"
   },
   {
    "query": "what is ipo in share market",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 57,
+   "position": 63.0,
    "band": "far - beyond position 50"
   },
   {
@@ -54,23 +54,15 @@
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 46,
+   "position": 46.0,
    "band": "page 2-5 - visible but far from page 1"
-  },
-  {
-   "query": "xirr vs cagr",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 78,
-   "band": "far - beyond position 50"
   },
   {
    "query": "monthly sip meaning",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 81,
+   "position": 81.0,
    "band": "far - beyond position 50"
   },
   {
@@ -78,20 +70,11 @@
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 83,
+   "position": 83.0,
    "band": "far - beyond position 50"
   }
  ],
- "page_striking_distance": [
-  {
-   "page": "https://indianfminsights.site/articles/xirr-vs-cagr.html",
-   "clicks": 0,
-   "impressions": 10,
-   "ctr": 0,
-   "position": 11.2,
-   "band": "page 2 - striking distance"
-  }
- ],
+ "page_striking_distance": [],
  "fallback_used": "None needed - Search Console returned 8 query rows, so the keyword bank and the objection bank were not consulted for demand.",
- "read": "Demand is still small and concentrated: IPO and SIP explainer phrases plus 'xirr vs cagr' carry every impression, and the site's own brand query does not appear yet. The one movement that matters is /articles/xirr-vs-cagr.html at position 11.2, which is the page a title rewrite or an internal link from the calculators could push onto page 1."
+ "read": "No QUERY sits in the 5-20 band for a twelfth consecutive week: the best query position is 45.7 ('what is ipo in india', 7 impressions). The PAGE-level band is empty for the first time - /articles/xirr-vs-cagr.html moved from 11.2 on 10 impressions to 3.8 on 9 impressions, so it is now a page-1 ranking rather than a striking-distance one, and /articles/why-gold-prices-move.html holds position 3.0. The list is filed empty because nothing sits in the band; the pages to defend are those two, and the page to fix is still /articles/what-is-ipo.html at 55.3 on 14 impressions, the site's largest single impression earner."
 }

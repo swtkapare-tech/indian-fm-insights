@@ -127,6 +127,7 @@ def render_index_lead(p):
     q = p.get("quotes") or {}
     npct, ndir = _pct(q, "nifty")
     spct, sdir = _pct(q, "sensex")
+    fx = _num(q, "usdinr") if (q.get("usdinr") or {}).get("value") is not None else "not published today"
     return (
         '<span class="ifm-tag">Market brief \u00b7 %s</span>\n'
         '      <h1>%s</h1>\n'
@@ -139,16 +140,30 @@ def render_index_lead(p):
         '      <p style="margin:18px 0 0"><a class="btn primary" href="markets.html">'
         'Read the full market brief <span class="arr">\u2192</span></a></p>'
         % (_esc(p.get("date_short")), _esc(b.get("headline")), _esc(b.get("dek")),
-           _num(q, "nifty"), ndir, npct, _num(q, "sensex"), sdir, spct, _num(q, "usdinr"))
+           _num(q, "nifty"), ndir, npct, _num(q, "sensex"), sdir, spct, fx)
     )
+
+
+def _fx_cell(q):
+    """A withheld quote must read as withheld.
+
+    3 Dec 2026: the rupee failed the two-source rule (PTI's provisional close
+    92.97 was not matched by an independent reading of the same session), so it
+    was dropped from the payload. A bare em dash would read as a missing tick or
+    a zero; the page says what happened instead.
+    """
+    if (q.get("usdinr") or {}).get("value") is not None:
+        return _num(q, "usdinr"), _delta(q, "usdinr")
+    return "not published", ("\u2014", "flat")
 
 
 def render_index_glance(p):
     q = p.get("quotes") or {}
+    fx_lvl, fx_ch = _fx_cell(q)
     rows = [
         ("Nifty 50", _num(q, "nifty"), _pct(q, "nifty")),
         ("Sensex", _num(q, "sensex"), _pct(q, "sensex")),
-        ("USD / INR", _num(q, "usdinr"), _delta(q, "usdinr")),
+        ("USD / INR", fx_lvl, fx_ch),
         ("Gold 24K (10 g)", _num(q, "gold", money=True), _delta(q, "gold", money=True)),
         ("Silver (1 kg)", _num(q, "silver", money=True), _delta(q, "silver", money=True)),
     ]
@@ -233,6 +248,8 @@ def render_cards(p):
         lvl = _num(q, key, money=money)
         pct, d = _pct(q, key)
         delta, _ = _delta(q, key, money=money)
+        if (q.get(key) or {}).get("value") is None:
+            lvl, pct, delta, d = "not published", "", "\u2014", "flat"
         out.append(
             '<div class="ifm-idx %s" data-id="%s" role="listitem">'
             '<div class="hd"><span class="nm">%s</span>'
@@ -284,10 +301,6 @@ def render_news_snapshot(p):
         ("Nifty 50 (NSE)", _num(q, "nifty"),
          _delta(q, "nifty")[0] + " pts (" + _pct_txt(q, "nifty") + ") &middot; close " + stub,
          _pct(q, "nifty")[1]),
-        ("USD / INR", "&#8377;" + _num(q, "usdinr"),
-         _delta(q, "usdinr")[0] + " (" + _pct_txt(q, "usdinr") + ") &middot; " + stub + " close ("
-         + _esc(p.get("fx_src") or "PTI, Reuters") + ")",
-         "up" if (_delta(q, "usdinr")[0] or "+").startswith("-") else "down"),
         ("Gold 24K (10g)", _num(q, "gold", money=True),
          _delta(q, "gold", money=True)[0] + " (" + _pct_txt(q, "gold") + ") &middot; IBJA " + stub + " AM benchmark",
          _pct(q, "gold")[1]),
@@ -295,20 +308,29 @@ def render_news_snapshot(p):
          _delta(q, "silver", money=True)[0] + " (" + _pct_txt(q, "silver") + ") &middot; IBJA " + stub + " AM benchmark",
          _pct(q, "silver")[1]),
     ]
+    if (q.get("usdinr") or {}).get("value") is not None:
+        rows.insert(2, ("USD / INR", "&#8377;" + _num(q, "usdinr"),
+                        _delta(q, "usdinr")[0] + " (" + _pct_txt(q, "usdinr") + ") &middot; " + stub
+                        + " close (" + _esc(p.get("fx_src") or "PTI, Reuters") + ")",
+                        "up" if (_delta(q, "usdinr")[0] or "+").startswith("-") else "down"))
     body = "".join(
         '<tr><td>%s</td><td class="num">%s</td><td class="num %s">%s</td></tr>' % (n, lvl, d, ch)
         for n, lvl, ch, d in rows)
     s_ch, n_ch = (q.get("sensex") or {}).get("change"), (q.get("nifty") or {}).get("change")
+    fx_note = ("" if (q.get("usdinr") or {}).get("value") is not None else
+               "The rupee is not published today: two independent readings of the session did not "
+               "agree, so the figure is withheld rather than estimated. ")
     note = ("The Sensex %s %s points to %s and the Nifty 50 %s %s points to %s on %s. "
-            "The rupee closed at %s per dollar and IBJA's 12:00 IST benchmark put 24K gold at %s "
+            "%s"
+            "IBJA's 12:00 IST benchmark put 24K gold at %s "
             "per 10 g and 999 silver at %s per kg. Every figure is checked against two independent "
             "sources dated the same day; the page was refreshed at 16:30 IST. This page is "
             "education, not advice."
             % ("fell" if (s_ch or 0) < 0 else "rose", _num(q, "sensex", money=False).replace("\u20b9", "") and
                ("{:,.2f}".format(abs(s_ch or 0))), _num(q, "sensex"),
                "lost" if (n_ch or 0) < 0 else "gained", "{:,.2f}".format(abs(n_ch or 0)),
-               _num(q, "nifty"), stub,
-               _num(q, "usdinr"), _num(q, "gold", money=True), _num(q, "silver", money=True)))
+               _num(q, "nifty"), stub, fx_note,
+               _num(q, "gold", money=True), _num(q, "silver", money=True)))
     return ('<h2 style="margin:0 0 10px">Market snapshot &mdash; %s close</h2>\n'
             '  <div class="tbl"><table class="data"><thead><tr><th scope="col">Market</th>'
             '<th scope="col" class="num">Level</th><th scope="col" class="num">Day change</th>'
@@ -320,10 +342,11 @@ def render_news_snapshot(p):
 def render_snapshot_card(p):
     """Sidebar 'Today at a glance' card, kept in step with the close."""
     q = p.get("quotes") or {}
+    fx_lvl, fx_ch = _fx_cell(q)
     rows = [
         ("Nifty 50", _num(q, "nifty"), _pct(q, "nifty")),
         ("Sensex", _num(q, "sensex"), _pct(q, "sensex")),
-        ("USD / INR", _num(q, "usdinr"), _delta(q, "usdinr")),
+        ("USD / INR", fx_lvl, fx_ch),
         ("Gold 24K /10g", _num(q, "gold", money=True), _delta(q, "gold", money=True)),
         ("Silver /kg", _num(q, "silver", money=True), _delta(q, "silver", money=True)),
     ]
