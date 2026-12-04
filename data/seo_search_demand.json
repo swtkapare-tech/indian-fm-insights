@@ -1,36 +1,36 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-05",
-  "end": "2026-12-02",
+  "start": "2026-11-06",
+  "end": "2026-12-04",
   "days": 28
  },
- "pulled": "2026-12-03T16:30:00+05:30",
+ "pulled": "2026-12-04T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query and by page",
  "totals": {
-  "query_rows": 7,
-  "query_impressions": 17,
+  "query_rows": 6,
+  "query_impressions": 14,
   "page_rows": 6,
-  "page_impressions": 34,
+  "page_impressions": 29,
   "clicks": 0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with them; both sums are shown separately, and the property total is 32 impressions at an average position of 41.28. Clicks are zero across the whole property."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with them; both sums are shown separately, and the property total is 27 impressions at an average position of 37.26. Clicks are zero across the whole property."
  },
  "striking_distance_5_to_20": [],
  "any_impression": [
   {
    "query": "what is ipo in india",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0,
-   "position": 45.71,
+   "position": 45.67,
    "band": "page 2-5 - visible but far from page 1"
   },
   {
    "query": "public issue of shares",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 66.33,
+   "position": 65.5,
    "band": "far - beyond position 50"
   },
   {
@@ -64,17 +64,52 @@
    "ctr": 0,
    "position": 81.0,
    "band": "far - beyond position 50"
-  },
-  {
-   "query": "what is ipo",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 83.0,
-   "band": "far - beyond position 50"
   }
  ],
- "page_striking_distance": [],
- "fallback_used": "None needed - Search Console returned 8 query rows, so the keyword bank and the objection bank were not consulted for demand.",
- "read": "No QUERY sits in the 5-20 band for a twelfth consecutive week: the best query position is 45.7 ('what is ipo in india', 7 impressions). The PAGE-level band is empty for the first time - /articles/xirr-vs-cagr.html moved from 11.2 on 10 impressions to 3.8 on 9 impressions, so it is now a page-1 ranking rather than a striking-distance one, and /articles/why-gold-prices-move.html holds position 3.0. The list is filed empty because nothing sits in the band; the pages to defend are those two, and the page to fix is still /articles/what-is-ipo.html at 55.3 on 14 impressions, the site's largest single impression earner."
+ "page_impressions": [
+  {
+   "page": "https://indianfminsights.site/articles/what-is-ipo.html",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 52.45,
+   "note": "largest single impression earner; Search Console reports 'Crawled - currently not indexed', last crawl 17 Nov 2026"
+  },
+  {
+   "page": "https://indianfminsights.site/articles/xirr-vs-cagr.html",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 3.78,
+   "note": "indexed, page 1 - defend"
+  },
+  {
+   "page": "https://indianfminsights.site/articles/what-is-sip.html",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 57.0,
+   "note": "visible but far from page 1"
+  },
+  {
+   "page": "https://indianfminsights.site/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1.0,
+   "note": "homepage"
+  },
+  {
+   "page": "https://indianfminsights.site/articles/market-falls-sip.html",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 54.0,
+   "note": ""
+  },
+  {
+   "page": "https://indianfminsights.site/articles/why-gold-prices-move.html",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3.0,
+   "note": "indexed, page 1 - defend"
+  }
+ ],
+ "filed": "2026-12-04",
+ "note": "The striking-distance list is filed EMPTY for a thirteenth consecutive week: nothing sits between position 5 and 20, at query or page level. The demand signal used for wording therefore falls back to the any-impression list above and then to the objection bank, exactly as the skill's ladder says."
 }

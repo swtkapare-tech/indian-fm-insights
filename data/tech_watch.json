@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-03",
-  "note": "The Analytics connector returned an empty account summary again on 3 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-04",
+  "note": "The Analytics connector returned an empty account summary again on 4 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -294,6 +294,21 @@
    "figures": "Nifty 50 25,648.50 / Sensex 83,367.37 / USD-INR WITHHELD / gold 24K 1,26,025 per 10 g / silver 999 1,56,609 per kg",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all snapshot-bearing pages), data/seo-weekly.json, data/seo_search_demand.json, data/tech_watch.json, tools/site_update.py",
    "note": "Rupee: the first figure this page has ever had to drop. PTI's provisional closing report puts it at 92.97 (CNBC-TV18 16:16 IST, The Week 16:13 IST) while the independent USD/INR series printed about 93.04 (DealPlexus, BotHub, TrendRipperX, The Indus Pulse), a seven-paise spread on one session - far beyond the one-paisa differences the rule has absorbed before - so it is withheld, not averaged. The FBIL reference rate (92.8649) is a different measure and was not used as a close. Bullion: ibjarates.com's own 3 Dec AM table gives 1,26,025 and 1,56,609, and Bhavflow and Rozbhav carry the identical pair; the published change is IBJA's own against the previous PM fixing (1,24,933 / 1,52,062), while the AM-to-AM move against the 1,23,996 / 1,50,271 this page carried is +2,029 / +6,338 - both readings are on the Sources panel, and the open item about which baseline to publish is now three sessions old."
+  }
+ ],
+ "entries": [
+  {
+   "date": "2026-12-04",
+   "id": "BRIEF-2026-12-04",
+   "what": "16:30 site market brief refreshed for the Friday 4 December 2026 close from one payload: Nifty 50 25,698.90 (+50.40, +0.20%), Sensex 83,796.94 (+429.57, +0.52%), Nifty Bank 64,118.75 (+1.33%), RBI/FBIL reference rate 93.0431, IBJA AM gold 1,25,242 per 10 g and silver 1,50,659 per kg.",
+   "why": "The day's driver was the RBI's 50-basis-point repo hike to 6.00%, larger than the 25 bps expected; banks and IT led, auto and realty fell.",
+   "notes": [
+    "The rupee is published again, but as the RBI/FBIL reference rate rather than a spot close: PTI's provisional 93.00 and Reuters' 92.97 did not agree, so the official rate - carried digit for digit by rbi.org.in and NSE's reference-rate table for the same date - is used instead of an average or an estimate.",
+    "The IBJA PDF dated 04-12-2026 still carries the 3 Dec AM/PM pair, so the 4 Dec AM benchmark was taken from two independent mirrors of ibjarates.com (RozBhav and Bhavflow, both fetched 1:00 pm IST) that agree on 1,25,242 and 1,50,659.",
+    "Search Console: sitemap resubmitted; /articles/what-is-ipo.html is still 'Crawled - currently not indexed' (last crawl 17 Nov 2026) - an indexing problem, not a wording one. /articles/xirr-vs-cagr.html indexed with a PASS breadcrumb result.",
+    "Google Analytics still returns no account and no property, so no session figure exists and none is estimated."
+   ],
+   "status": "done, tools/site_check.py PASS with 5 quotes"
   }
  ]
 }
