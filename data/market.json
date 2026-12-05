@@ -1,13 +1,13 @@
 {
   "as_of": "2026-12-04T15:30:00+05:30",
-  "label": "Verified close",
-  "note": "Refreshed by Indian FM Insights\u2019 own research pipeline, with every figure checked against two independent sources. Friday 4 December 2026 was the latest trading session: the index levels are that session\u2019s close, the bullion figures are IBJA\u2019s 12:00 IST benchmark and the rupee is the RBI/FBIL reference rate for the same day. Provisional spot closes for the rupee did not agree with each other, so the official reference rate is published in their place rather than an estimate. Every level on this page is dated with that session and was re-verified after the 15:30 IST close on the same day \u2014 nothing here is presented as a live price.",
+  "label": "Verified close · last session",
+  "note": "Refreshed by Indian FM Insights’ own research pipeline, with every figure checked against two independent sources. Saturday 5 December 2026 is a non-trading day — the exchanges are closed for the weekend — so no new close was set today. The levels on this page are the Friday 4 December 2026 session’s close: the index levels are that session’s close, the bullion figures are IBJA’s 12:00 IST benchmark and the rupee is the RBI/FBIL reference rate for the same day. Provisional spot closes for the rupee did not agree with each other, so the official reference rate is published in their place rather than an estimate. Every level is dated with that session and was re-verified on 5 December 2026 — nothing here is presented as today’s close or a live price.",
   "session": {
     "date": "2026-12-04",
     "label": "Friday, 4 December 2026",
-    "status": "Latest trading session \u2014 Friday 4 December 2026 close; bullion at IBJA\u2019s 12:00 IST benchmark and the rupee at the RBI/FBIL reference rate for the same day. The exchanges were open today and a new close was set; every level on this page belongs to 4 December 2026. The next session is Monday 7 December 2026."
+    "status": "Non-trading day — Saturday 5 December 2026. The exchanges are closed for the weekend, so no new close was set today. Every level on this page is the Friday 4 December 2026 session’s close; bullion is IBJA’s 12:00 IST benchmark and the rupee the RBI/FBIL reference rate for that same day. The next session is Monday 7 December 2026."
   },
-  "updated": "2026-12-04T16:30:00+05:30",
+  "updated": "2026-12-05T16:30:00+05:30",
   "quotes": {
     "nifty": {
       "value": 25698.9,
@@ -41,11 +41,11 @@
     }
   },
   "sources": [
-    "Refreshed after the 15:30 IST close on Friday 4 December 2026. Each published figure was checked against two independent sources carrying the 4 December 2026 session date. Nothing is carried forward from an earlier session.",
-    "Nifty 50 close 25,698.90 (+50.40, +0.20%) and Sensex close 83,796.94 (+429.57, +0.52%) \u2014 PTI\u2019s closing report carried by The Telegraph (4 Dec 2026, 16:00 IST) and Reuters\u2019 closing report carried by Business Recorder (4 Dec 2026); Yahoo Finance\u2019s ^NSEI series (4 Dec 2026 close 25,698.90) and Upstox\u2019s 4 Dec 2026 market wrap carry the identical two closes and both point changes.",
-    "Session shape and breadth (Nifty Bank 64,118.75, +1.33%; Nifty PSU Bank +1.94%; Nifty IT +1.94%; Nifty Private Bank +1.44%; Nifty Auto \u22120.62%; about 1,905 shares advancing against 2,257 declining) \u2014 Moneycontrol\u2019s 4 Dec 2026 closing bell, CNBC-TV18\u2019s 4 Dec 2026 close report and ScreenerCharts\u2019 4 Dec 2026 market wrap.",
-    "The policy decision (repo rate raised 50 basis points to 6.00%, standing deposit facility 5.75%, marginal standing facility and Bank Rate 6.25%, stance retained at calibrated tightening) \u2014 Reuters\u2019 4 Dec 2026 report and PTI\u2019s report carried by The Hindu (4 Dec 2026, 16:19 IST); the policy rates themselves are published on the RBI\u2019s own site.",
-    "Rupee 93.0431 per US dollar \u2014 the RBI/FBIL reference rate for 4 Dec 2026 (1:00 pm), published on rbi.org.in and reproduced in NSE\u2019s RBI reference-rate statistics table for the same date. Provisional spot closes did not agree (PTI 93.00, Reuters 92.97), so the official reference rate is published instead of either.",
-    "Bullion \u20b91,25,242 per 10 g for 24K 999 gold and \u20b91,50,659 per kg for 999 silver \u2014 IBJA\u2019s 4 Dec 2026 AM benchmark as published on ibjarates.com and reproduced, with the same session label, by RozBhav and Bhavflow (both fetched 4 Dec 2026, 1:00 pm IST). Changes are measured against the 3 December 2026 PM fixing of \u20b91,27,695 and \u20b91,59,509, the baseline IBJA itself uses."
+    "Refreshed at 16:30 IST on Saturday 5 December 2026, a non-trading day. The figures below are the Friday 4 December 2026 session’s and each was re-checked against two independent sources carrying that session date. Nothing is carried forward from an earlier session.",
+    "Nifty 50 close 25,698.90 (+50.40, +0.20%) and Sensex close 83,796.94 (+429.57, +0.52%) — PTI’s closing report carried by The Telegraph (4 Dec 2026, 16:00 IST) and Reuters’ closing report carried by Business Recorder (4 Dec 2026); Yahoo Finance’s ^NSEI series (4 Dec 2026 close 25,698.90) and Upstox’s 4 Dec 2026 market wrap carry the identical two closes and both point changes.",
+    "Session shape and breadth (Nifty Bank 64,118.75, +1.33%; Nifty PSU Bank +1.94%; Nifty IT +1.94%; Nifty Private Bank +1.44%; Nifty Auto −0.62%; about 1,905 shares advancing against 2,257 declining) — Moneycontrol’s 4 Dec 2026 closing bell, CNBC-TV18’s 4 Dec 2026 close report and ScreenerCharts’ 4 Dec 2026 market wrap.",
+    "The policy decision (repo rate raised 50 basis points to 6.00%, standing deposit facility 5.75%, marginal standing facility and Bank Rate 6.25%, stance retained at calibrated tightening) — Reuters’ 4 Dec 2026 report and PTI’s report carried by The Hindu (4 Dec 2026, 16:19 IST); the policy rates themselves are published on the RBI’s own site.",
+    "Rupee 93.0431 per US dollar — the RBI/FBIL reference rate for 4 Dec 2026 (1:00 pm), published on rbi.org.in and reproduced in NSE’s RBI reference-rate statistics table for the same date. Provisional spot closes did not agree (PTI 93.00, Reuters 92.97), so the official reference rate is published instead of either.",
+    "Bullion ₹1,25,242 per 10 g for 24K 999 gold and ₹1,50,659 per kg for 999 silver — IBJA’s 4 Dec 2026 AM benchmark as published on ibjarates.com and reproduced, with the same session label, by RozBhav and Bhavflow (both fetched 4 Dec 2026, 1:00 pm IST). Changes are measured against the 3 December 2026 PM fixing of ₹1,27,695 and ₹1,59,509, the baseline IBJA itself uses."
   ]
 }
