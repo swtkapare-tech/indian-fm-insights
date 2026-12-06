@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-04",
-  "note": "The Analytics connector returned an empty account summary again on 4 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-06",
+  "note": "The Analytics connector returned an empty account summary again on 6 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -260,6 +260,12 @@
    "what": "Site Market Brief refresh - full trading session",
    "detail": "Calendar gate exit 0 (Thursday 3 December 2026). Nifty 50 25,648.50 (-21.50, -0.08%), Sensex 83,367.37 (-263.32, -0.31%), IBJA 24K gold 1,26,025 per 10 g (+1,092, +0.87%) and silver 999 1,56,609 per kg (+4,547, +2.99%), each from two independent 3 Dec sources. USD/INR WITHHELD: PTI provisional 92.97 against an independent series at ~93.04, a seven-paise disagreement, so no rupee level was published rather than an average or a carried-forward figure. site_check.py PASS (4 quotes, one expected warning).",
    "seo": "GSC pulled for the 28 days to 2 Dec: 7 queries summing 17 impressions, 6 pages summing 34 page impressions, property total 32 impressions at average position 41.28, 0 clicks. No striking-distance query for a twelfth week and, for the first time, no striking-distance page either - xirr-vs-cagr moved 11.2 -> 3.8. Sitemap resubmitted (success, 45 URLs, 0 errors, 0 warnings). Three priority pages inspected: xirr-vs-cagr PASS, what-is-ipo NEUTRAL (crawled 17 Nov, not indexed, ninth unchanged pull), what-is-sip NEUTRAL (crawled 15 Nov, not indexed). GA4 still no property."
+  },
+  {
+   "date": "2026-12-06",
+   "what": "Site Market Brief refresh - non-trading weekend day, Friday's close carried",
+   "detail": "Calendar gate exit 3 (Sunday 6 December 2026, weekend). No session, so Nifty 50 25,698.90 (+50.40, +0.20%), Sensex 83,796.94 (+429.57, +0.52%), USD/INR 93.0431 (RBI/FBIL reference, +0.1782), IBJA 24K gold 1,25,242 per 10 g (-2,453, -1.92%) and 999 silver 1,50,659 per kg (-8,850, -5.55%) are Friday 4 December 2026's and are labelled with that date on all 46 snapshot-bearing pages, the homepage lead and glance, the markets heading, kicker, brief, movers and sources, the news snapshot and the feed entry. Each was re-verified against two sources dated 4 Dec 2026 and matched. site_check.py PASS.",
+   "seo": "GSC pulled for the 28 days to 5 Dec: 3 queries summing 8 impressions, 6 pages summing 14 page impressions, property total 13 impressions at average position 48.15, 0 clicks. No striking-distance query or page for a thirteenth week. Sitemap resubmitted (success). Three priority pages inspected: why-gold-prices-move PASS (indexed), what-is-ipo NEUTRAL ('Crawled - currently not indexed', crawled 17 Nov, tenth unchanged pull), what-is-sip NEUTRAL ('Crawled - currently not indexed', crawled 15 Nov). GA4 still returns no account and no property."
   }
  ],
  "site_brief_log": [
@@ -294,6 +300,14 @@
    "figures": "Nifty 50 25,648.50 / Sensex 83,367.37 / USD-INR WITHHELD / gold 24K 1,26,025 per 10 g / silver 999 1,56,609 per kg",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all snapshot-bearing pages), data/seo-weekly.json, data/seo_search_demand.json, data/tech_watch.json, tools/site_update.py",
    "note": "Rupee: the first figure this page has ever had to drop. PTI's provisional closing report puts it at 92.97 (CNBC-TV18 16:16 IST, The Week 16:13 IST) while the independent USD/INR series printed about 93.04 (DealPlexus, BotHub, TrendRipperX, The Indus Pulse), a seven-paise spread on one session - far beyond the one-paisa differences the rule has absorbed before - so it is withheld, not averaged. The FBIL reference rate (92.8649) is a different measure and was not used as a close. Bullion: ibjarates.com's own 3 Dec AM table gives 1,26,025 and 1,56,609, and Bhavflow and Rozbhav carry the identical pair; the published change is IBJA's own against the previous PM fixing (1,24,933 / 1,52,062), while the AM-to-AM move against the 1,23,996 / 1,50,271 this page carried is +2,029 / +6,338 - both readings are on the Sources panel, and the open item about which baseline to publish is now three sessions old."
+  },
+  {
+   "date": "2026-12-06",
+   "session": "2026-12-04",
+   "gate": "trading_day.py exit 3 - Sunday 6 December 2026, a weekend non-trading day (19:00 slot = Weekend Pulse)",
+   "figures": "Nifty 50 25,698.90 / Sensex 83,796.94 / USD-INR 93.0431 (RBI-FBIL reference) / gold 24K 1,25,242 per 10 g / silver 999 1,50,659 per kg - all five are the Friday 4 December 2026 session, carried with that date because 5 and 6 December are weekend days",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all 46 snapshot-bearing pages), data/seo-weekly.json, data/tech_watch.json",
+   "note": "No new close: the calendar gate returned exit 3 for Sunday, so the brief carries Friday's levels and says so on every page, with the next session named as Monday 7 December 2026. All five figures were re-verified today against two independent sources carrying the 4 Dec 2026 session date and matched digit for digit, so no number changed. Two corrections went in while re-verifying: Nifty Bank's point change was published as +843.15 and the sources carry +843.05 (fixed on markets.html), and the Nifty Cement -1.79% reading replaced the vaguer 'realty more than 1%'. The repo's own site_check.py passes (5 quotes, 23 news cards, sitemap and feed dates aligned to the session date)."
   }
  ],
  "entries": [

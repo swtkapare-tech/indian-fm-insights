@@ -1,24 +1,24 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-07",
-  "end": "2026-12-04",
+  "start": "2026-11-08",
+  "end": "2026-12-05",
   "days": 28
  },
- "pulled": "2026-12-05T16:30:00+05:30",
+ "pulled": "2026-12-06T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
-  "query_rows": 6,
-  "query_impressions": 11,
+  "query_rows": 3,
+  "query_impressions": 8,
   "page_rows": 6,
-  "page_impressions": 18,
+  "page_impressions": 14,
   "clicks": 0,
-  "property_impressions": 16,
-  "property_position": 51.06,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately and the property total (16 impressions at an average position of 51.06) is the figure Search Console reports for the whole property. Clicks are zero across the property for a twelfth consecutive week. The previous pull covered 2026-11-06 to 2026-12-04 (27 impressions, average position 37.26); the two windows differ by one day, so the difference is not treated as a trend."
+  "property_impressions": 13,
+  "property_position": 48.15,
+  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately and the property total (13 impressions at an average position of 48.15) is the figure Search Console reports for the whole property. Clicks are zero across the property for a thirteenth consecutive week. The previous pull covered 2026-11-07 to 2026-12-04 (16 impressions, average position 51.06); the two windows differ by one day, so the difference is not treated as a trend."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 band this week either. The best query is 'what is ipo in india' at 45.8 on 5 impressions; the next are 'ipo in share market' 46.0, 'public issue of shares' 67.0, 'monthly sip means' 74.5, 'what is ipo in share market' 78.0 and 'monthly sip meaning' 81.0. At PAGE level /articles/xirr-vs-cagr.html ranks 2.0 on 1 impression, /articles/why-gold-prices-move.html 3.0 on 1 impression and the homepage 1.0 on 1 impression - all page-1 rankings to defend, not striking distance. /articles/what-is-ipo.html is still the largest single impression earner (8) and still the page to fix: Search Console reports it as 'Crawled - currently not indexed' with its last crawl on 17 Nov 2026, so the problem is indexing, not the query match. /articles/what-is-sip.html is in the same state, last crawled 15 Nov 2026.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 band this week either, so the filed striking-distance list is empty for a thirteenth week. The best query is 'what is ipo in india' at 45.8 on 5 impressions, then 'monthly sip means' at 74.5 on 2 and 'monthly sip meaning' at 81.0 on 1. At PAGE level /articles/xirr-vs-cagr.html ranks 2.0 on 1 impression, /articles/why-gold-prices-move.html 3.0 on 1 impression and the homepage 1.0 on 1 impression - page-1 rankings to defend, not striking distance. /articles/what-is-ipo.html (5 impressions) and /articles/what-is-sip.html (6 impressions) are still the two pages to fix: both are 'Crawled - currently not indexed' (last crawls 17 and 15 Nov 2026), so the problem is indexing, not query match. GA4 still returns no account and no property, so sessions stay unmeasurable.",
  "queries": [
   {
    "query": "what is ipo in india",
@@ -37,52 +37,28 @@
    "band": "far - beyond position 50"
   },
   {
-   "query": "ipo in share market",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 46.0,
-   "band": "page 2-5 - visible but far from page 1"
-  },
-  {
    "query": "monthly sip meaning",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 81.0,
    "band": "far - beyond position 50"
-  },
-  {
-   "query": "public issue of shares",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 67.0,
-   "band": "far - beyond position 50"
-  },
-  {
-   "query": "what is ipo in share market",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 78.0,
-   "band": "far - beyond position 50"
   }
  ],
  "pages": [
-  {
-   "page": "https://indianfminsights.site/articles/what-is-ipo.html",
-   "clicks": 0,
-   "impressions": 8,
-   "position": 52.5,
-   "note": "largest single impression earner; Search Console reports 'Crawled - currently not indexed', last crawl 17 Nov 2026"
-  },
   {
    "page": "https://indianfminsights.site/articles/what-is-sip.html",
    "clicks": 0,
    "impressions": 6,
    "position": 57.0,
    "note": "'Crawled - currently not indexed', last crawl 15 Nov 2026"
+  },
+  {
+   "page": "https://indianfminsights.site/articles/what-is-ipo.html",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 45.8,
+   "note": "'Crawled - currently not indexed', last crawl 17 Nov 2026"
   },
   {
    "page": "https://indianfminsights.site/",
@@ -112,16 +88,5 @@
    "position": 2.0,
    "note": "indexed, page 1 - defend"
   }
- ],
- "actions_this_run": [
-  "Sitemap https://indianfminsights.site/sitemap.xml resubmitted to Search Console after the 5 Dec lastmod update (success); it was last submitted 4 Dec 2026 and lists 45 URLs with 0 errors and 0 warnings.",
-  "Inspected /articles/what-is-ipo.html: coverageState 'Crawled - currently not indexed', page fetch successful, indexing allowed, canonical correct, last crawl 17 Nov 2026.",
-  "Inspected /articles/what-is-sip.html: coverageState 'Crawled - currently not indexed', page fetch successful, indexing allowed, canonical correct, last crawl 15 Nov 2026.",
-  "Inspected /articles/xirr-vs-cagr.html: 'Submitted and indexed', breadcrumb rich result PASS."
- ],
- "ga4": {
-  "state": "no property",
-  "checked": "2026-12-05",
-  "note": "The Analytics connector returned an empty account summary again on 5 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated."
- }
+ ]
 }
