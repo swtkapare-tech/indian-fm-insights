@@ -1,51 +1,51 @@
 {
-  "as_of": "2026-12-04T15:30:00+05:30",
-  "label": "Verified close · last session",
-  "note": "Refreshed by Indian FM Insights’ own research pipeline, with every figure checked against two independent sources. Sunday 6 December 2026 is a non-trading day — the exchanges are closed for the weekend — so no new close was set today. The levels on this page are the Friday 4 December 2026 session’s close: the index levels are that session’s close, the bullion figures are IBJA’s 12:00 IST benchmark and the rupee is the RBI/FBIL reference rate for the same day. Provisional spot closes for the rupee did not agree with each other, so the official reference rate is published in their place rather than an estimate. Every level is dated with that session and was re-verified on 6 December 2026 — nothing here is presented as today’s close or a live price.",
+  "as_of": "2026-12-07T15:30:00+05:30",
+  "label": "Verified close",
+  "note": "Refreshed by Indian FM Insights' own research pipeline, with every figure checked against two independent sources dated the same session. Monday 7 December 2026 was a trading day, so this is that session's close: the index levels are the official close after the first 10-minute closing auction session, the bullion figures are IBJA's 12:00 IST benchmark and the rupee is the RBI/FBIL reference rate for the same day. Nothing here is a live price.",
   "session": {
-    "date": "2026-12-04",
-    "label": "Friday, 4 December 2026",
-    "status": "Non-trading day — Sunday 6 December 2026. The exchanges are closed for the weekend, so no new close was set today. Every level on this page is the Friday 4 December 2026 session’s close; bullion is IBJA’s 12:00 IST benchmark and the rupee the RBI/FBIL reference rate for that same day. The next session is Monday 7 December 2026."
+    "date": "2026-12-07",
+    "label": "Monday, 7 December 2026",
+    "status": "Trading day. These are the Monday 7 December 2026 closing levels, published after the 10-minute closing auction session that ran from 3.30 pm to 3.40 pm. The next session is Tuesday 8 December 2026."
   },
-  "updated": "2026-12-06T16:30:00+05:30",
+  "updated": "2026-12-07T16:30:00+05:30",
   "quotes": {
     "nifty": {
-      "value": 25698.9,
-      "change": 50.4,
-      "pct": 0.2,
+      "value": 25921.2,
+      "change": 222.3,
+      "pct": 0.87,
       "dp": 2
     },
     "sensex": {
-      "value": 83796.94,
-      "change": 429.57,
-      "pct": 0.52,
+      "value": 84478.13,
+      "change": 681.19,
+      "pct": 0.81,
       "dp": 2
     },
     "usdinr": {
-      "value": 93.0431,
-      "change": 0.1782,
-      "pct": 0.19,
+      "value": 92.6882,
+      "change": -0.3549,
+      "pct": -0.38,
       "dp": 4
     },
     "gold": {
-      "value": 125242,
-      "change": -2453,
-      "pct": -1.92,
+      "value": 128585,
+      "change": 2838,
+      "pct": 2.26,
       "dp": 0
     },
     "silver": {
-      "value": 150659,
-      "change": -8850,
-      "pct": -5.55,
+      "value": 158056,
+      "change": 6780,
+      "pct": 4.48,
       "dp": 0
     }
   },
   "sources": [
-    "Refreshed at 16:30 IST on Sunday 6 December 2026, a non-trading day. The figures below are the Friday 4 December 2026 session’s and each was re-checked against two independent sources carrying that session date. Nothing is carried forward from an earlier session.",
-    "Nifty 50 close 25,698.90 (+50.40, +0.20%) and Sensex close 83,796.94 (+429.57, +0.52%) — PTI’s closing report carried by The Hindu BusinessLine (4 Dec 2026) and Reuters’ closing report carried by Business Recorder (4 Dec 2026); Moneycontrol’s 4 Dec 2026 closing bell, Business Standard’s 4 Dec 2026 close report, Sharekhan’s 4 Dec 2026 post-market note and Livemint’s 4 Dec 2026 close carry the identical two levels and both point changes.",
-    "Session shape and breadth (Nifty Bank 64,118.75, +843.05, +1.33%; Nifty PSU Bank +1.94%; Nifty IT +1.94%; Nifty Private Bank +1.44%; Nifty Auto —0.62%; Nifty Cement —1.79%; breadth negative) — Business Standard’s 4 Dec 2026 close report, ScreenerCharts’ 4 Dec 2026 market wrap, Moneycontrol’s 4 Dec 2026 closing bell and Oquilia’s 4 Dec 2026 NSE close table.",
-    "The policy decision (repo rate raised 50 basis points to 6.00%, stance retained at calibrated tightening) — Reuters’ 4 Dec 2026 report carried by Business Recorder and Business Standard’s 4 Dec 2026 report on the decision; the policy rates themselves are published on the RBI’s own site.",
-    "Rupee 93.0431 per US dollar — the RBI/FBIL reference rate for 4 Dec 2026 (1:00 pm), published on rbi.org.in and reproduced in NSE’s RBI reference-rate statistics table for the same date. Provisional spot closes did not agree (PTI 93.00, Reuters 92.97), so the official reference rate is published instead of either.",
-    "Bullion ₹1,25,242 per 10 g for 24K 999 gold and ₹1,50,659 per kg for 999 silver — IBJA’s 4 Dec 2026 AM benchmark as published on ibjarates.com (30-day opening and closing PDF, 4 Dec 2026) and reproduced, with the same session label and the same AM column, by LetsInvest and HinduTone (both read 6 Dec 2026). Changes are measured against the 3 December 2026 PM fixing of ₹1,27,695 and ₹1,59,509, the baseline IBJA itself uses."
+    "Refreshed at 16:30 IST on Monday 7 December 2026, a trading day. Every figure below is that session's, each checked against two independent sources carrying the 7 December 2026 date. Nothing is carried forward from an earlier session.",
+    "Nifty 50 close 25,921.20 (+222.30, +0.87%) and Sensex close 84,478.13 (+681.19, +0.81%) - PTI's closing report carried by Telegraph India (7 Dec 2026) and Reuters' closing report carried by Business Recorder (7 Dec 2026); The Hindu BusinessLine's 7 Dec 2026 closing bell, India Today's 7 Dec 2026 close report and Capital Market's 7 Dec 2026 provisional closing table carry the identical two levels and both point changes.",
+    "Session shape and breadth (Nifty IT 34,443.95, +4.62%; Nifty Realty 935.00, -2.08%; Nifty Bank 64,265.60, +146.85, +0.23%; Nifty Private Bank -0.12%; Nifty Pharma +1.67%; Nifty Metal +1.49%; India VIX 14.96; 1,462 advances to 1,627 declines) - ScreenerCharts' 7 Dec 2026 market wrap, NDTV Profit's 7 Dec 2026 close report, Capital Market's 7 Dec 2026 sector wrap and MarketsEasy's 7 Dec 2026 close summary.",
+    "The closing auction session (10 minutes, 3.30 pm to 3.40 pm, new rules in force from this session) and the 3.30 pm cash-market levels of Sensex 84,264.89 and Nifty 50 25,848.10 - The Economic Times' 7 Dec 2026 report on the revised rules and Zee Business's 7 Dec 2026 closing bell, which each record both the regular-session and the post-auction levels.",
+    "Rupee 92.6882 per US dollar - the RBI/FBIL reference rate for 7 Dec 2026, published on rbi.org.in and reproduced in NSE's RBI reference-rate statistics table for the same trade date (both read 7 Dec 2026). The comparison is that day's previous reference rate of 93.0431, for 4 Dec 2026.",
+    "Bullion 1,28,585 per 10 g for 24K 999 gold and 1,58,056 per kg for 999 silver - IBJA's 7 Dec 2026 AM benchmark as published on ibjarates.com (the daily opening and closing rates PDF dated 07-Dec-26) and reproduced, with the same session label and the same AM column, by RozBhav and Sarthak Samay (both read 7 Dec 2026). Changes are measured against IBJA's 4 December 2026 PM fixing of 1,25,747 and 1,51,276, the baseline IBJA itself uses."
   ]
 }

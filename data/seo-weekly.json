@@ -1,31 +1,31 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-08",
-  "end": "2026-12-05",
+  "start": "2026-11-09",
+  "end": "2026-12-06",
   "days": 28
  },
- "pulled": "2026-12-06T16:30:00+05:30",
+ "pulled": "2026-12-07T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
   "query_rows": 3,
-  "query_impressions": 8,
-  "page_rows": 6,
-  "page_impressions": 14,
+  "query_impressions": 7,
+  "page_rows": 5,
+  "page_impressions": 10,
   "clicks": 0,
-  "property_impressions": 13,
-  "property_position": 48.15,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately and the property total (13 impressions at an average position of 48.15) is the figure Search Console reports for the whole property. Clicks are zero across the property for a thirteenth consecutive week. The previous pull covered 2026-11-07 to 2026-12-04 (16 impressions, average position 51.06); the two windows differ by one day, so the difference is not treated as a trend."
+  "property_impressions": 8,
+  "property_position": 52.75,
+  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately and the property total (8 impressions at an average position of 52.75) is the figure Search Console reports for the whole property. Clicks are zero across the property for a fourteenth consecutive week. The previous pull covered 2026-11-08 to 2026-12-05 (13 impressions, average position 48.15); the two windows differ by one day, so the difference is not treated as a trend. The property is still effectively invisible: 8 impressions in 28 days is fewer than one every three days."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 band this week either, so the filed striking-distance list is empty for a thirteenth week. The best query is 'what is ipo in india' at 45.8 on 5 impressions, then 'monthly sip means' at 74.5 on 2 and 'monthly sip meaning' at 81.0 on 1. At PAGE level /articles/xirr-vs-cagr.html ranks 2.0 on 1 impression, /articles/why-gold-prices-move.html 3.0 on 1 impression and the homepage 1.0 on 1 impression - page-1 rankings to defend, not striking distance. /articles/what-is-ipo.html (5 impressions) and /articles/what-is-sip.html (6 impressions) are still the two pages to fix: both are 'Crawled - currently not indexed' (last crawls 17 and 15 Nov 2026), so the problem is indexing, not query match. GA4 still returns no account and no property, so sessions stay unmeasurable.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 band this week either, so the filed striking-distance list is empty for a fourteenth week. The best query is 'what is ipo in india' at 47.75 on 4 impressions, then 'monthly sip means' at 74.5 on 2 and 'monthly sip meaning' at 81.0 on 1. At PAGE level /articles/xirr-vs-cagr.html ranks 2.0 on 1 impression, /articles/why-gold-prices-move.html 3.0 on 1 impression and the homepage 1.0 on 1 impression - page-1 rankings to defend, not striking distance. /articles/what-is-ipo.html (4 impressions, average position 47.75) and /articles/what-is-sip.html (3 impressions, average position 76.67) are still the two pages to fix: both were 'Crawled - currently not indexed' on the last inspection (crawls 17 and 15 Nov 2026), so the problem is indexing, not query match. GA4 still returns no account and no property, so sessions stay unmeasurable and none is estimated.",
  "queries": [
   {
    "query": "what is ipo in india",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 45.8,
+   "position": 47.75,
    "band": "page 2-5 - visible but far from page 1"
   },
   {
@@ -47,18 +47,18 @@
  ],
  "pages": [
   {
-   "page": "https://indianfminsights.site/articles/what-is-sip.html",
-   "clicks": 0,
-   "impressions": 6,
-   "position": 57.0,
-   "note": "'Crawled - currently not indexed', last crawl 15 Nov 2026"
-  },
-  {
    "page": "https://indianfminsights.site/articles/what-is-ipo.html",
    "clicks": 0,
-   "impressions": 5,
-   "position": 45.8,
-   "note": "'Crawled - currently not indexed', last crawl 17 Nov 2026"
+   "impressions": 4,
+   "position": 47.75,
+   "note": "the site's strongest demand signal; inspected 7 Dec 2026"
+  },
+  {
+   "page": "https://indianfminsights.site/articles/what-is-sip.html",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 76.67,
+   "note": "inspected 7 Dec 2026"
   },
   {
    "page": "https://indianfminsights.site/",
@@ -68,25 +68,18 @@
    "note": "homepage"
   },
   {
-   "page": "https://indianfminsights.site/articles/market-falls-sip.html",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 54.0,
-   "note": ""
-  },
-  {
    "page": "https://indianfminsights.site/articles/why-gold-prices-move.html",
    "clicks": 0,
    "impressions": 1,
    "position": 3.0,
-   "note": "indexed, page 1 - defend"
+   "note": "page-1 ranking to defend"
   },
   {
    "page": "https://indianfminsights.site/articles/xirr-vs-cagr.html",
    "clicks": 0,
    "impressions": 1,
    "position": 2.0,
-   "note": "indexed, page 1 - defend"
+   "note": "page-1 ranking to defend"
   }
  ]
 }

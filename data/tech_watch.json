@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-06",
-  "note": "The Analytics connector returned an empty account summary again on 6 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-07",
+  "note": "The Analytics connector returned an empty account summary again on 7 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -266,6 +266,12 @@
    "what": "Site Market Brief refresh - non-trading weekend day, Friday's close carried",
    "detail": "Calendar gate exit 3 (Sunday 6 December 2026, weekend). No session, so Nifty 50 25,698.90 (+50.40, +0.20%), Sensex 83,796.94 (+429.57, +0.52%), USD/INR 93.0431 (RBI/FBIL reference, +0.1782), IBJA 24K gold 1,25,242 per 10 g (-2,453, -1.92%) and 999 silver 1,50,659 per kg (-8,850, -5.55%) are Friday 4 December 2026's and are labelled with that date on all 46 snapshot-bearing pages, the homepage lead and glance, the markets heading, kicker, brief, movers and sources, the news snapshot and the feed entry. Each was re-verified against two sources dated 4 Dec 2026 and matched. site_check.py PASS.",
    "seo": "GSC pulled for the 28 days to 5 Dec: 3 queries summing 8 impressions, 6 pages summing 14 page impressions, property total 13 impressions at average position 48.15, 0 clicks. No striking-distance query or page for a thirteenth week. Sitemap resubmitted (success). Three priority pages inspected: why-gold-prices-move PASS (indexed), what-is-ipo NEUTRAL ('Crawled - currently not indexed', crawled 17 Nov, tenth unchanged pull), what-is-sip NEUTRAL ('Crawled - currently not indexed', crawled 15 Nov). GA4 still returns no account and no property."
+  },
+  {
+   "date": "2026-12-07",
+   "what": "Site Market Brief refresh - full trading session",
+   "detail": "Calendar gate exit 0 (Monday 7 December 2026). Nifty 50 25,921.20 (+222.30, +0.87%), Sensex 84,478.13 (+681.19, +0.81%), RBI/FBIL reference rate 92.6882, IBJA 24K gold 1,28,585 per 10 g (+2,838, +2.26%) and silver 999 1,58,056 per kg (+6,780, +4.48%), each from two independent 7 Dec sources. All five numbers published; none withheld. One atomic commit. site_check.py PASS.",
+   "seo": "GSC pulled for the 28 days to 6 Dec: 3 queries / 7 impressions, 5 pages / 10 page impressions, property total 8 impressions at average position 52.75, 0 clicks (fourteenth week). No striking-distance query or page. Sitemap resubmitted; what-is-ipo and what-is-sip inspected. GA4 still no property."
   }
  ],
  "site_brief_log": [
@@ -308,6 +314,14 @@
    "figures": "Nifty 50 25,698.90 / Sensex 83,796.94 / USD-INR 93.0431 (RBI-FBIL reference) / gold 24K 1,25,242 per 10 g / silver 999 1,50,659 per kg - all five are the Friday 4 December 2026 session, carried with that date because 5 and 6 December are weekend days",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all 46 snapshot-bearing pages), data/seo-weekly.json, data/tech_watch.json",
    "note": "No new close: the calendar gate returned exit 3 for Sunday, so the brief carries Friday's levels and says so on every page, with the next session named as Monday 7 December 2026. All five figures were re-verified today against two independent sources carrying the 4 Dec 2026 session date and matched digit for digit, so no number changed. Two corrections went in while re-verifying: Nifty Bank's point change was published as +843.15 and the sources carry +843.05 (fixed on markets.html), and the Nifty Cement -1.79% reading replaced the vaguer 'realty more than 1%'. The repo's own site_check.py passes (5 quotes, 23 news cards, sitemap and feed dates aligned to the session date)."
+  },
+  {
+   "date": "2026-12-07",
+   "session": "2026-12-07",
+   "gate": "trading_day.py exit 0 - Monday 7 December 2026, a trading day (19:00 slot = Market Pulse)",
+   "figures": "Nifty 50 25,921.20 / Sensex 84,478.13 / USD-INR 92.6882 (RBI-FBIL reference) / gold 24K 1,28,585 per 10 g / silver 999 1,58,056 per kg",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all 46 snapshot-bearing pages), data/seo-weekly.json, data/tech_watch.json",
+   "note": "All five figures verified twice on the 7 Dec 2026 session date and published digit for digit. Indices: PTI (Telegraph India) and Reuters (Business Recorder), with BusinessLine, India Today, Capital Market, NDTV Profit, ScreenerCharts and MarketsEasy carrying the identical pair. Rupee: the RBI/FBIL reference rate 92.6882 as published on rbi.org.in and reproduced in NSE's reference-rate table for the same trade date; spot closes were not used because the reference rate is the measure this page publishes. Bullion: IBJA's own 7 Dec AM benchmark (ibjarates.com daily PDF dated 07-Dec-26) at 1,28,585 / 1,58,056, reproduced by RozBhav and Sarthak Samay. TRAP RECORDED: the ibja.co 'Daily Bullion Physical Market Report' PDF headed 07 December 2026 still carries the 4 December AM/PM pair (1,25,242 / 1,50,659) - a second stale-mirror case after the 4 Dec one - so the AM figure was taken from ibjarates.com's own PDF and two dated mirrors, never from that file. Three new story cards were added to news.html (closing bell, the first 10-minute closing auction session under the revised rules, and IBJA bullion), taking the page from 23 to 26 cards; the newest card is now the session date."
   }
  ],
  "entries": [
@@ -323,6 +337,20 @@
     "Google Analytics still returns no account and no property, so no session figure exists and none is estimated."
    ],
    "status": "done, tools/site_check.py PASS with 5 quotes"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "BRIEF-2026-12-07",
+   "what": "16:30 site market brief refreshed for the Monday 7 December 2026 close from one payload: Nifty 50 25,921.20 (+222.30, +0.87%), Sensex 84,478.13 (+681.19, +0.81%), Nifty Bank 64,265.60 (+146.85, +0.23%), RBI/FBIL reference rate 92.6882, IBJA AM gold 1,28,585 per 10 g (+2,838) and silver 1,58,056 per kg (+6,780).",
+   "why": "IT shares drove the session: Nifty IT +4.62%, Nifty Realty -2.08%. The official close also carries the first 10-minute closing auction session under the revised rules (cash market 3.30 pm at 84,264.89 / 25,848.10, auction to 3.40 pm lifting the close to 84,478.13 / 25,921.20), which the brief explains rather than hides.",
+   "notes": [
+    "The rupee is the RBI/FBIL reference rate, not a spot close: 92.6882 on rbi.org.in and in NSE's reference-rate table for 7 Dec 2026, both digit-identical. The pair fell 0.3549 from the previous reference rate, which is a firmer rupee - the brief says so in words so the minus sign cannot be misread.",
+    "Bullion: ibjarates.com's own 7 Dec PDF and two dated mirrors agree. The ibja.co physical-market PDF headed 07 December 2026 carries the 4 December pair - a stale mirror, and the same trap the 4 Dec run hit - so it was not used.",
+    "News page: three cards added for the session (closing bell, the closing-auction change, IBJA bullion), 23 -> 26; site_check.py passes at 26 cards.",
+    "Search Console: 28 days to 6 Dec returned 3 queries / 7 impressions, 5 pages / 10 page impressions, property 8 impressions at average position 52.75, 0 clicks - a fourteenth week with no striking-distance query or page. Sitemap resubmitted; what-is-ipo and what-is-sip inspected again.",
+    "Google Analytics still returns no account and no property, so no session figure exists and none is estimated."
+   ],
+   "status": "done, tools/site_check.py PASS with 5 quotes and 26 news cards"
   }
  ]
 }
