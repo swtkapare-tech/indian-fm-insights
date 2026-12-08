@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -9,8 +9,8 @@
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-07",
-  "note": "The Analytics connector returned an empty account summary again on 7 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-08",
+  "note": "The Analytics connector returned an empty account summary again on 8 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -272,6 +272,11 @@
    "what": "Site Market Brief refresh - full trading session",
    "detail": "Calendar gate exit 0 (Monday 7 December 2026). Nifty 50 25,921.20 (+222.30, +0.87%), Sensex 84,478.13 (+681.19, +0.81%), RBI/FBIL reference rate 92.6882, IBJA 24K gold 1,28,585 per 10 g (+2,838, +2.26%) and silver 999 1,58,056 per kg (+6,780, +4.48%), each from two independent 7 Dec sources. All five numbers published; none withheld. One atomic commit. site_check.py PASS.",
    "seo": "GSC pulled for the 28 days to 6 Dec: 3 queries / 7 impressions, 5 pages / 10 page impressions, property total 8 impressions at average position 52.75, 0 clicks (fourteenth week). No striking-distance query or page. Sitemap resubmitted; what-is-ipo and what-is-sip inspected. GA4 still no property."
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Site Market Brief refresh - full trading session",
+   "detail": "Calendar gate exit 0 (Tuesday 8 December 2026). Nifty 50 25,935.35 (+14.15, +0.05%), Sensex 84,406.94 (-71.19, -0.08%), RBI/FBIL reference rate 92.554, IBJA 24K gold 1,29,053 per 10 g (+108, +0.08%) and silver 999 1,57,600 per kg (+67, +0.04%), each from two independent 8 Dec sources. One atomic commit covering every file the run touched. tools/site_check.py PASS (session 2026-12-08, 5 quotes, 26 news cards)."
   }
  ],
  "site_brief_log": [
@@ -322,6 +327,14 @@
    "figures": "Nifty 50 25,921.20 / Sensex 84,478.13 / USD-INR 92.6882 (RBI-FBIL reference) / gold 24K 1,28,585 per 10 g / silver 999 1,58,056 per kg",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all 46 snapshot-bearing pages), data/seo-weekly.json, data/tech_watch.json",
    "note": "All five figures verified twice on the 7 Dec 2026 session date and published digit for digit. Indices: PTI (Telegraph India) and Reuters (Business Recorder), with BusinessLine, India Today, Capital Market, NDTV Profit, ScreenerCharts and MarketsEasy carrying the identical pair. Rupee: the RBI/FBIL reference rate 92.6882 as published on rbi.org.in and reproduced in NSE's reference-rate table for the same trade date; spot closes were not used because the reference rate is the measure this page publishes. Bullion: IBJA's own 7 Dec AM benchmark (ibjarates.com daily PDF dated 07-Dec-26) at 1,28,585 / 1,58,056, reproduced by RozBhav and Sarthak Samay. TRAP RECORDED: the ibja.co 'Daily Bullion Physical Market Report' PDF headed 07 December 2026 still carries the 4 December AM/PM pair (1,25,242 / 1,50,659) - a second stale-mirror case after the 4 Dec one - so the AM figure was taken from ibjarates.com's own PDF and two dated mirrors, never from that file. Three new story cards were added to news.html (closing bell, the first 10-minute closing auction session under the revised rules, and IBJA bullion), taking the page from 23 to 26 cards; the newest card is now the session date."
+  },
+  {
+   "date": "2026-12-08",
+   "session": "2026-12-08",
+   "gate": "trading_day.py exit 0 - Tuesday 8 December 2026, a trading day (19:00 slot = Market Pulse)",
+   "figures": "Nifty 50 25,935.35 / Sensex 84,406.94 / USD-INR 92.554 (RBI-FBIL reference) / gold 24K 1,29,053 per 10 g / silver 999 1,57,600 per kg",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (+ the baked snapshot on all 46 snapshot-bearing pages), data/seo-weekly.json, data/tech_watch.json",
+   "note": "All five figures verified twice on the 8 Dec 2026 session date and published digit for digit. Indices: India Today and The Times of India carry the identical pair, with Moneycontrol, Trendlyne and Capital Market's provisional closing data agreeing. Rupee: the RBI/FBIL reference rate 92.554 as published on rbi.org.in and reproduced in NSE's reference-rate statistics table for the same trade date; the PTI spot close of 92.54 (provisional) was not used because the reference rate is the measure this page publishes. Bullion: IBJA's own 8 Dec AM benchmark on ibjarates.com at 1,29,053 / 1,57,600, reproduced by Bhavflow (checked 12:45 pm IST) and Rashtrabodh's 8 Dec report. TRAP RECORDED: several outlets ran the 8 Dec headline with 7 Dec bullion figures because IBJA had published only the AM slot by press time (Goodreturns carried 12,895 per gram, i.e. the previous PM rate), and two aggregators showed a 3-rupee rounding (1,29,050); the AM figure was taken from ibjarates.com's own page and two dated mirrors. Sector percentages were also inconsistent between outlets on Nifty Realty (+2.00% against Capital Market's +1.70%), so the Realty percentage was left out of the brief and only Nifty Auto (+1.02%) and Nifty IT (+0.62%) were published, where two sources agreed. Market breadth 1,882 advances / 1,752 declines / 114 unchanged of 3,748 traded is Capital Market's and DSIJ's count; Moneycontrol's 2,137/2,109 is a different universe and was not used. Search Console: sitemap resubmitted, /articles/what-is-ipo.html and /articles/what-is-sip.html inspected again - both still 'Crawled - currently not indexed'. GA4 still returns no property."
   }
  ],
  "entries": [
