@@ -1,6 +1,6 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
@@ -282,6 +282,11 @@
    "date": "2026-12-09",
    "what": "Site Market Brief refresh - Wednesday 9 December 2026 close",
    "detail": "Calendar gate: trading_day.py exit 0 (Wednesday 9 December 2026 - trading day), so the page carries that session's close. One atomic commit across the homepage brief, markets page, news snapshot and cards, data/market.json, feed.xml and sitemap.xml. SEO housekeeping: Search Console pulled for 11 Nov - 8 Dec (2 impressions, position 22.5, zero clicks), striking-distance list empty for a sixteenth week, sitemap resubmitted, and both priority lesson pages inspected (still 'Crawled - currently not indexed', last crawled 15 and 17 Nov). GA4 still returns no property. tools/site_check.py PASS."
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Site market brief refreshed for the Thursday 10 December 2026 close",
+   "detail": "Trading-day gate passed. Six files rewritten from one payload through tools/site_update.py, so every page carries the same five levels: index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml. Brief copy leads on the 25 bps US Fed rate increase and the IT, media and metal-led sell-off; no advice, no target, no return claim, no named stock or fund. Search Console: sitemap resubmitted, what-is-ipo and what-is-sip re-inspected (both 'Crawled - currently not indexed', last crawled 17 and 15 Nov). Analytics still returns no account or property."
   }
  ],
  "site_brief_log": [
@@ -348,6 +353,14 @@
    "figures": "Nifty 50 25,963.35 (+28.00, +0.11%) / Sensex 84,512.45 (+105.51, +0.13%) / USD-INR 92.4109 (FBIL reference rate, 1 pm) / gold 24K 1,28,075 per 10 g (-891) / silver 999 1,54,734 per kg (-2,516)",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, data/seo-weekly.json, data/tech_watch.json",
    "note": "All five figures verified twice on the 9 Dec 2026 session date: the two closes against Moneycontrol, India Today, PTI (Rediff and The Hindu BusinessLine), DSIJ, Trendlyne, Business Standard, NDTV Profit and LiveMint; the rupee against the RBI current-rates table (FBIL, 1:00 pm 9 Dec) and Krayan's reproduction with the same fix date; bullion against ibjarates.com, Rozbhav and Times Bull, with changes measured against IBJA's 8 Dec PM fixing. Sector rows (Nifty Bank, IT, PSU Bank, Auto) taken from NSE's own all-indices table as reproduced by ET and LiveMint, with Capital Market and Moneycontrol's sector table agreeing. Two session cards added to the news page (26 -> 28). site_check.py PASS."
+  },
+  {
+   "date": "2026-12-10",
+   "session": "2026-12-10",
+   "gate": "trading_day.py exit 0 - Thursday, a trading day",
+   "figures": "Nifty 50 25,719.45 (-243.90, -0.94%) / Sensex 83,839.77 (-672.68, -0.80%) / USD-INR 92.7148 (FBIL reference rate, 1 pm) / gold 24K 1,29,224 per 10 g (+523) / silver 999 1,56,600 per kg (+950)",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, data/seo-weekly.json, data/tech_watch.json",
+   "note": "All five figures verified twice on the 10 Dec 2026 session date: the two closes against The Hindu BusinessLine, Moneycontrol, India Today, Capital Market, Upstox, DSIJ, CNBC-TV18, the ET NSE indices page and ScreenerCharts; the rupee against the RBI current-rates table (FBIL, 1:00 pm 10 Dec) and IndiaForexRates' reproduction carrying the same fix date, with the 9 Dec reference rate of 92.4109 confirmed by the RBI and the MSEI archive; bullion against ibjarates.com as reproduced by Bhavflow, Rozbhav and FXRateLive, with changes measured against IBJA's 9 Dec PM fixing (1,28,701 / 1,55,650). Sector rows (Nifty Bank, IT, PSU Bank, Auto) taken from the ET all-indices table and ScreenerCharts, with ResearchAndInvest and Jivani Markets agreeing on the levels. Two sources quoted a paisa apart on the Sensex close (83,839.78 / -672.67); the majority reading 83,839.77 / -672.68 was used and the arithmetic checked against the 9 Dec close (83,839.77 + 672.68 = 84,512.45). site_check.py PASS."
   }
  ],
  "entries": [
