@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "The skill said to record the first week that returns rows. That date was never written down until 12 Nov 2026, which is why the loop looked dead. It is recorded now and this entry is the switch-on. Pull on 9 Dec 2026 (window 11 Nov - 8 Dec): 2 property impressions, average position 22.5, zero clicks; sitemap resubmitted the same day."
+  "note": "Pull on 11 Dec 2026 (window 13 Nov - 10 Dec): 1 property impression, average position 1.0, zero clicks, zero query rows, the same three page rows on a single impression each. Sitemap resubmitted the same day; the two priority lesson pages re-inspected and unchanged (Crawled - currently not indexed)."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-09",
-  "note": "The Analytics connector returned an empty account summary again on 9 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-11",
+  "note": "The Analytics connector returned an empty account summary again on 11 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -361,6 +361,14 @@
    "figures": "Nifty 50 25,719.45 (-243.90, -0.94%) / Sensex 83,839.77 (-672.68, -0.80%) / USD-INR 92.7148 (FBIL reference rate, 1 pm) / gold 24K 1,29,224 per 10 g (+523) / silver 999 1,56,600 per kg (+950)",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, data/seo-weekly.json, data/tech_watch.json",
    "note": "All five figures verified twice on the 10 Dec 2026 session date: the two closes against The Hindu BusinessLine, Moneycontrol, India Today, Capital Market, Upstox, DSIJ, CNBC-TV18, the ET NSE indices page and ScreenerCharts; the rupee against the RBI current-rates table (FBIL, 1:00 pm 10 Dec) and IndiaForexRates' reproduction carrying the same fix date, with the 9 Dec reference rate of 92.4109 confirmed by the RBI and the MSEI archive; bullion against ibjarates.com as reproduced by Bhavflow, Rozbhav and FXRateLive, with changes measured against IBJA's 9 Dec PM fixing (1,28,701 / 1,55,650). Sector rows (Nifty Bank, IT, PSU Bank, Auto) taken from the ET all-indices table and ScreenerCharts, with ResearchAndInvest and Jivani Markets agreeing on the levels. Two sources quoted a paisa apart on the Sensex close (83,839.78 / -672.67); the majority reading 83,839.77 / -672.68 was used and the arithmetic checked against the 9 Dec close (83,839.77 + 672.68 = 84,512.45). site_check.py PASS."
+  },
+  {
+   "date": "2026-12-11",
+   "session": "2026-12-11",
+   "gate": "trading_day.py exit 0 - Friday, a trading day",
+   "figures": "Nifty 50 25,921.80 (+202.35, +0.79%) / Sensex 84,605.19 (+765.42, +0.91%) / USD-INR 92.7024 (RBI/FBIL reference rate, 1:00 pm) / gold 24K 1,25,145 per 10 g (-4,012, -3.11%) / silver 999 1,48,788 per kg (-8,617, -5.47%)",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, data/seo-weekly.json, data/tech_watch.json",
+   "note": "All five figures verified twice on the 11 Dec 2026 session date: the two closes against NSE's own all-indices table (15:40 IST), Moneycontrol, Business Standard, Zee Business, Upstox, DSIJ and Capital Market; the rupee against the RBI current-rates table (FBIL, 1:00 pm 11 Dec) and AllRatesToday plus GlobalChinaEV's 11 Dec conversion note, with the 10 Dec rate of 92.7148 as the baseline; bullion against ibjarates.com, ibja.co, Rozbhav (fetched 1:00 pm) and Bhavflow (checked 1:12 pm), with changes measured against IBJA's 10 Dec PM fixing. Sector rows (Bank, Auto, IT, Metal) each carried by NSE and by at least two independent index tables. site_check.py PASS."
   }
  ],
  "entries": [
@@ -390,6 +398,18 @@
     "Google Analytics still returns no account and no property, so no session figure exists and none is estimated."
    ],
    "status": "done, tools/site_check.py PASS with 5 quotes and 26 news cards"
+  },
+  {
+   "date": "2026-12-11",
+   "id": "BRIEF-2026-12-11",
+   "what": "16:30 site market brief refreshed for the Friday 11 December 2026 close from one payload: Nifty 50 25,921.80 (+202.35, +0.79%), Sensex 84,605.19 (+765.42, +0.91%), RBI/FBIL reference rate 92.7024, IBJA AM gold 1,25,145 per 10 g (-4,012) and silver 1,48,788 per kg (-8,617).",
+   "why": "A weak open turned into a broad recovery on a roughly 5% pullback in crude: Nifty Auto +1.64%, Nifty Private Bank +1.50%, Nifty Realty +1.13%, Nifty Bank +1.07%, while Nifty IT (-0.88%) and Nifty Metal (-0.87%) lagged. Bullion fell hard in the same session, which is the story the homepage headline carries.",
+   "notes": [
+    "The rupee is the RBI/FBIL reference rate, not a spot close: 92.7024 on rbi.org.in at 1:00 pm on 11 Dec 2026, reproduced with the same fix date by AllRatesToday and by GlobalChinaEV. 92.7148 is the 10 Dec rate and is used only as the day-over-day baseline.",
+    "Gold and silver are IBJA's 11 Dec AM benchmark (12:00 IST), before 3% GST and making charges, with changes measured against IBJA's own 10 Dec PM fixing of 1,29,157 and 1,57,405.",
+    "No stock, fund, target, recommendation or return claim appears anywhere in the brief; the keyfact stays on education and says the page does not tell the reader what to do.",
+    "One atomic commit covers every file this run touched (rule from defect D2, 12 Nov 2026)."
+   ]
   }
  ]
 }

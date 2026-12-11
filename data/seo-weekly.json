@@ -1,11 +1,11 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-12",
-  "end": "2026-12-09",
+  "start": "2026-11-13",
+  "end": "2026-12-10",
   "days": 28
  },
- "pulled": "2026-12-10T16:30:00+05:30",
+ "pulled": "2026-12-11T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
   "query_rows": 0,
@@ -15,10 +15,10 @@
   "clicks": 0,
   "property_impressions": 1,
   "property_position": 1.0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately and the property total (1 impression at an average position of 1.0) is the figure Search Console reports for the whole property. Clicks are zero across the property for a seventeenth consecutive week. The window returned NO query rows at all this time - the queries that had been surfacing over the previous month have been anonymised or have dropped below the reporting threshold - so the query read is empty and nothing is estimated to fill it. The previous pull covered 2026-11-11 to 2026-12-08 (2 impressions, average position 22.5); at this volume one impression either way is a third of the total, so the move is not treated as a trend. The property remains effectively invisible: 1 impression in 28 days."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately and the property total (1 impression at an average position of 1.0) is the figure Search Console reports for the whole property. Clicks are zero across the property for an eighteenth consecutive week. The window returned NO query rows at all again, so the query read is empty and nothing is estimated to fill it. The shape is identical to the previous pull (2026-11-12 to 2026-12-09): the same three pages, one impression each, the same three positions. At this volume nothing here is a trend. The property remains effectively invisible: 1 impression in 28 days."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a seventeenth week - and this week there is not even a query row outside the band. The only demand visible at all is over a longer window (1 Sep to 9 Dec 2026: 9 query rows, 32 impressions, best position 39.0), which is recorded under fallback_window rather than passed off as this week's read. At page level the homepage ranks 1.0, /articles/xirr-vs-cagr.html 2.0 and /articles/why-gold-prices-move.html 3.0, each on a single impression - positions that say nothing about demand and everything about how little of the site Google has served.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for an eighteenth week - and there is not even a query row outside the band to record. The only demand visible at all is over a longer window (1 Sep to 9 Dec 2026: 9 query rows, 32 impressions, best position 39.0), which stays recorded under fallback_window rather than being passed off as this week's read. At page level the homepage ranks 1.0, /articles/xirr-vs-cagr.html 2.0 and /articles/why-gold-prices-move.html 3.0, each on a single impression - positions that say nothing about demand and everything about how little of the site Google has served. The action that helps is eligibility, not wording: the sitemap was resubmitted on 11 Dec 2026 and the two priority lesson pages inspected.",
  "queries": [],
  "pages": [
   {
@@ -99,7 +99,7 @@
   ]
  },
  "index_inspection": {
-  "pulled": "2026-12-10T16:30:00+05:30",
+  "pulled": "2026-12-11T16:30:00+05:30",
   "sitemap_submitted": true,
   "pages": [
    {
@@ -119,10 +119,10 @@
     "canonical_ok": true
    }
   ],
-  "note": "Both priority lesson pages are crawled and allowed but held back by Google's own quality decision, not by anything technical: fetch is successful, robots is ALLOWED, the user canonical and the Google canonical match, and the only referring URL is the sitemap. Nothing on the site can be changed to force the index; the sitemap was resubmitted and the pages left alone rather than re-inspected in a loop."
+  "note": "Both priority lesson pages are unchanged from the 10 Dec inspection: crawled, fetch SUCCESSFUL, robots ALLOWED, indexing allowed, user canonical and Google canonical identical, still held back by Google's own quality decision. Nothing on the site can force the index, so the sitemap was resubmitted and the pages were inspected once each, not re-inspected in a loop."
  },
  "analytics": {
   "available": false,
-  "note": "Google Analytics returns no account and no property for this connection, so no session figure exists this week and none is estimated."
+  "note": "Google Analytics again returned no account and no property on 11 Dec 2026, so no session figure exists this week and none is estimated."
  }
 }
