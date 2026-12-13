@@ -1,16 +1,16 @@
 {
   "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "gsc_loop": {
     "property": "https://indianfminsights.site/",
     "first_rows_date": "2026-11-03",
     "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-    "note": "Pull on 12 Dec 2026 (window 14 Nov - 11 Dec): 1 property impression, average position 1.0, zero clicks, zero query rows, the same three page rows on a single impression each. Sitemap resubmitted the same day; the two priority lesson pages inspected again and unchanged (Crawled - currently not indexed, last crawled 17 and 15 Nov). Nineteenth consecutive week with zero clicks."
+    "note": "Pull on 13 Dec 2026 (window 16 Nov - 13 Dec): 1 property impression, average position 1.0, zero clicks, zero query rows, the same three page rows on a single impression each. Sitemap resubmitted the same day; the two priority lesson pages inspected again and unchanged (Crawled - currently not indexed, last crawled 17 and 15 Nov). Twentieth consecutive week with zero clicks."
   },
   "ga4": {
     "state": "no property",
-    "checked": "2026-12-12",
-    "note": "The Analytics connector returned an empty account summary again on 12 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+    "checked": "2026-12-13",
+    "note": "The Analytics connector returned an empty account summary again on 13 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
   },
   "defects_found": [
     {
@@ -216,6 +216,10 @@
     {
       "date": "2026-12-03",
       "what": "Trading-day refresh with one figure withheld. Calendar gate: trading_day.py exit 0 (Thursday). Nifty 50 25,648.50, Sensex 83,367.37, IBJA 24K gold 1,26,025 per 10 g and silver 999 1,56,609 per kg were each confirmed by two independent 3 Dec sources and published; the rupee was withheld because PTI's provisional close (92.97) and the independent USD/INR series (~93.04) disagreed by seven paise, and the page now says so in the lead strip, the glance table, the cards, the bullion table, the news snapshot note and the Sources panel. All 50 snapshot-bearing pages were rebuilt from one payload and committed together; the sitemap lastmod moved to the session date 2026-12-03 and the feed entry was rewritten with the day's numbers rather than restamped. D-1203a fixed on the way: the renderer can now draw a withheld quote."
+    },
+    {
+      "date": "2026-12-13",
+      "what": "Weekend carry refresh, second day. Calendar gate: trading_day.py exit 3 (Sunday). The five figures were re-verified from two independent 11 Dec 2026 sources each and left digit-for-digit unchanged, and the page was relabelled so no reader can mistake a Friday close for a Sunday one: the snapshot note, session status, headline, dek, keyfact, feed summary and Sources panel all say the market and IBJA are shut and the next session is Monday 14 Dec. Search Console filed for the week: zero query rows, 1 impression, zero clicks; sitemap resubmitted; the two priority lesson pages inspected once each and unchanged."
     }
   ],
   "daily_log": [
@@ -292,6 +296,11 @@
       "date": "2026-12-12",
       "what": "Site Market Brief refresh - no close today (Saturday), last session carried and relabelled",
       "detail": "Calendar gate exit 3 (weekend), so the brief carries Friday 11 Dec 2026's levels, relabels them as the last session, and states in the headline, dek, keyfact and session status that the exchanges and IBJA are shut and the next session is Monday 14 Dec. One atomic commit across index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml plus data/seo-weekly.json and data/tech_watch.json. Search Console: zero query rows for a nineteenth week, striking-distance list empty, sitemap resubmitted, both priority lesson pages inspected (still 'Crawled - currently not indexed'). Analytics still returns no account or property."
+    },
+    {
+      "date": "2026-12-13",
+      "what": "Site Market Brief refresh - second weekend day, no close, last session carried and relabelled",
+      "detail": "Calendar gate exit 3 (Sunday, a weekend), so the brief carries Friday 11 Dec 2026's levels again and says so in the note, session status, dek, keyfact and feed summary: the exchanges and IBJA are shut, the next session is Monday 14 Dec. All five figures were re-verified against two independent sources each carrying the 11 Dec date before anything was rewritten. One atomic commit across index.html, markets.html, news.html, data/market.json, feed.xml plus data/seo-weekly.json and data/tech_watch.json; sitemap.xml needed no change because its three lastmod dates are stamped from the session date, which has not moved. Search Console: zero query rows for a twentieth week, 1 property impression, zero clicks; sitemap resubmitted; what-is-ipo and what-is-sip still crawled-not-indexed."
     }
   ],
   "site_brief_log": [
@@ -382,6 +391,14 @@
       "figures": "Carried from the last session (Friday 11 Dec 2026): Nifty 50 25,921.80 (+202.35, +0.79%) / Sensex 84,605.19 (+765.42, +0.91%) / USD-INR 92.7024 (FBIL reference rate, 1 pm) / gold 24K 1,25,145 per 10 g (-4,012) / silver 999 1,48,788 per kg (-8,617)",
       "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, data/seo-weekly.json, data/tech_watch.json",
       "note": "No trading day, so nothing was re-closed: every figure is the last session's (Friday 11 Dec 2026) and all five were re-verified on 12 Dec against sources each carrying the 11 Dec date. Nifty/Sensex against Moneycontrol's closing bell and taking-stock reports, Sharekhan's post-market note, Zee Business and The Hindu BusinessLine; the rupee against the RBI current-rates table (FBIL, 1:00 pm 11 Dec) and India Dispatch's and Lawnut's reproductions with the same fix date; bullion against the ibjarates.com rate table (AM row 11/12/2026) and Rozbhav, LetsInvest and Bhavflow, with changes measured against IBJA's 10 Dec PM fixing. PTI's provisional interbank close of 92.45 is a different measure and was not used. IBJA's later PM session (1,27,241 and 1,52,967) is disclosed in the Sources panel; the page keeps the 12:00 IST AM benchmark it has always used so every change is measured on one baseline. The page now says on its face that markets are shut today and that the next session is Monday 14 Dec. site_check.py PASS."
+    },
+    {
+      "date": "2026-12-13",
+      "session": "2026-12-11",
+      "gate": "trading_day.py exit 3 - Sunday, a weekend, so there was no close today",
+      "figures": "Carried from the last session (Friday 11 Dec 2026): Nifty 50 25,921.80 (+202.35, +0.79%) / Sensex 84,605.19 (+765.42, +0.91%) / USD-INR 92.7024 (FBIL reference rate, 1 pm) / gold 24K 1,25,145 per 10 g (-4,012) / silver 999 1,48,788 per kg (-8,617)",
+      "files": "index.html, markets.html, news.html, data/market.json, feed.xml, data/seo-weekly.json, data/tech_watch.json",
+      "note": "No trading day, so nothing was re-closed and nothing was estimated: every figure is Friday's, re-checked on 13 Dec against two independent 11 Dec sources (Nifty/Sensex: Moneycontrol and Zee Business closing bells, also BusinessLine, Sharekhan, Bajaj Broking; rupee: RBI current rates and the MSEI RBI reference-rate archive; bullion: ibjarates.com and Rozbhav/LetsInvest/HinduTone/News2Wealth/Bhavflow). sitemap.xml is unchanged by design: its lastmod dates come from the session date, 2026-12-11, and no new session was published."
     }
   ],
   "entries": [
@@ -423,6 +440,12 @@
         "No stock, fund, target, recommendation or return claim appears anywhere in the brief; the keyfact stays on education and says the page does not tell the reader what to do.",
         "One atomic commit covers every file this run touched (rule from defect D2, 12 Nov 2026)."
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "id": "BRIEF-2026-12-13",
+      "what": "16:30 site market brief carried for the weekend from one payload: Nifty 50 25,921.80 (+202.35, +0.79%), Sensex 84,605.19 (+765.42, +0.91%), RBI/FBIL reference rate 92.7024, IBJA AM gold 1,25,145 per 10 g (-4,012) and silver 1,48,788 per kg (-8,617), all from Friday 11 Dec 2026 and each confirmed by two independent 11 Dec sources on 13 Dec.",
+      "why": "Sunday is not a trading day, so there is no close to publish and no figure to update; the job is to keep the page honest about which session its numbers belong to, which is why the copy names the weekend and the next session rather than implying a fresh close."
     }
   ]
 }
