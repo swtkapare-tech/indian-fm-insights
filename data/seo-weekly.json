@@ -1,11 +1,11 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-16",
-  "end": "2026-12-13",
+  "start": "2026-11-17",
+  "end": "2026-12-14",
   "days": 28
  },
- "pulled": "2026-12-13T16:30:00+05:30",
+ "pulled": "2026-12-14T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
   "query_rows": 0,
@@ -13,12 +13,12 @@
   "page_rows": 3,
   "page_impressions": 3,
   "clicks": 0,
-  "property_impressions": 1,
-  "property_position": 1.0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately and the property total (1 impression at an average position of 1.0) is the figure Search Console reports for the whole property. Clicks are zero across the property for a twentieth consecutive week. The window returned NO query rows at all again, so the query read is empty and nothing is estimated to fill it. The shape is identical to the previous pull (2026-11-14 to 2026-12-11): the same three pages, one impression each, the same three positions. At this volume nothing here is a trend. The property remains effectively invisible: 1 impression in 28 days."
+  "property_impressions": 0,
+  "property_position": null,
+  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately. The property-level aggregation returned NO rows at all this week, while the page dimension returned three pages on one impression each - so the two views do not reconcile and neither is estimated to close the gap. Clicks are zero across the property for a twenty-first consecutive week. The window returned NO query rows again, so the query read is empty and nothing is invented to fill it. At this volume nothing here is a trend: the property remains effectively invisible, at three impressions in 28 days."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twentieth week - and there is not even a query row outside the band to record. The only demand visible at all is over a longer window (1 Sep to 13 Dec 2026: 9 query rows, 32 impressions, best position 39.0), which stays recorded under fallback_window rather than being passed off as this week's read. At page level the homepage ranks 1.0, /articles/xirr-vs-cagr.html 2.0 and /articles/why-gold-prices-move.html 3.0, each on a single impression - positions that say nothing about demand and everything about how little of the site Google has served. The action that helps is eligibility, not wording: the sitemap was resubmitted on 13 Dec 2026 and the two priority lesson pages inspected.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-first week - and there is not even a query row outside the band to record. The only demand visible at all is over a longer window (1 Sep to 14 Dec 2026: 9 query rows, 32 impressions, best position 39.0, zero clicks), which stays recorded under fallback_window rather than being passed off as this week's read. At page level the homepage ranks 1.0, /articles/xirr-vs-cagr.html 2.0 and /articles/why-gold-prices-move.html 3.0, each on a single impression. The action that helps is eligibility, not wording: the sitemap was resubmitted on 14 Dec 2026 and four pages inspected.",
  "queries": [],
  "pages": [
   {
@@ -45,9 +45,9 @@
  ],
  "fallback_window": {
   "start": "2026-09-01",
-  "end": "2026-12-13",
-  "days": 104,
-  "note": "The only window in which Search Console still returns query rows. Re-pulled on 13 Dec 2026 and identical to the previous pull: the same 9 queries, the same 32 impressions, the same positions. Recorded for context, NOT filed as this week's striking-distance list.",
+  "end": "2026-12-14",
+  "days": 105,
+  "note": "The only window in which Search Console still returns query rows. Re-pulled on 14 Dec 2026 and identical to the previous pull: the same 9 queries, the same 32 impressions, the same positions. Recorded for context, NOT filed as this week's striking-distance list.",
   "query_rows": 9,
   "query_impressions": 32,
   "queries": [
@@ -99,8 +99,9 @@
   ]
  },
  "index_inspection": {
-  "pulled": "2026-12-13T16:30:00+05:30",
+  "pulled": "2026-12-14T16:30:00+05:30",
   "sitemap_submitted": true,
+  "sitemap_note": "GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP returned success for https://indianfminsights.site/sitemap.xml on 14 Dec 2026.",
   "pages": [
    {
     "url": "https://indianfminsights.site/articles/what-is-ipo.html",
@@ -117,13 +118,29 @@
     "last_crawl": "2026-11-15",
     "robots": "ALLOWED",
     "canonical_ok": true
+   },
+   {
+    "url": "https://indianfminsights.site/articles/xirr-vs-cagr.html",
+    "coverage": "Submitted and indexed",
+    "verdict": "PASS",
+    "last_crawl": "2026-10-31",
+    "robots": "ALLOWED",
+    "canonical_ok": true
+   },
+   {
+    "url": "https://indianfminsights.site/articles/why-gold-prices-move.html",
+    "coverage": "Submitted and indexed",
+    "verdict": "PASS",
+    "last_crawl": "2026-10-31",
+    "robots": "ALLOWED",
+    "canonical_ok": true
    }
   ],
-  "note": "Both priority lesson pages are unchanged from the 12 Dec inspection: crawled, fetch SUCCESSFUL, robots ALLOWED, indexing allowed, both still held back by Google's own quality decision and not re-crawled since mid-November. Nothing on the site can force the index, so the sitemap was resubmitted and each page inspected once - not re-inspected in a loop."
+  "note": "The two tracked priority lessons (what-is-ipo, what-is-sip) are unchanged from the 13 Dec inspection: crawled, fetch SUCCESSFUL, robots ALLOWED, indexing allowed, both still held back by Google's own quality decision and not re-crawled since mid-November. The two pages that do carry an impression - xirr-vs-cagr and why-gold-prices-move - now report 'Submitted and indexed' with verdict PASS, which is the first time any page on this site has reached that state. Each URL was inspected once, not in a loop."
  },
  "analytics": {
-  "pulled": "2026-12-13T16:30:00+05:30",
+  "pulled": "2026-12-14T16:30:00+05:30",
   "state": "no property",
-  "note": "The Google Analytics connector returned an empty account summary again on 13 Dec 2026: no account, no property, so sessions stay unmeasurable and are never estimated. Setting up a GA4 property is Swati's call, not a run's."
+  "note": "The Google Analytics connector returned an empty account summary again on 14 Dec 2026 (no account, no property), so sessions stay unmeasurable and are never estimated. Setting up a GA4 property is Swati's call, not a run's."
  }
 }
