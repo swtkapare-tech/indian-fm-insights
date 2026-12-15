@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 14 Dec 2026 (window 17 Nov - 14 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned no rows at all. Sitemap resubmitted the same day; what-is-ipo and what-is-sip inspected again and unchanged (Crawled - currently not indexed, last crawled 17 and 15 Nov), while xirr-vs-cagr and why-gold-prices-move now report Submitted and indexed with verdict PASS - the first pages on the site to reach that state. Twenty-first consecutive week with zero clicks."
+  "note": "Pull on 15 Dec 2026 (window 17 Nov - 14 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 where the 14 Dec pull returned no rows at all. Sitemap resubmitted the same day; what-is-ipo and what-is-sip inspected again and unchanged (Crawled - currently not indexed, last crawled 17 and 15 Nov). Twenty-second consecutive week with zero clicks."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-14",
-  "note": "The Analytics connector returned an empty account summary again on 14 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-15",
+  "note": "The Analytics connector returned an empty account summary again on 15 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -417,6 +417,14 @@
    "figures": "Nifty 50 25,931.50 (+9.70, +0.04%) / Sensex 84,602.55 (-2.64, 0.00%) / USD-INR 92.1225 (RBI/FBIL reference rate, 1 pm) / gold 24K 1,26,178 per 10 g (-1,063, -0.84%) / silver 999 1,49,999 per kg (-2,968, -1.94%)",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, all 42 HTML page snapshots, data/seo-weekly.json, data/tech_watch.json",
    "note": "Every figure is this session's own - nothing carried, nothing estimated. Nifty/Sensex: Business Standard, Capital Market, Upstox, India Today and the ET indices board all carry 25,931.50 and 84,602.55 with the same point changes; Zee Business carried 84,601.41 for the Sensex and the BSE provisional close carried by the other five is what is published. Rupee: the RBI current-rates table and NSE's reference-rate statistics row for 14-Dec-2026 both give 92.1225. Bullion: ibjarates.com, Rozbhav and Suwarna give 1,26,178 gold; ibjarates.com, Rozbhav and LetsInvest give 1,49,999 silver; changes measured against IBJA's 11 Dec PM fixing of 1,27,241 and 1,52,967. Realty, pharma, media, auto and metal closes were left out of the movers table because the sources split on their percentages, and a split figure is dropped rather than averaged."
+  },
+  {
+   "date": "2026-12-15",
+   "session": "2026-12-15",
+   "gate": "trading_day.py exit 0 - Tuesday, a trading day",
+   "figures": "Nifty 50 25,900.60 / Sensex 84,459.91 / USD-INR 92.2130 / gold 24K 1,25,956 per 10 g / silver 999 1,48,001 per kg",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml",
+   "note": "No figure was dropped. Capital Market's provisional Sensex close of 84,489.31 conflicted with the 84,459.91 carried by six other 15 Dec reports, so the six-source figure was published and the split is recorded on the Sources panel. Reuters' spot rupee close (91.99) and PTI's provisional print are a different measure from the RBI/FBIL reference rate this page tracks (92.2130) and are excluded, not averaged. Bullion is IBJA's 15 Dec AM benchmark measured against IBJA's 14 Dec PM fixing (1,25,780 / 1,48,282), the immediately preceding fixing."
   }
  ],
  "entries": [
@@ -470,6 +478,12 @@
    "id": "BRIEF-2026-12-14",
    "what": "16:30 site market brief published from one payload for the Monday 14 Dec 2026 close: Nifty 50 25,931.50 (+9.70, +0.04%), Sensex 84,602.55 (-2.64, 0.00%), RBI/FBIL reference rate 92.1225, IBJA AM gold 1,26,178 per 10 g (-1,063, -0.84%) and silver 1,49,999 per kg (-2,968, -1.94%), each confirmed by two independent 14 Dec sources.",
    "why": "The calendar gate says Monday is a trading day, so the page must carry this session's own close rather than the Friday level it had been showing across the weekend. The day's story is a flat index over a split market - the Nifty moved 0.04% while the PSU bank index fell 2.59% on the Supreme Court pension direction - and the brief says so without naming a stock, a fund, a target or a return."
+  },
+  {
+   "date": "2026-12-15",
+   "id": "BRIEF-2026-12-15",
+   "what": "16:30 site market brief published from one payload for the Tuesday 15 Dec 2026 close: Nifty 50 25,900.60 (-30.90, -0.12%), Sensex 84,459.91 (-142.64, -0.17%), RBI/FBIL reference rate 92.2130, IBJA AM gold 1,25,956 per 10 g (+176, +0.14%) and silver 1,48,001 per kg (-281, -0.19%), each confirmed by two independent 15 Dec sources. Same payload written to all six files the site reads.",
+   "why": "The calendar gate says Tuesday is a trading day, so the page carries this session's own close rather than Monday's. The brief also splits the day by sector (pharma and auto up, media, oil & gas, banks and IT down) because the headline index move of 0.12% hides a much wider spread inside it - that gap is the educational point, and the page still makes no recommendation."
   }
  ]
 }
