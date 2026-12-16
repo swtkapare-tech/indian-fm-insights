@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 15 Dec 2026 (window 17 Nov - 14 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 where the 14 Dec pull returned no rows at all. Sitemap resubmitted the same day; what-is-ipo and what-is-sip inspected again and unchanged (Crawled - currently not indexed, last crawled 17 and 15 Nov). Twenty-second consecutive week with zero clicks."
+  "note": "Pull on 16 Dec 2026 (window 19 Nov - 16 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 15 Dec pull, because the property is still too small for the read to move. Twenty-third consecutive week with zero clicks. Sitemap resubmitted on 16 Dec 2026; what-is-ipo and what-is-sip inspected again and unchanged (Crawled - currently not indexed, last crawled 17 and 15 Nov 2026, robots ALLOWED, fetch SUCCESSFUL). The longer 1 Sep - 16 Dec window is unchanged too: 9 query rows, 32 impressions, best position 39.0."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-15",
-  "note": "The Analytics connector returned an empty account summary again on 15 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-16",
+  "note": "The Analytics connector returned an empty account summary again on 16 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -311,6 +311,11 @@
    "date": "2026-12-14",
    "what": "Site Market Brief refresh - trading day, first full close since Friday 11 Dec",
    "detail": "Calendar gate exit 0 (trading_day.py: Monday, a trading day). All five figures taken from the 14 Dec 2026 session and each confirmed against two independent same-date sources before anything was written. Built through tools/site_update.py from one payload, so the cards, the homepage lead, the glance table, the markets heading, keypoints, brief, movers, bullion, the sidebar snapshot, the news snapshot, the sources block, data/market.json, sitemap.xml and feed.xml all moved together; the inline ticker snapshot was rewritten on all 42 HTML pages. tools/site_check.py reports PASS (session 2026-12-14, 5 quotes, 28 news cards). Search Console: zero query rows for a twenty-first week, zero clicks, three page impressions; sitemap resubmitted; four pages inspected, and xirr-vs-cagr plus why-gold-prices-move now report Submitted and indexed (PASS)."
+  },
+  {
+   "date": "2026-12-16",
+   "what": "Site Market Brief refresh - trading day, a real close published",
+   "detail": "Calendar gate exit 0 (Wednesday 16 Dec 2026, a listed trading day), so the brief carries this session's own levels: Nifty 50 25,666.70, Sensex 83,537.32, rupee 91.9857, gold 1,25,211, silver 1,46,767. Each of the five was verified against at least two independent sources carrying the 16 Dec date before anything was written. One atomic commit across index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml and all 42 HTML page snapshots, then data/seo-weekly.json and data/tech_watch.json. tools/site_check.py returned PASS (session 2026-12-16, 5 quotes, 31 news cards) before the commit and the six committed files were re-read from the remote and matched digit for digit. Three news cards were added for 16 Dec (the market close, the IBJA bullion benchmark and the FBIL rupee fixing) so the news page stops ageing. Search Console: zero query rows for a twenty-third week, 1 property impression, zero clicks; sitemap resubmitted; what-is-ipo and what-is-sip still Crawled - currently not indexed."
   }
  ],
  "site_brief_log": [
@@ -425,6 +430,14 @@
    "figures": "Nifty 50 25,900.60 / Sensex 84,459.91 / USD-INR 92.2130 / gold 24K 1,25,956 per 10 g / silver 999 1,48,001 per kg",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml",
    "note": "No figure was dropped. Capital Market's provisional Sensex close of 84,489.31 conflicted with the 84,459.91 carried by six other 15 Dec reports, so the six-source figure was published and the split is recorded on the Sources panel. Reuters' spot rupee close (91.99) and PTI's provisional print are a different measure from the RBI/FBIL reference rate this page tracks (92.2130) and are excluded, not averaged. Bullion is IBJA's 15 Dec AM benchmark measured against IBJA's 14 Dec PM fixing (1,25,780 / 1,48,282), the immediately preceding fixing."
+  },
+  {
+   "date": "2026-12-16",
+   "session": "2026-12-16",
+   "gate": "trading_day.py exit 0 - Wednesday, a trading day, so a real close exists",
+   "figures": "Nifty 50 25,666.70 (-233.90, -0.90%) / Sensex 83,537.32 (-922.59, -1.09%) / USD-INR 91.9857 (RBI/FBIL reference rate, 1 pm, against 92.2130 on 15 Dec) / gold 24K 1,25,211 per 10 g (-480, -0.38%) / silver 999 1,46,767 per kg (-1,479, -1.00%)",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, all 42 HTML page snapshots, data/seo-weekly.json, data/tech_watch.json",
+   "note": "Every figure is this session's own - nothing carried, nothing estimated. Nifty/Sensex: The Hindu BusinessLine, Moneycontrol, Business Standard, NDTV Profit, BusinessToday and Zee Business all carry 25,666.70 and 83,537.32 with the same point changes; the 15:30-15:35 closing-auction prints of 25,652.20 and 83,530.66 are the auction, not the settled close, and Capital Market's provisional 83,536.51 is 81 paise below the settled level. Sectors from NSE's own index watch as on 16 Dec 15:40 IST, matched by Capital Market, ScreenerCharts, Downstox and CompanyStockPrice. Rupee: RBI's current-rates table and NSE's reference-rate row both carry 91.9857 for 16-Dec-2026; Reuters' spot close of 92.09 is a different measure and moved the other way, so both are reported and neither is reconciled. Bullion: ibjarates.com, News2Wealth, TrackLivePrice and Rozbhav all carry IBJA's 16 Dec AM 1,25,211 and 1,46,767, with TrackLivePrice's -0.38% and -1.00% agreeing with ours against the 15 Dec PM fixing."
   }
  ],
  "entries": [
