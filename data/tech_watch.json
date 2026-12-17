@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 16 Dec 2026 (window 19 Nov - 16 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 15 Dec pull, because the property is still too small for the read to move. Twenty-third consecutive week with zero clicks. Sitemap resubmitted on 16 Dec 2026; what-is-ipo and what-is-sip inspected again and unchanged (Crawled - currently not indexed, last crawled 17 and 15 Nov 2026, robots ALLOWED, fetch SUCCESSFUL). The longer 1 Sep - 16 Dec window is unchanged too: 9 query rows, 32 impressions, best position 39.0."
+  "note": "Pull on 17 Dec 2026 (window 20 Nov - 17 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 16 Dec pull, because the property is still too small for the read to move. Twenty-fourth consecutive week with zero clicks. Sitemap resubmitted on 17 Dec 2026; what-is-ipo and what-is-sip inspected again and unchanged (Crawled - currently not indexed, robots ALLOWED, fetch SUCCESSFUL). The longer 1 Sep - 17 Dec window is unchanged too: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market'."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-16",
-  "note": "The Analytics connector returned an empty account summary again on 16 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-17",
+  "note": "The Analytics connector returned an empty account list again on 17 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -316,6 +316,11 @@
    "date": "2026-12-16",
    "what": "Site Market Brief refresh - trading day, a real close published",
    "detail": "Calendar gate exit 0 (Wednesday 16 Dec 2026, a listed trading day), so the brief carries this session's own levels: Nifty 50 25,666.70, Sensex 83,537.32, rupee 91.9857, gold 1,25,211, silver 1,46,767. Each of the five was verified against at least two independent sources carrying the 16 Dec date before anything was written. One atomic commit across index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml and all 42 HTML page snapshots, then data/seo-weekly.json and data/tech_watch.json. tools/site_check.py returned PASS (session 2026-12-16, 5 quotes, 31 news cards) before the commit and the six committed files were re-read from the remote and matched digit for digit. Three news cards were added for 16 Dec (the market close, the IBJA bullion benchmark and the FBIL rupee fixing) so the news page stops ageing. Search Console: zero query rows for a twenty-third week, 1 property impression, zero clicks; sitemap resubmitted; what-is-ipo and what-is-sip still Crawled - currently not indexed."
+  },
+  {
+   "date": "2026-12-17",
+   "what": "Site Market Brief refresh - Thursday trading day, verified close published",
+   "detail": "Calendar gate exit 0. Five figures each verified against two independent 17 Dec 2026 sources: Nifty 50 25,660.25 and Sensex 83,586.55 (Zee Business, The Hindu BusinessLine, DSIJ, FinMinutes, ETBFSI, ResearchAndInvest), USD/INR 92.1442 (RBI current-rates table, NSE reference-rate row), gold 1,25,494 and silver 1,48,890 (ibjarates.com, Bhavflow, Rozbhav, Rakhewal, MyBankIFSCCode). Brent dropped as a split figure. GSC: zero query rows, three page impressions, zero clicks, empty striking-distance list; sitemap resubmitted, two priority lesson pages inspected. GA: still no property."
   }
  ],
  "site_brief_log": [
@@ -438,6 +443,14 @@
    "figures": "Nifty 50 25,666.70 (-233.90, -0.90%) / Sensex 83,537.32 (-922.59, -1.09%) / USD-INR 91.9857 (RBI/FBIL reference rate, 1 pm, against 92.2130 on 15 Dec) / gold 24K 1,25,211 per 10 g (-480, -0.38%) / silver 999 1,46,767 per kg (-1,479, -1.00%)",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, all 42 HTML page snapshots, data/seo-weekly.json, data/tech_watch.json",
    "note": "Every figure is this session's own - nothing carried, nothing estimated. Nifty/Sensex: The Hindu BusinessLine, Moneycontrol, Business Standard, NDTV Profit, BusinessToday and Zee Business all carry 25,666.70 and 83,537.32 with the same point changes; the 15:30-15:35 closing-auction prints of 25,652.20 and 83,530.66 are the auction, not the settled close, and Capital Market's provisional 83,536.51 is 81 paise below the settled level. Sectors from NSE's own index watch as on 16 Dec 15:40 IST, matched by Capital Market, ScreenerCharts, Downstox and CompanyStockPrice. Rupee: RBI's current-rates table and NSE's reference-rate row both carry 91.9857 for 16-Dec-2026; Reuters' spot close of 92.09 is a different measure and moved the other way, so both are reported and neither is reconciled. Bullion: ibjarates.com, News2Wealth, TrackLivePrice and Rozbhav all carry IBJA's 16 Dec AM 1,25,211 and 1,46,767, with TrackLivePrice's -0.38% and -1.00% agreeing with ours against the 15 Dec PM fixing."
+  },
+  {
+   "date": "2026-12-17",
+   "session": "2026-12-17",
+   "gate": "trading_day.py exit 0 - Thursday, a trading day",
+   "figures": "Nifty 50 25,660.25 / Sensex 83,586.55 / USD-INR 92.1442 / gold 24K 1,25,494 per 10 g / silver 999 1,48,890 per kg",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml",
+   "note": "All five figures double-sourced on the 17 Dec date. Bullion change measured against IBJA's 16 Dec PM fixing (1,24,896 / 1,45,902), the page's standing baseline; one outlet reports +283 / +2,123 because it uses the 16 Dec AM session instead, and that is stated on the page rather than hidden. Upstox's auction prints (25,662.55 / 83,641.06, then 25,636.50) are noted and not carried as the close."
   }
  ],
  "entries": [
@@ -497,6 +510,12 @@
    "id": "BRIEF-2026-12-15",
    "what": "16:30 site market brief published from one payload for the Tuesday 15 Dec 2026 close: Nifty 50 25,900.60 (-30.90, -0.12%), Sensex 84,459.91 (-142.64, -0.17%), RBI/FBIL reference rate 92.2130, IBJA AM gold 1,25,956 per 10 g (+176, +0.14%) and silver 1,48,001 per kg (-281, -0.19%), each confirmed by two independent 15 Dec sources. Same payload written to all six files the site reads.",
    "why": "The calendar gate says Tuesday is a trading day, so the page carries this session's own close rather than Monday's. The brief also splits the day by sector (pharma and auto up, media, oil & gas, banks and IT down) because the headline index move of 0.12% hides a much wider spread inside it - that gap is the educational point, and the page still makes no recommendation."
+  },
+  {
+   "date": "2026-12-17",
+   "id": "BRIEF-2026-12-17",
+   "what": "16:30 site market brief published from one payload for the Thursday 17 Dec 2026 close: Nifty 50 25,660.25 (-6.45, -0.03%), Sensex 83,586.55 (+49.23, +0.06%), RBI/FBIL reference rate 92.1442, IBJA AM gold 1,25,494 per 10 g (+598, +0.48%) and silver 1,48,890 per kg (+2,988, +2.05%), each confirmed by two independent 17 Dec sources. Same payload written to all six files the site reads, including the embedded ifm-snapshot JSON on all three pages.",
+   "why": "The calendar gate says Thursday is a trading day, so the page carries this session's own close rather than Wednesday's. The day's lesson is a flat headline over a split market - the Nifty moved 0.03% while pharma rose 1.37% and IT fell 2.10% - and the brief says so without naming a stock, a fund, a target or a return. The Brent level was dropped because two sources split on it (88.10 vs 85.81) and only the direction is reported."
   }
  ]
 }

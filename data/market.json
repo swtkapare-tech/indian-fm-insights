@@ -1,52 +1,52 @@
 {
-  "as_of": "2026-12-16T15:30:00+05:30",
-  "label": "Verified close",
-  "note": "Refreshed at 16:30 IST on Wednesday 16 December 2026, a trading day: the exchanges and IBJA both published a close. Every figure below is that session's, and each one was checked against two independent sources carrying the 16 December 2026 date. Nothing here is a live price and nothing is estimated.",
-  "session": {
-    "date": "2026-12-16",
-    "label": "Wednesday, 16 December 2026",
-    "status": "Trading day: the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark. These are Wednesday 16 December 2026's closing levels. The next session is Thursday 17 December 2026."
+ "as_of": "2026-12-17T15:30:00+05:30",
+ "label": "Verified close",
+ "note": "Refreshed at 16:30 IST on Thursday 17 December 2026, a trading day: the exchanges and IBJA both published a close. Every figure below is that session's, and each one was checked against two independent sources carrying the 17 December 2026 date. Nothing here is a live price and nothing is estimated.",
+ "session": {
+  "date": "2026-12-17",
+  "label": "Thursday 17 December 2026",
+  "status": "Trading day: the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark. These are Thursday 17 December 2026's closing levels. The next session is Friday 18 December 2026."
+ },
+ "updated": "2026-12-17T16:30:00+05:30",
+ "quotes": {
+  "nifty": {
+   "value": 25660.25,
+   "change": -6.45,
+   "pct": -0.03,
+   "dp": 2
   },
-  "updated": "2026-12-16T16:30:00+05:30",
-  "quotes": {
-    "nifty": {
-      "value": 25666.7,
-      "change": -233.9,
-      "pct": -0.9,
-      "dp": 2
-    },
-    "sensex": {
-      "value": 83537.32,
-      "change": -922.59,
-      "pct": -1.09,
-      "dp": 2
-    },
-    "usdinr": {
-      "value": 91.9857,
-      "change": -0.2273,
-      "pct": -0.25,
-      "dp": 4
-    },
-    "gold": {
-      "value": 125211,
-      "change": -480,
-      "pct": -0.38,
-      "dp": 0
-    },
-    "silver": {
-      "value": 146767,
-      "change": -1479,
-      "pct": -1.0,
-      "dp": 0
-    }
+  "sensex": {
+   "value": 83586.55,
+   "change": 49.23,
+   "pct": 0.06,
+   "dp": 2
   },
-  "sources": [
-    "Trading day, not a carried figure. Wednesday 16 December 2026 is a listed trading day on this pipeline's own calendar, the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark. All five figures are this session's own, each checked against two independent sources carrying the 16 December 2026 date. Nothing is estimated and nothing is carried forward from an earlier session.",
-    "Nifty 50 close 25,666.70 (-233.90, -0.90%) and Sensex close 83,537.32 (-922.59, -1.09%) - The Hindu BusinessLine's 16 Dec 2026 market highlights (updated 16:19 IST), Moneycontrol's 16 Dec 2026 closing bell (16:13 IST), Business Standard's 16 Dec 2026 live close (15:43 IST), NDTV Profit's 16 Dec 2026 market wrap, BusinessToday's 16 Dec 2026 closing bell (16:16 IST) and Zee Business's 16 Dec 2026 closing bell (15:48 IST) all carry both levels and both point changes. Two readings taken during the 15:30-15:35 closing auction session quoted the Nifty at 25,652.20 and the Sensex at 83,530.66; those are the auction print, not the settled close, and the figure carried by the six reports above is the one published here. Capital Market's 16 Dec 2026 provisional close put the Sensex at 83,536.51, 81 paise below the settled level.",
-    "Sector closes (Nifty PSU Bank 9,231.45, -360.00, -3.75%; Nifty IT 32,949.80, -917.25, -2.71%; Nifty Bank 63,250.95, -830.80, -1.30%; Nifty FMCG 48,712.30, +136.00, +0.28%; Nifty Metal 11,647.00, +6.90, +0.06%) - NSE's own index watch as on 16 Dec 2026 (15:40 IST), Capital Market's 16 Dec 2026 quick wrap, ScreenerCharts' 16 Dec 2026 market wrap, Downstox's 16 Dec 2026 close table and CompanyStockPrice's 16 Dec 2026 index board carry the same closes and the same percentages. The broader direction is confirmed by Moneycontrol's and Business Standard's 16 Dec 2026 reports: every sectoral index ended lower except FMCG, with PSU Bank the worst performer, followed by IT, auto and oil & gas. Nifty Auto (28,539.80, -1.27%), Nifty Oil & Gas (10,902.40, -1.58%) and Nifty Pharma (30,808.05, -0.61%) are left out of the table; the remaining sector closes are left out because the sources split on their exact points, and a split figure is dropped rather than averaged.",
-    "Intraday range (Nifty open 25,791.15, high 25,880.40, low 25,637.00) - NSE's index watch as on 16 Dec 2026 (15:40 IST), PSI's 16 Dec 2026 close note and Downstox's 16 Dec 2026 table carry the same Nifty open, high and low. Moneycontrol's 16 Dec 2026 report independently places the intraday low at 25,637.",
-    "The day's context - negative global cues with the dollar index at its highest since March 2025 on Federal Reserve rate-hike bets, the unresolved final tariff structure of the India-US interim trade agreement, and crude oil at a four-month low - Moneycontrol's, Business Standard's, NDTV Profit's, BusinessToday's, Zee Business's and Upstox's 16 Dec 2026 reports. Upstox's 16 Dec 2026 wrap attributes the selling to global sentiment with US Treasuries offering better returns; Moneycontrol's 16 Dec 2026 report names the tariff structure as the overhang and the crude decline as the cushion.",
-    "Rupee 91.9857 per US dollar - the RBI/FBIL reference rate fixed at 1:00 pm on 16 Dec 2026, read from the RBI's current-rates table on rbi.org.in (as at 1.00pm of December 16, 2026, source FBIL) and from NSE's currency reference-rate row for 16-Dec-2026; both carry 91.9857. The comparison is the 15 Dec 2026 reference rate of 92.2130, as published by the RBI's current-rates table and NSE's reference-rate table for trade date 15-Dec-2026. Reuters' spot close (92.09, carried by The Hindu BusinessLine) and PTI's provisional interbank print are a different measure and are not the figure this page tracks; Reuters' reading moved the other way from the reference rate on the day, and both are reported here rather than reconciled.",
-    "Bullion 1,25,211 per 10 g for 24K 999 gold and 1,46,767 per kg for 999 silver - IBJA's 16 Dec 2026 AM (12:00 IST) benchmark as published in the ibjarates.com rate table, and reproduced with the same session label and the same AM column by News2Wealth (latest available benchmark 16 Dec 2026 AM), TrackLivePrice (IBJA opening rate of Wed, 16 Dec 2026, 12:45 IST) and Rozbhav (IBJA 16 Dec 2026 AM session, published 12:00 PM IST). Changes are measured against IBJA's 15 December 2026 PM fixing of 1,25,691 and 1,48,246, the immediately preceding IBJA fixing and the baseline this page has measured against since the brief began; TrackLivePrice's 16 Dec change column (-480 for gold, -1,479 for silver, -0.38% and -1.00%) agrees with both of ours."
-  ]
+  "usdinr": {
+   "value": 92.1442,
+   "change": 0.1585,
+   "pct": 0.17,
+   "dp": 4
+  },
+  "gold": {
+   "value": 125494,
+   "change": 598,
+   "pct": 0.48,
+   "dp": 0
+  },
+  "silver": {
+   "value": 148890,
+   "change": 2988,
+   "pct": 2.05,
+   "dp": 0
+  }
+ },
+ "sources": [
+  "Trading day, not a carried figure. Thursday 17 December 2026 is a listed trading day on this pipeline's own calendar, the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark. All five figures are this session's own, each checked against two independent sources carrying the 17 December 2026 date. Nothing is estimated and nothing is carried forward from an earlier session.",
+  "Nifty 50 close 25,660.25 (-6.45, -0.03%) and Sensex close 83,586.55 (+49.23, +0.06%) - Zee Business's 17 Dec 2026 closing bell (15:50 IST), The Hindu BusinessLine's 17 Dec 2026 market highlights (updated 16:16 IST), DSIJ's 17 Dec 2026 closing bell (16:05 IST), FinMinutes' 17 Dec 2026 closing bell (16:00 IST), ETBFSI/IANS' 17 Dec 2026 report (16:12 IST) and ResearchAndInvest's 17 Dec 2026 session table all carry both levels and both point changes. Upstox's 17 Dec 2026 wrap quotes a 3:30 pm print of 25,662.55 and 83,641.06 and then a post-auction reading of 25,636.50; those are auction prints, not the settled close, and the figure carried by the six reports above is the one published here.",
+  "Sector moves (Nifty Pharma +1.37%, Nifty Energy +0.78%, Nifty PSU Bank +0.58%, Nifty Bank +0.52% at 63,579.75, Nifty Media +0.36%, Nifty FMCG +0.35%, Nifty Financial Services -0.06%, Nifty Realty -0.28%, Nifty Auto -0.36%, Nifty Metal -0.48%, Nifty IT -2.10% at 32,258.30) - DSIJ's 17 Dec 2026 closing-bell sector table and FinMinutes' 17 Dec 2026 closing bell carry the same percentage for all 12 tracked indices, and NSE's own index watch as on 17 Dec 2026 (15:40 IST), The Economic Times' Nifty IT page (16:15 IST), LiveMint's Nifty IT page (15:39 IST) and Yahoo Finance's Nifty IT close independently carry the Nifty IT level and its -691.50 points. Nifty Bank's level is carried by FinMinutes' and Jivani Markets' 17 Dec 2026 session tables. Sector closes whose levels the sources split on are left out of the table, and only their percentage move is reported.",
+  "Intraday range (Nifty open 25,596.20, high 25,679.65, low 25,455.90; Sensex open 83,407.57, high 83,669.79, low 82,946.72) - ResearchAndInvest's 17 Dec 2026 session table carries all six levels, and Zee Business's 17 Dec 2026 closing bell and DSIJ's 17 Dec 2026 closing bell independently carry the same two lows and the same two highs. The Sensex recovered 639.83 points and the Nifty 204.35 points off those lows before the close.",
+  "The day's context - crude oil rebounding over two sessions on concern about possible supply disruption in the Middle East, and concern that US interest rates stay higher for longer - DSIJ's, Zee Business's, The Hindu BusinessLine's, ETBFSI's and Upstox's 17 Dec 2026 reports. DSIJ's 17 Dec 2026 report puts Brent at USD 88.10 after a near-6% two-day climb, while FinMinutes' 17 Dec 2026 closing bell carries Brent at 85.81, so the level is dropped as split and only the direction is reported.",
+  "Rupee 92.1442 per US dollar - the RBI/FBIL reference rate fixed at 1:00 pm on 17 Dec 2026, read from the RBI's current-rates table on rbi.org.in (as at 1.00pm of December 17, 2026, source FBIL) and from NSE's currency reference-rate row for 17-Dec-2026; both carry 92.1442. The comparison is the 16 Dec 2026 reference rate of 91.9857, as published by the RBI's current-rates table and NSE's reference-rate table for trade date 16-Dec-2026. Reuters' spot quote (about 92.18, carried by The Hindu BusinessLine) and FinMinutes' spot USD/INR of 92.29 are a different measure and are not the figure this page tracks.",
+  "Bullion 1,25,494 per 10 g for 24K 999 gold and 1,48,890 per kg for 999 silver - IBJA's 17 Dec 2026 AM (12:00 IST) benchmark as published in the ibjarates.com rate table (AM column: Gold 999 125494, Silver 999 148890), and reproduced with the same session label and the same AM column by Bhavflow (IBJA rates last published 17 Dec 2026), Rozbhav (IBJA 17 Dec 2026 AM session, published 12:00 PM IST), Rakhewal Daily and MyBankIFSCCode (IBJA AM, effective 17 December 2026). Changes are measured against IBJA's 16 December 2026 PM fixing of 1,24,896 and 1,45,902, the immediately preceding IBJA fixing and the baseline this page has measured against since the brief began; Rozbhav's 17 Dec change column (+598 for gold, +2,988 for silver, +0.48% and +2.05%) agrees with both of ours. One outlet, goldpricetoday.co.in, reports +283 and +2,123 because it measures against the 16 December AM session instead of the PM; that is a different baseline and not the one used here."
+ ]
 }
