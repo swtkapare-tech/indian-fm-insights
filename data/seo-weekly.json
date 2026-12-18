@@ -1,11 +1,11 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-20",
-  "end": "2026-12-17",
+  "start": "2026-11-21",
+  "end": "2026-12-18",
   "days": 28
  },
- "pulled": "2026-12-17T16:30:00+05:30",
+ "pulled": "2026-12-18T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
   "query_rows": 0,
@@ -15,10 +15,10 @@
   "clicks": 0,
   "property_impressions": 1,
   "property_position": 1.0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately. This pull matches the 16 Dec pull: the property-level aggregation returned ONE impression at position 1.0, the page dimension returned three pages on one impression each, and the query dimension returned NO rows. Clicks are zero across the property for a twenty-fourth consecutive week. At this volume nothing here is a trend: the property remains effectively invisible, at three page impressions in 28 days, and nothing is invented to fill the query read."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately. This pull repeats the 17 Dec pull exactly: the property-level aggregation returned ONE impression at position 1.0, the page dimension returned three pages on one impression each, and the query dimension returned NO rows. Clicks are zero across the property for a twenty-fifth consecutive week. At this volume nothing here is a trend: the property remains effectively invisible, at three page impressions in 28 days, and nothing is invented to fill the query read."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-fourth week, and there is not even a query row outside the band to record in this window. The only demand visible at all is over a longer window (1 Sep to 17 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), re-pulled on 17 Dec 2026 and identical to the previous pull; it stays recorded under fallback_window rather than being passed off as this week's read. At page level over that longer window the homepage ranks 4.4 on 5 impressions, /articles/why-gold-prices-move.html 4.5 on 2, /articles/xirr-vs-cagr.html 26.8 on 13, /articles/what-is-ipo.html 54.6 on 25, /articles/what-is-sip.html 57.0 on 6 and /articles/market-falls-sip.html 57.3 on 3. The action that helps is eligibility, not wording: the sitemap was resubmitted on 17 Dec 2026 and the two priority lesson pages were inspected again, both still 'Crawled - currently not indexed'.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-fifth week, and there is not even a query row outside the band to record in this window. The only demand visible at all is over a longer window (1 Sep to 18 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), which is filed in fallback_window rather than treated as striking distance.",
  "pages_this_window": [
   {
    "page": "https://indianfminsights.site/",
@@ -41,7 +41,7 @@
  ],
  "fallback_window": {
   "start": "2026-09-01",
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "query_rows": 9,
   "query_impressions": 32,
   "best_position": 39.0,
@@ -102,7 +102,7 @@
     "clicks": 0
    }
   ],
-  "note": "Every row here sits beyond position 39, so none of it is striking distance - it is demand that exists but is nowhere near page 1. Recorded, not promoted: the 28-day read above stays the week's filed list."
+  "note": "Every row here sits beyond position 39, so none of it is striking distance - it is demand that exists but ranks far too low to earn a click. Filed unchanged this week: the 28-day query dimension still returns nothing, so the longer window remains the only evidence that Google associates any query with this property."
  },
  "sitemap": {
   "path": "https://indianfminsights.site/sitemap.xml",
@@ -110,12 +110,12 @@
   "indexed": 0,
   "errors": 0,
   "warnings": 0,
-  "last_submitted": "2026-12-17T16:30:00+05:30",
-  "note": "Resubmitted on 17 Dec 2026 while the property still earns no meaningful impressions. The submitted count is 45 URLs and the lastmod of the three refreshed pages is the 17 Dec session date."
+  "last_submitted": "2026-12-18T16:30:00+05:30",
+  "note": "Resubmitted on 18 Dec 2026 while the property still earns no meaningful impressions. The submitted count is 45 URLs, 0 errors and 0 warnings, and the lastmod of the three refreshed pages is the 18 Dec session date. Search Console's last download of the file was 17 Dec 2026 11:07 UTC, i.e. the 17 Dec push."
  },
  "analytics": {
   "state": "no property",
-  "checked": "2026-12-17",
-  "note": "The Analytics connector returned an empty account list again on 17 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; GA remains a when-available input."
+  "checked": "2026-12-18",
+  "note": "The Analytics connector returned an empty account list again on 18 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; GA remains a when-available input."
  }
 }

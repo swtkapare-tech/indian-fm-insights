@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 17 Dec 2026 (window 20 Nov - 17 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 16 Dec pull, because the property is still too small for the read to move. Twenty-fourth consecutive week with zero clicks. Sitemap resubmitted on 17 Dec 2026; what-is-ipo and what-is-sip inspected again and unchanged (Crawled - currently not indexed, robots ALLOWED, fetch SUCCESSFUL). The longer 1 Sep - 17 Dec window is unchanged too: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market'."
+  "note": "Pull on 18 Dec 2026 (window 21 Nov - 18 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 17 Dec pull for a twenty-fifth consecutive week. Sitemap resubmitted (45 URLs, 0 errors). Inspection of the two priority lesson pages still returns 'Crawled - currently not indexed' with indexing allowed and robots allowed: what-is-ipo last crawled 17 Nov 2026, what-is-sip 15 Nov 2026. Until Google indexes them there is nothing for the query read to show."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-17",
-  "note": "The Analytics connector returned an empty account list again on 17 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Setting up GA4 is Swati's call, not a run's."
+  "checked": "2026-12-18",
+  "note": "The Analytics connector returned an empty account list again on 18 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -321,6 +321,11 @@
    "date": "2026-12-17",
    "what": "Site Market Brief refresh - Thursday trading day, verified close published",
    "detail": "Calendar gate exit 0. Five figures each verified against two independent 17 Dec 2026 sources: Nifty 50 25,660.25 and Sensex 83,586.55 (Zee Business, The Hindu BusinessLine, DSIJ, FinMinutes, ETBFSI, ResearchAndInvest), USD/INR 92.1442 (RBI current-rates table, NSE reference-rate row), gold 1,25,494 and silver 1,48,890 (ibjarates.com, Bhavflow, Rozbhav, Rakhewal, MyBankIFSCCode). Brent dropped as a split figure. GSC: zero query rows, three page impressions, zero clicks, empty striking-distance list; sitemap resubmitted, two priority lesson pages inspected. GA: still no property."
+  },
+  {
+   "date": "2026-12-18",
+   "what": "Site Market Brief refresh - Friday trading day, verified close published",
+   "detail": "Calendar gate exit 0 (Friday 18 Dec 2026, a listed trading day). Five figures each verified against two independent 18 Dec 2026 sources: Nifty 50 25,728.55 and Sensex 83,654.40 (The Hindu BusinessLine, Moneycontrol, PTI via The Hans India, Business Standard, FinMinutes, Capital Market, ET, NDTV Profit), USD/INR 92.3659 (RBI current-rates table, NSE reference-rate statistics), gold 1,25,615 and silver 1,48,065 (ibjarates.com, Bhavflow, Rozbhav, News2Wealth, Moneycontrol). Brent's level dropped as split; the PSU Bank index percentage dropped as split (over 3% vs 1-2%); the realty index percentage dropped as split (1.6% vs nearly 2%). GSC: zero query rows, three page impressions, zero clicks, empty striking-distance list for a twenty-fifth week; sitemap resubmitted, two priority lesson pages inspected and still Crawled - currently not indexed. GA still returns no account and no property. Three news cards added for 18 Dec so the news page does not age."
   }
  ],
  "site_brief_log": [
@@ -451,6 +456,14 @@
    "figures": "Nifty 50 25,660.25 / Sensex 83,586.55 / USD-INR 92.1442 / gold 24K 1,25,494 per 10 g / silver 999 1,48,890 per kg",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml",
    "note": "All five figures double-sourced on the 17 Dec date. Bullion change measured against IBJA's 16 Dec PM fixing (1,24,896 / 1,45,902), the page's standing baseline; one outlet reports +283 / +2,123 because it uses the 16 Dec AM session instead, and that is stated on the page rather than hidden. Upstox's auction prints (25,662.55 / 83,641.06, then 25,636.50) are noted and not carried as the close."
+  },
+  {
+   "date": "2026-12-18",
+   "session": "2026-12-18",
+   "gate": "trading_day.py exit 0 - Friday, a trading day, so a real close exists",
+   "figures": "Nifty 50 25,728.55 (+68.30, +0.27%) / Sensex 83,654.40 (+67.85, +0.08%) / USD-INR 92.3659 (RBI/FBIL reference rate, 1 pm, against 92.1442 on 17 Dec) / gold 24K 1,25,615 per 10 g (+67, +0.05%) / silver 999 1,48,065 per kg (-1,207, -0.81%)",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, all HTML page snapshots, data/seo-weekly.json, data/tech_watch.json",
+   "note": "Every figure is this session's own - nothing carried, nothing estimated. Nifty/Sensex: eight outlets carry 25,728.55 and 83,654.40 with the same point changes, and both reconcile with the 17 Dec levels this page published (25,660.25 + 68.30; 83,586.55 + 67.85). Rupee: RBI's current-rates table and NSE's reference-rate statistics both carry 92.3659 for 18-Dec-2026; FinMinutes' spot 92.31 is a different measure and is not the figure this page tracks. Bullion: ibjarates.com, Bhavflow, Rozbhav, News2Wealth and Moneycontrol all carry IBJA's 18 Dec AM 1,25,615 and 1,48,065, with Rozbhav's +67 / -1,207 and +0.05% / -0.81% agreeing with ours against the 17 Dec PM fixing of 1,25,548 and 1,49,272. IBJA's 18 Dec PM fixing was not published at 16:30 IST and is not invented. tools/site_check.py PASS before the commit."
   }
  ],
  "entries": [
