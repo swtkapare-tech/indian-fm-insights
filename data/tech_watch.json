@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 18 Dec 2026 (window 21 Nov - 18 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 17 Dec pull for a twenty-fifth consecutive week. Sitemap resubmitted (45 URLs, 0 errors). Inspection of the two priority lesson pages still returns 'Crawled - currently not indexed' with indexing allowed and robots allowed: what-is-ipo last crawled 17 Nov 2026, what-is-sip 15 Nov 2026. Until Google indexes them there is nothing for the query read to show."
+  "note": "Pull on 19 Dec 2026 (window 21 Nov - 18 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 18 Dec pull for a twenty-sixth consecutive week. Sitemap resubmitted on 19 Dec 2026 (45 URLs, 0 errors). Inspection of the two priority lesson pages still returns 'Crawled - currently not indexed' with indexing allowed and robots allowed: what-is-ipo last crawled 17 Nov 2026, what-is-sip 15 Nov 2026, unchanged since the 18 Dec check. Until Google indexes them there is nothing for the query read to show."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-18",
-  "note": "The Analytics connector returned an empty account list again on 18 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
+  "checked": "2026-12-19",
+  "note": "The Analytics connector returned an empty account list again on 19 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -326,6 +326,11 @@
    "date": "2026-12-18",
    "what": "Site Market Brief refresh - Friday trading day, verified close published",
    "detail": "Calendar gate exit 0 (Friday 18 Dec 2026, a listed trading day). Five figures each verified against two independent 18 Dec 2026 sources: Nifty 50 25,728.55 and Sensex 83,654.40 (The Hindu BusinessLine, Moneycontrol, PTI via The Hans India, Business Standard, FinMinutes, Capital Market, ET, NDTV Profit), USD/INR 92.3659 (RBI current-rates table, NSE reference-rate statistics), gold 1,25,615 and silver 1,48,065 (ibjarates.com, Bhavflow, Rozbhav, News2Wealth, Moneycontrol). Brent's level dropped as split; the PSU Bank index percentage dropped as split (over 3% vs 1-2%); the realty index percentage dropped as split (1.6% vs nearly 2%). GSC: zero query rows, three page impressions, zero clicks, empty striking-distance list for a twenty-fifth week; sitemap resubmitted, two priority lesson pages inspected and still Crawled - currently not indexed. GA still returns no account and no property. Three news cards added for 18 Dec so the news page does not age."
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Site Market Brief refresh - Saturday, non-trading day, last session carried and labelled",
+   "detail": "Calendar gate exit 3 (weekend), so no close exists today: the page carries Friday 18 December 2026's verified close, unchanged, and labels it with that session's date. All five figures re-verified against two independent 18 Dec 2026 sources each (NSE index file and four market reports; RBI and NSE/MSEI reference-rate tables; ibjarates.com and four IBJA mirrors). GSC: zero query rows, three page impressions, zero clicks, empty striking-distance list for a twenty-sixth week; sitemap resubmitted; the two priority lesson pages inspected and still 'Crawled - currently not indexed'. GA: still no property. site_check.py PASS before commit."
   }
  ],
  "site_brief_log": [
@@ -464,6 +469,14 @@
    "figures": "Nifty 50 25,728.55 (+68.30, +0.27%) / Sensex 83,654.40 (+67.85, +0.08%) / USD-INR 92.3659 (RBI/FBIL reference rate, 1 pm, against 92.1442 on 17 Dec) / gold 24K 1,25,615 per 10 g (+67, +0.05%) / silver 999 1,48,065 per kg (-1,207, -0.81%)",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, all HTML page snapshots, data/seo-weekly.json, data/tech_watch.json",
    "note": "Every figure is this session's own - nothing carried, nothing estimated. Nifty/Sensex: eight outlets carry 25,728.55 and 83,654.40 with the same point changes, and both reconcile with the 17 Dec levels this page published (25,660.25 + 68.30; 83,586.55 + 67.85). Rupee: RBI's current-rates table and NSE's reference-rate statistics both carry 92.3659 for 18-Dec-2026; FinMinutes' spot 92.31 is a different measure and is not the figure this page tracks. Bullion: ibjarates.com, Bhavflow, Rozbhav, News2Wealth and Moneycontrol all carry IBJA's 18 Dec AM 1,25,615 and 1,48,065, with Rozbhav's +67 / -1,207 and +0.05% / -0.81% agreeing with ours against the 17 Dec PM fixing of 1,25,548 and 1,49,272. IBJA's 18 Dec PM fixing was not published at 16:30 IST and is not invented. tools/site_check.py PASS before the commit."
+  },
+  {
+   "date": "2026-12-19",
+   "session": "2026-12-18",
+   "gate": "trading_day.py exit 3 - Saturday 19 December 2026, weekend, so there is NO close today; the last session (Friday 18 Dec 2026) is carried and labelled with its own date",
+   "figures": "Nifty 50 25,728.55 (+68.30, +0.27%) / Sensex 83,654.40 (+67.85, +0.08%) / USD-INR 92.3659 (RBI/FBIL reference rate, 1 pm) / gold 24K 1,25,615 per 10 g (+67, +0.05%) / silver 999 1,48,065 per kg (-1,207, -0.81%) - all Friday 18 December 2026 levels, carried unchanged",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (lastmod unchanged at the session date), all HTML page snapshots, data/seo-weekly.json, data/tech_watch.json",
+   "note": "A carry day, and the page says so in the headline, the dek, the opening paragraph, the session status, the feed summary and the Sources panel. Every figure was re-checked on 19 Dec 2026 against two independent sources carrying the 18 Dec 2026 date: NSE's own end-of-day index file plus BusinessLine/Moneycontrol/PTI/Sharekhan for the two index closes, the RBI current-rates table plus NSE's and MSEI's reference-rate tables for the rupee, and the ibjarates.com AM table plus News2Wealth/Bhavflow/LetsInvest/Rozbhav for bullion. No level is presented as today's close."
   }
  ],
  "entries": [
@@ -529,6 +542,12 @@
    "id": "BRIEF-2026-12-17",
    "what": "16:30 site market brief published from one payload for the Thursday 17 Dec 2026 close: Nifty 50 25,660.25 (-6.45, -0.03%), Sensex 83,586.55 (+49.23, +0.06%), RBI/FBIL reference rate 92.1442, IBJA AM gold 1,25,494 per 10 g (+598, +0.48%) and silver 1,48,890 per kg (+2,988, +2.05%), each confirmed by two independent 17 Dec sources. Same payload written to all six files the site reads, including the embedded ifm-snapshot JSON on all three pages.",
    "why": "The calendar gate says Thursday is a trading day, so the page carries this session's own close rather than Wednesday's. The day's lesson is a flat headline over a split market - the Nifty moved 0.03% while pharma rose 1.37% and IT fell 2.10% - and the brief says so without naming a stock, a fund, a target or a return. The Brent level was dropped because two sources split on it (88.10 vs 85.81) and only the direction is reported."
+  },
+  {
+   "date": "2026-12-19",
+   "id": "BRIEF-2026-12-19",
+   "what": "16:30 site market brief refreshed on a Saturday for the carried Friday 18 Dec 2026 close: Nifty 50 25,728.55, Sensex 83,654.40, RBI/FBIL reference rate 92.3659, IBJA AM gold 1,25,615 per 10 g and silver 1,48,065 per kg. One payload written to every file the site reads, and site_check.py passed before the commit.",
+   "why": "The calendar gate returned exit 3 (weekend), so there is no close to report. The page now opens by saying the exchanges and IBJA are shut, that every level shown is Friday 18 December 2026's verified close, and that the next session is Monday 21 December 2026 - a stale level must never read as today's. Bullion keeps the 12:00 IST IBJA basis the page has used since the brief began, so the day-over-day comparison stays like for like; IBJA's PM fixing for the same session (1,24,974 and 1,47,330) is disclosed in the Sources panel rather than swapped in silently."
   }
  ]
 }

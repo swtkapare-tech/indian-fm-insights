@@ -5,7 +5,7 @@
   "end": "2026-12-18",
   "days": 28
  },
- "pulled": "2026-12-18T16:30:00+05:30",
+ "pulled": "2026-12-19T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
   "query_rows": 0,
@@ -15,10 +15,10 @@
   "clicks": 0,
   "property_impressions": 1,
   "property_position": 1.0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately. This pull repeats the 17 Dec pull exactly: the property-level aggregation returned ONE impression at position 1.0, the page dimension returned three pages on one impression each, and the query dimension returned NO rows. Clicks are zero across the property for a twenty-fifth consecutive week. At this volume nothing here is a trend: the property remains effectively invisible, at three page impressions in 28 days, and nothing is invented to fill the query read."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately. This pull repeats the 18 Dec pull exactly: the property-level aggregation returned ONE impression at position 1.0, the page dimension returned three pages on one impression each, and the query dimension returned NO rows. Clicks are zero across the property for a twenty-sixth consecutive week. At this volume nothing here is a trend: the property remains effectively invisible, at three page impressions in 28 days, and nothing is invented to fill the query read."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-fifth week, and there is not even a query row outside the band to record in this window. The only demand visible at all is over a longer window (1 Sep to 18 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), which is filed in fallback_window rather than treated as striking distance.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-sixth week, and there is not even a query row outside the band to record in this window. The only demand visible at all is over a longer window (1 Sep to 18 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), which is filed in fallback_window rather than treated as striking distance.",
  "pages_this_window": [
   {
    "page": "https://indianfminsights.site/",
