@@ -1,11 +1,11 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-21",
-  "end": "2026-12-18",
+  "start": "2026-11-22",
+  "end": "2026-12-19",
   "days": 28
  },
- "pulled": "2026-12-19T16:30:00+05:30",
+ "pulled": "2026-12-20T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
   "query_rows": 0,
@@ -15,10 +15,10 @@
   "clicks": 0,
   "property_impressions": 1,
   "property_position": 1.0,
-  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately. This pull repeats the 18 Dec pull exactly: the property-level aggregation returned ONE impression at position 1.0, the page dimension returned three pages on one impression each, and the query dimension returned NO rows. Clicks are zero across the property for a twenty-sixth consecutive week. At this volume nothing here is a trend: the property remains effectively invisible, at three page impressions in 28 days, and nothing is invented to fill the query read."
+  "note": "Query rows exclude anonymised queries and page rows are not additive with either the query sum or the property total; every sum is shown separately. This pull repeats the 18 and 19 Dec pulls exactly: the property-level aggregation returned ONE impression at position 1.0, the page dimension returned the same three pages on one impression each, and the query dimension returned NO rows. Clicks are zero across the property for a twenty-seventh consecutive week. At this volume nothing here is a trend: the property remains effectively invisible, at three page impressions in 28 days, and nothing is invented to fill the query read."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-sixth week, and there is not even a query row outside the band to record in this window. The only demand visible at all is over a longer window (1 Sep to 18 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), which is filed in fallback_window rather than treated as striking distance.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-seventh week, and there is not even a query row outside the band to record in this window. The only demand visible at all is over a longer window (1 Sep to 19 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), which is filed in fallback_window rather than treated as striking distance.",
  "pages_this_window": [
   {
    "page": "https://indianfminsights.site/",
@@ -41,7 +41,7 @@
  ],
  "fallback_window": {
   "start": "2026-09-01",
-  "end": "2026-12-18",
+  "end": "2026-12-19",
   "query_rows": 9,
   "query_impressions": 32,
   "best_position": 39.0,
@@ -102,7 +102,7 @@
     "clicks": 0
    }
   ],
-  "note": "Every row here sits beyond position 39, so none of it is striking distance - it is demand that exists but ranks far too low to earn a click. Filed unchanged this week: the 28-day query dimension still returns nothing, so the longer window remains the only evidence that Google associates any query with this property."
+  "note": "Every row here sits beyond position 39, so none of it is striking distance - it is demand that exists but ranks far too low to earn a click. Filed unchanged this week: the 28-day query dimension still returns nothing, and the longer window returned the identical nine rows and 32 impressions on 20 Dec 2026, so it remains the only evidence that Google associates any query with this property."
  },
  "sitemap": {
   "path": "https://indianfminsights.site/sitemap.xml",
@@ -110,12 +110,33 @@
   "indexed": 0,
   "errors": 0,
   "warnings": 0,
-  "last_submitted": "2026-12-18T16:30:00+05:30",
-  "note": "Resubmitted on 18 Dec 2026 while the property still earns no meaningful impressions. The submitted count is 45 URLs, 0 errors and 0 warnings, and the lastmod of the three refreshed pages is the 18 Dec session date. Search Console's last download of the file was 17 Dec 2026 11:07 UTC, i.e. the 17 Dec push."
+  "last_submitted": "2026-12-20T16:30:00+05:30",
+  "note": "Resubmitted on 20 Dec 2026 while the property still earns no meaningful impressions. Search Console accepted it and its own record now shows 45 submitted URLs, 0 errors and 0 warnings, with the file downloaded by Google at 20 Dec 2026 11:07 UTC - the same run that pushed it. The lastmod of the three refreshed pages is 20 Dec 2026.",
+  "inspections": [
+   {
+    "url": "https://indianfminsights.site/",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "last_crawl": "2026-11-28"
+   },
+   {
+    "url": "https://indianfminsights.site/articles/why-gold-prices-move.html",
+    "verdict": "PASS",
+    "coverage": "Submitted and indexed",
+    "last_crawl": "2026-10-31"
+   },
+   {
+    "url": "https://indianfminsights.site/markets.html",
+    "verdict": "NEUTRAL",
+    "coverage": "Discovered - currently not indexed",
+    "last_crawl": null
+   }
+  ],
+  "inspection_note": "Inspected on 20 Dec 2026. The homepage and the gold lesson are indexed and robots-allowed; markets.html is still only 'Discovered - currently not indexed' and has never been crawled, which is why the brief page itself contributes almost nothing to search. Nothing on the page blocks indexing (robots.txt allows it and the sitemap lists it), so the remaining lever is links and time, not a fix."
  },
  "analytics": {
   "state": "no property",
-  "checked": "2026-12-18",
-  "note": "The Analytics connector returned an empty account list again on 18 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; GA remains a when-available input."
+  "checked": "2026-12-20",
+  "note": "The Analytics connector returned an empty account list again on 20 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; GA remains a when-available input."
  }
 }

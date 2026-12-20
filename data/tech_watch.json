@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 19 Dec 2026 (window 21 Nov - 18 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 18 Dec pull for a twenty-sixth consecutive week. Sitemap resubmitted on 19 Dec 2026 (45 URLs, 0 errors). Inspection of the two priority lesson pages still returns 'Crawled - currently not indexed' with indexing allowed and robots allowed: what-is-ipo last crawled 17 Nov 2026, what-is-sip 15 Nov 2026, unchanged since the 18 Dec check. Until Google indexes them there is nothing for the query read to show."
+  "note": "Pull on 20 Dec 2026 (window 22 Nov - 19 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 18 and 19 Dec pulls, a twenty-seventh consecutive week. Sitemap resubmitted on 20 Dec 2026 and Search Console now records 45 submitted URLs, 0 errors, 0 warnings, last downloaded 20 Dec 2026 11:07 UTC. Inspection on 20 Dec 2026: the homepage is indexed (last crawled 28 Nov 2026) and articles/why-gold-prices-move.html is indexed (31 Oct 2026), both robots-allowed; markets.html is 'Discovered - currently not indexed' and has never been crawled. Nothing on the page blocks indexing, so the lever there is internal links and time, not a fix. Until Google indexes more pages there is nothing for the query read to show."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-19",
-  "note": "The Analytics connector returned an empty account list again on 19 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
+  "checked": "2026-12-20",
+  "note": "The Analytics connector returned an empty account list again on 20 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -477,6 +477,14 @@
    "figures": "Nifty 50 25,728.55 (+68.30, +0.27%) / Sensex 83,654.40 (+67.85, +0.08%) / USD-INR 92.3659 (RBI/FBIL reference rate, 1 pm) / gold 24K 1,25,615 per 10 g (+67, +0.05%) / silver 999 1,48,065 per kg (-1,207, -0.81%) - all Friday 18 December 2026 levels, carried unchanged",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml (lastmod unchanged at the session date), all HTML page snapshots, data/seo-weekly.json, data/tech_watch.json",
    "note": "A carry day, and the page says so in the headline, the dek, the opening paragraph, the session status, the feed summary and the Sources panel. Every figure was re-checked on 19 Dec 2026 against two independent sources carrying the 18 Dec 2026 date: NSE's own end-of-day index file plus BusinessLine/Moneycontrol/PTI/Sharekhan for the two index closes, the RBI current-rates table plus NSE's and MSEI's reference-rate tables for the rupee, and the ibjarates.com AM table plus News2Wealth/Bhavflow/LetsInvest/Rozbhav for bullion. No level is presented as today's close."
+  },
+  {
+   "date": "2026-12-20",
+   "session": "2026-12-18",
+   "gate": "trading_day.py exit 3 - Sunday 20 Dec 2026 is a weekend, so there is no close today; Friday 18 Dec 2026's verified close is carried forward and labelled with that session's date on every page",
+   "figures": "Nifty 50 25,728.55 / Sensex 83,654.40 / USD-INR 92.3659 / gold 24K 1,25,615 per 10 g / silver 999 1,48,065 per kg - all unchanged from the 18 Dec session, all five re-verified on 20 Dec against two independent sources carrying the 18 Dec date",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml + the inline snapshot JSON on all 22 snapshot-bearing pages, data/seo-weekly.json",
+   "note": "Weekend carry day, second of the weekend. No figure moved and none was re-estimated: the five levels are Friday's, re-checked twice each on Sunday and republished under the 20 Dec refresh label with the session date (18 Dec 2026) kept in the label and the status line. The next session is Monday 21 Dec 2026. GSC filed the twenty-seventh empty week, the sitemap was resubmitted, and markets.html was inspected for the first time - it is still 'Discovered - currently not indexed'."
   }
  ],
  "entries": [
