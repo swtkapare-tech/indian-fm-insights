@@ -1,16 +1,16 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 20 Dec 2026 (window 22 Nov - 19 Dec): zero query rows, three page rows on one impression each, zero clicks, and the property-level aggregation returned one impression at position 1.0 - identical to the 18 and 19 Dec pulls, a twenty-seventh consecutive week. Sitemap resubmitted on 20 Dec 2026 and Search Console now records 45 submitted URLs, 0 errors, 0 warnings, last downloaded 20 Dec 2026 11:07 UTC. Inspection on 20 Dec 2026: the homepage is indexed (last crawled 28 Nov 2026) and articles/why-gold-prices-move.html is indexed (31 Oct 2026), both robots-allowed; markets.html is 'Discovered - currently not indexed' and has never been crawled. Nothing on the page blocks indexing, so the lever there is internal links and time, not a fix. Until Google indexes more pages there is nothing for the query read to show."
+  "note": "Pull on 21 Dec 2026 (window 23 Nov - 20 Dec): ZERO query rows, ZERO page rows, ZERO impressions, zero clicks, and an empty striking-distance list for a twenty-eighth consecutive week. Sitemap resubmitted on 21 Dec 2026; Search Console accepted it and downloaded the file at 11:06 UTC, recording 45 submitted URLs, 0 errors, 0 warnings. Inspection on 21 Dec 2026: the homepage is indexed and was crawled at 10:36 UTC that morning; markets.html reads 'Discovered - currently not indexed'; articles/nifty-sensex-explained.html reads 'URL is unknown to Google' although it is in the sitemap. Nothing blocks indexing, so the constraint is crawl budget and internal links."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2026-12-20",
-  "note": "The Analytics connector returned an empty account list again on 20 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
+  "checked": "2026-12-21",
+  "note": "The Analytics connector returned an empty account list again on 21 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -331,6 +331,11 @@
    "date": "2026-12-19",
    "what": "Site Market Brief refresh - Saturday, non-trading day, last session carried and labelled",
    "detail": "Calendar gate exit 3 (weekend), so no close exists today: the page carries Friday 18 December 2026's verified close, unchanged, and labels it with that session's date. All five figures re-verified against two independent 18 Dec 2026 sources each (NSE index file and four market reports; RBI and NSE/MSEI reference-rate tables; ibjarates.com and four IBJA mirrors). GSC: zero query rows, three page impressions, zero clicks, empty striking-distance list for a twenty-sixth week; sitemap resubmitted; the two priority lesson pages inspected and still 'Crawled - currently not indexed'. GA: still no property. site_check.py PASS before commit."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Site Market Brief refresh - Monday trading day, this session's own close",
+   "detail": "Calendar gate exit 0. Five figures each verified twice on the 21 Dec date: Nifty 50 and Sensex from five 21 Dec reports including the PTI agency copy (one outlet's Sensex level, 83,171, disagreed and is recorded in the Sources panel rather than used); the rupee from the RBI current-rates table, NSE's reference-rate row and IBRLive, all 92.3532; bullion from three IBJA mirrors carrying 1,25,085 and 1,48,588, reconciled arithmetically against the 18 Dec AM fixing this page has always used. Brent was dropped again because the reports split (89.52 vs about 90.60) and only the direction is published. GSC: zero impressions, empty striking-distance list for a twenty-eighth week; sitemap resubmitted and downloaded at 11:06 UTC; homepage indexed and crawled at 10:36 UTC; markets.html discovered-not-indexed; a priority lesson page unknown to Google. GA: still no property. site_check.py PASS before commit."
   }
  ],
  "site_brief_log": [
@@ -485,6 +490,14 @@
    "figures": "Nifty 50 25,728.55 / Sensex 83,654.40 / USD-INR 92.3659 / gold 24K 1,25,615 per 10 g / silver 999 1,48,065 per kg - all unchanged from the 18 Dec session, all five re-verified on 20 Dec against two independent sources carrying the 18 Dec date",
    "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml + the inline snapshot JSON on all 22 snapshot-bearing pages, data/seo-weekly.json",
    "note": "Weekend carry day, second of the weekend. No figure moved and none was re-estimated: the five levels are Friday's, re-checked twice each on Sunday and republished under the 20 Dec refresh label with the session date (18 Dec 2026) kept in the label and the status line. The next session is Monday 21 Dec 2026. GSC filed the twenty-seventh empty week, the sitemap was resubmitted, and markets.html was inspected for the first time - it is still 'Discovered - currently not indexed'."
+  },
+  {
+   "date": "2026-12-21",
+   "session": "2026-12-21",
+   "gate": "trading_day.py exit 0 - Monday 21 Dec 2026 is a trading day, so the page carries this session's own close",
+   "figures": "Nifty 50 25,562.55 (-166.00, -0.65%) / Sensex 83,277.82 (-376.58, -0.45%) / RBI-FBIL reference rate 92.3532 / IBJA AM gold 24K 1,25,085 per 10 g (+530) / silver 999 1,48,588 per kg (+523) - each confirmed on 21 Dec by two independent sources carrying the 21 Dec date",
+   "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, data/seo-weekly.json, data/tech_watch.json + the inline snapshot JSON on all 46 snapshot-bearing pages, all written from one payload through tools/site_update.py",
+   "note": "Trading day. tools/site_check.py PASS before commit. Search Console: zero impressions in 28 days, empty striking-distance list, sitemap resubmitted and downloaded the same minute, homepage crawled the same morning. GA: still no property."
   }
  ],
  "entries": [
@@ -556,6 +569,12 @@
    "id": "BRIEF-2026-12-19",
    "what": "16:30 site market brief refreshed on a Saturday for the carried Friday 18 Dec 2026 close: Nifty 50 25,728.55, Sensex 83,654.40, RBI/FBIL reference rate 92.3659, IBJA AM gold 1,25,615 per 10 g and silver 1,48,065 per kg. One payload written to every file the site reads, and site_check.py passed before the commit.",
    "why": "The calendar gate returned exit 3 (weekend), so there is no close to report. The page now opens by saying the exchanges and IBJA are shut, that every level shown is Friday 18 December 2026's verified close, and that the next session is Monday 21 December 2026 - a stale level must never read as today's. Bullion keeps the 12:00 IST IBJA basis the page has used since the brief began, so the day-over-day comparison stays like for like; IBJA's PM fixing for the same session (1,24,974 and 1,47,330) is disclosed in the Sources panel rather than swapped in silently."
+  },
+  {
+   "date": "2026-12-21",
+   "id": "BRIEF-2026-12-21",
+   "what": "16:30 site market brief published from one payload for the Monday 21 Dec 2026 close: Nifty 50 25,562.55 (-166.00, -0.65%), Sensex 83,277.82 (-376.58, -0.45%), RBI/FBIL reference rate 92.3532 (-0.0127), IBJA AM gold 1,25,085 per 10 g (+530, +0.42%) and silver 1,48,588 per kg (+523, +0.35%), each confirmed by two independent 21 Dec sources. Written through tools/site_update.py to every file the site reads, including the embedded ifm-snapshot JSON on all 46 snapshot-bearing pages.",
+   "why": "The calendar gate says Monday is a trading day, so the page carries this session's own close rather than Friday's. The story is a broad fall with one clear cause - crude oil elevated after fresh attacks on energy infrastructure, plus a 4.30% slide in the PSU bank index - and the brief says so without naming a stock, a fund, a target or a return. Two figures were deliberately not published: the Brent level (the reports split) and IBJA's evening benchmark (not yet published at 16:30 IST), so the AM basis the page has always used is kept and stated."
   }
  ]
 }
