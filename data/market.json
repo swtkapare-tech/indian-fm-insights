@@ -1,51 +1,51 @@
 {
-  "as_of": "2026-12-21T15:30:00+05:30",
+  "as_of": "2026-12-22T15:30:00+05:30",
   "label": "Verified close",
-  "note": "Refreshed at 16:30 IST on Monday 21 December 2026, a trading day: the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark, so every figure below is that session's own close or fixing, labelled with today's date. Each of the five was checked against two independent sources that both carry the 21 December 2026 session date. Nothing is estimated, nothing is carried forward, and no figure here is a live price.",
+  "note": "Refreshed at 16:30 IST on Tuesday 22 December 2026, a trading day: the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark, so every figure below is that session's own close or fixing, labelled with today's date. Each of the five was checked against two independent sources that both carry the 22 December 2026 session date. Nothing is estimated, nothing is carried forward, and no figure here is a live price.",
   "session": {
-    "date": "2026-12-21",
-    "label": "Monday 21 December 2026",
-    "status": "Trading day: the exchanges closed at 15:30 IST on Monday 21 December 2026 and IBJA published its 12:00 IST bullion benchmark, so these are today's own closing levels and fixings."
+    "date": "2026-12-22",
+    "label": "Tuesday 22 December 2026",
+    "status": "Trading day: the exchanges closed at 15:30 IST on Tuesday 22 December 2026 and IBJA published its 12:00 IST bullion benchmark, so these are today's own closing levels and fixings."
   },
-  "updated": "2026-12-21T16:30:00+05:30",
+  "updated": "2026-12-22T16:30:00+05:30",
   "quotes": {
     "nifty": {
-      "value": 25562.55,
-      "change": -166.0,
-      "pct": -0.65,
+      "value": 25465.2,
+      "change": -97.35,
+      "pct": -0.38,
       "dp": 2
     },
     "sensex": {
-      "value": 83277.82,
-      "change": -376.58,
-      "pct": -0.45,
+      "value": 82831.56,
+      "change": -446.26,
+      "pct": -0.54,
       "dp": 2
     },
     "usdinr": {
-      "value": 92.3532,
-      "change": -0.0127,
-      "pct": -0.01,
+      "value": 92.6505,
+      "change": 0.2973,
+      "pct": 0.32,
       "dp": 4
     },
     "gold": {
-      "value": 125085,
-      "change": 530,
-      "pct": 0.42,
+      "value": 123539,
+      "change": -1546,
+      "pct": -1.24,
       "dp": 0
     },
     "silver": {
-      "value": 148588,
-      "change": 523,
-      "pct": 0.35,
+      "value": 145200,
+      "change": -3388,
+      "pct": -2.28,
       "dp": 0
     }
   },
   "sources": [
-    "Trading day, and this page says so. Monday 21 December 2026 is a trading day on this pipeline's own trading calendar: the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark, so every figure below is that session's own close or fixing, labelled 21 December 2026. Each of the five was checked on 21 December 2026 against two independent sources that both carry the 21 December 2026 date. Nothing is estimated, nothing is carried forward, and no figure is presented as a live price.",
-    "Nifty 50 close 25,562.55 (-166.00, -0.65%) and Sensex close 83,277.82 (-376.58, -0.45%) - The Hindu BusinessLine's 21 Dec 2026 market highlights (updated 15:59 IST), Moneycontrol's 21 Dec 2026 'Taking Stock' (16:04 IST), India Today's 21 Dec 2026 closing report (16:02 IST), PTI's 21 Dec 2026 report carried by News18 (16:15 IST) and CNBC-TV18's 21 Dec 2026 close all carry the same two closes and the same two point changes. The closes also reconcile exactly with the 18 Dec 2026 levels this page published (25,728.55 - 166.00 = 25,562.55 and 83,654.40 - 376.58 = 83,277.82). One outlet's wrap (Upstox, 21 Dec 2026) carried a Sensex close of 83,171 and a 482.99-point fall; five reports including the PTI agency copy agree on 83,277.82, so the consensus figure is published and the outlier is recorded here rather than used.",
-    "Sector moves (Nifty PSU Bank 9,163.15, -411.95, -4.30%; Nifty Bank 62,906.95, -1,002.65, -1.57%; Nifty IT 32,741.80, +49.10, +0.15%) - Moneycontrol's 21 Dec 2026 closing table and India Today's 21 Dec 2026 report carry the same three sector changes; The Hindu BusinessLine's 21 Dec 2026 highlights and CNBC-TV18's 21 Dec 2026 piece on the day's five triggers carry the same PSU Bank fall of about 4.3% and the same IT gain.",
-    "Rupee 92.3532 per US dollar - the RBI / FBIL reference rate fixed at 1:00 pm on 21 Dec 2026, read from the RBI's current-rates table on rbi.org.in (as at 1.00pm of December 21, 2026, source FBIL), from NSE's reference-rate statistics row for trade date 21-Dec-2026 (1 USD = 92.3532) and from IBRLive's RBI reference-rate panel dated 21 Dec 2026; all three carry 92.3532. The comparison is Friday's reference rate of 92.3659, carried by the same three tables. PTI's spot close of 92.42 is a different measure and is not the figure this page tracks.",
-    "Bullion 1,25,085 per 10 g for 24K 999 gold and 1,48,588 per kg for 999 silver - IBJA's 21 Dec 2026 AM (12:00 IST) benchmark as reproduced by News2Wealth's IBJA rate table (21 Dec 2026, AM), TrackLivePrice's IBJA panel (21 Dec 2026 AM, updated 13:30 IST) and Bhavflow's IBJA benchmark table (last published 21 Dec 2026), all three carrying 1,25,085 and 1,48,588. Changes are measured against IBJA's 18 Dec 2026 AM fixing of 1,25,615 and 1,48,065, the same basis this page has used since the brief began, and they reconcile exactly: 1,25,615 - 530 = 1,25,085 and 1,48,065 + 523 = 1,48,588. LetsInvest's mirror of the same session shows gold at 1,25,090, a five-rupee difference that comes from rounding a per-gram figure to 12,509; the three sources above carry the unrounded 1,25,085, which is what is published. IBJA's own site had not refreshed its 21 Dec row when this page was built and no evening benchmark had been published, so the AM benchmark is the basis.",
-    "Why the market fell (crude oil higher, public-sector bank shares sold off, pharmaceutical shares weak) - India Today's 21 Dec 2026 report, CNBC-TV18's 21 Dec 2026 piece on the day's five triggers, The Hindu BusinessLine's 21 Dec 2026 highlights and PTI's 21 Dec 2026 copy all describe the same three drivers. The Brent levels in those reports differ (89.52 per PTI, about 90.60 per India Today), so no crude price is published and only the direction is recorded."
+    "Trading day, and this page says so. Tuesday 22 December 2026 is a trading day on this pipeline's own trading calendar: the exchanges closed at 15:30 IST and IBJA published its 12:00 IST benchmark, so every figure below is that session's own close or fixing, labelled 22 December 2026. Each of the five was checked on 22 December 2026 against two independent sources that both carry the 22 December 2026 date. Nothing is estimated, nothing is carried forward, and no figure is presented as a live price.",
+    "Nifty 50 close 25,465.20 (-97.35, -0.38%) and Sensex close 82,831.56 (-446.26, -0.54%) - Business Standard's 22 Dec 2026 market highlights (last updated 15:58 IST), Moneycontrol's 22 Dec 2026 'Taking Stock' (15:54 IST) and its 22 Dec 2026 closing live blog (16:08 IST), DSIJ's 22 Dec 2026 Closing Bell (16:05 PM), CNBC-TV18's 22 Dec 2026 close, Upstox's 22 Dec 2026 wrap and researchandinvest's 22 Dec 2026 index table (16:08 IST) all carry the same two closes and the same two point changes. The closes also reconcile exactly with the 21 Dec 2026 levels this page published (25,562.55 - 97.35 = 25,465.20 and 83,277.82 - 446.26 = 82,831.56). One report (India Today, 22 Dec 2026, 15:57 IST) carried a Sensex close of 82,831.39, 17 paise below the consensus; six reports agree on 82,831.56, so the consensus figure is published and the outlier is recorded here rather than used.",
+    "Sector moves (Nifty Media -2.40%; Nifty Financial Services -0.66%; Nifty FMCG -0.55%; Nifty Auto -0.46%; Nifty Bank -0.27%; Nifty IT +0.09%; Nifty PSU Bank +0.01%; Nifty Pharma +0.75%) - Moneycontrol's 22 Dec 2026 closing notes, DSIJ's 22 Dec 2026 Closing Bell, StockLearn's 22 Dec 2026 15:40 rebuild and Jivani Markets' 22 Dec 2026 closing table carry the same percentages. Sector closing LEVELS disagreed between the sources read (Nifty Bank appeared as 62,730.45, 62,739.00 and 62,750.70 within minutes of the close), so no sector level is published here - only the size and direction of each sector's move, each carried by at least two independent reports.",
+    "Rupee 92.6505 per US dollar - the RBI / FBIL reference rate fixed at 1:00 pm on 22 Dec 2026, read from the RBI's current-rates table on rbi.org.in (as at 1.00pm of December 22, 2026, source FBIL), from NSE's reference-rate statistics row for trade date 22-Dec-2026 (1 USD = 92.6505) and from IBRLive's RBI reference-rate panel dated 22 Dec 2026; all three carry 92.6505. The comparison is Monday's reference rate of 92.3532, carried by the same three tables. The spot quotes reported on the day (92.42 at the open, 92.43 shortly after) are a different measure and are not the figure this page tracks.",
+    "Bullion 1,23,539 per 10 g for 24K 999 gold and 1,45,200 per kg for 999 silver - IBJA's 22 Dec 2026 AM (12:00 IST) benchmark, read from IBJA's own AM table on ibjarates.com and reproduced by The United Indian's IBJA rate table (22 Dec 2026), Times Bull (22 Dec 2026, 12:53 PM), TrackLivePrice's IBJA panel (22 Dec 2026, updated 13:00 IST) and Bhavflow's IBJA benchmark panel (checked 22 Dec 2026, 13:38 IST), all of them carrying 1,23,539 and 1,45,200. LetsInvest's mirror of the same session shows gold at 1,23,540, a one-rupee rounding of the per-gram figure; the unrounded 1,23,539 is what is published. Changes are measured against IBJA's 21 Dec 2026 AM fixing of 1,25,085 and 1,48,588, the same basis this page has used since the brief began, and they reconcile exactly: 1,25,085 - 1,546 = 1,23,539 and 1,48,588 - 3,388 = 1,45,200. Some outlets compare the 22 Dec AM rate with the 21 Dec PM rate and therefore report smaller falls; this page compares like with like.",
+    "Why the market fell (crude oil near 90 dollars a barrel, US 10-year bond yields above 5%, and selling in banking, financial services and media shares) - Moneycontrol's 22 Dec 2026 closing reports, DSIJ's 22 Dec 2026 Closing Bell, CNBC-TV18's 22 Dec 2026 market-capitalisation piece and Business Standard's 22 Dec 2026 live blog describe the same three drivers. The Brent levels quoted in those reports differ, so no crude price is published and only the direction is recorded."
   ]
 }
