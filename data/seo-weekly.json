@@ -1,125 +1,160 @@
 {
- "property": "https://indianfminsights.site/",
- "window": {
-  "start": "2026-11-23",
-  "end": "2026-12-20",
-  "days": 28
- },
- "pulled": "2026-12-21T16:30:00+05:30",
- "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
- "totals": {
-  "query_rows": 0,
-  "query_impressions": 0,
-  "page_rows": 0,
-  "page_impressions": 0,
-  "clicks": 0,
-  "property_impressions": 0,
-  "property_position": null,
-  "note": "This is the first window in which even the page dimension returns nothing: the property-level aggregation returned ZERO impressions and zero clicks for 23 Nov - 20 Dec 2026, where the 20 Dec pull still showed one impression across three pages. Clicks are zero across the property for a twenty-eighth consecutive week. At this volume nothing here is a trend, and nothing is invented to fill the query read. What did change is the crawl: the homepage was crawled on 21 Dec 2026 at 10:36 UTC and is indexed, so the page Google reads is now a page carrying today's brief."
- },
- "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-eighth week - and this week there is not even an impression row to place outside the band. The only demand visible at all remains the longer window (1 Sep - 20 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), filed in fallback_window rather than treated as striking distance.",
- "pages_this_window": [],
- "fallback_window": {
-  "start": "2026-09-01",
-  "end": "2026-12-20",
-  "query_rows": 9,
-  "query_impressions": 32,
-  "best_position": 39.0,
-  "clicks": 0,
-  "queries": [
-   {
-    "query": "ipo in share market",
-    "impressions": 4,
-    "position": 39.0,
-    "clicks": 0
-   },
-   {
-    "query": "what is ipo in india",
-    "impressions": 9,
-    "position": 46.6,
-    "clicks": 0
-   },
-   {
-    "query": "what is ipo in share market",
-    "impressions": 3,
-    "position": 57.0,
-    "clicks": 0
-   },
-   {
-    "query": "public issue of shares",
-    "impressions": 8,
-    "position": 67.0,
-    "clicks": 0
-   },
-   {
-    "query": "monthly sip means",
-    "impressions": 2,
-    "position": 74.5,
-    "clicks": 0
-   },
-   {
-    "query": "what is xirr and cagr",
-    "impressions": 1,
-    "position": 75.0,
-    "clicks": 0
-   },
-   {
-    "query": "xirr vs cagr",
-    "impressions": 3,
-    "position": 80.0,
-    "clicks": 0
-   },
-   {
-    "query": "monthly sip meaning",
-    "impressions": 1,
-    "position": 81.0,
-    "clicks": 0
-   },
-   {
-    "query": "what is ipo",
-    "impressions": 1,
-    "position": 83.0,
-    "clicks": 0
-   }
-  ],
-  "note": "Every row sits beyond position 39, so none of it is striking distance - it is demand that exists but ranks far too low to earn a click. Filed unchanged this week: the 28-day query dimension still returns nothing and the longer window returned the identical nine rows and 32 impressions."
- },
- "sitemap": {
-  "path": "https://indianfminsights.site/sitemap.xml",
-  "submitted": 45,
-  "indexed": 0,
-  "errors": 0,
-  "warnings": 0,
-  "last_submitted": "2026-12-21T16:30:00+05:30",
-  "note": "Resubmitted on 21 Dec 2026 while the property still earns no impressions. Search Console accepted it and downloaded the file at 11:06 UTC the same minute, and its own record shows 45 submitted URLs, 0 errors and 0 warnings. The lastmod of the three refreshed pages is 21 Dec 2026.",
-  "inspections": [
-   {
-    "url": "https://indianfminsights.site/",
-    "verdict": "PASS",
-    "coverage": "Submitted and indexed",
-    "last_crawl": "2026-12-21T10:36:40Z",
-    "note": "Crawled today, a few hours before this run. robots.txt allowed, indexing allowed, fetch successful."
-   },
-   {
-    "url": "https://indianfminsights.site/markets.html",
-    "verdict": "NEUTRAL",
-    "coverage": "Discovered - currently not indexed",
-    "last_crawl": null,
-    "note": "Two inspections of this URL in the same run returned 'URL is unknown to Google' and 'Discovered - currently not indexed'. Either reading means the same thing for the brief: the page the brief lives on is not in the index, so no market figure on it can rank yet. Nothing on the page blocks indexing (robots.txt allows all, no noindex, canonical self-referencing), so the lever is internal links and crawl budget, not a fix."
-   },
-   {
-    "url": "https://indianfminsights.site/articles/nifty-sensex-explained.html",
-    "verdict": "NEUTRAL",
-    "coverage": "URL is unknown to Google",
-    "last_crawl": null,
-    "note": "A priority lesson page - the one that explains the two numbers the brief quotes every day - and Google has no record of it at all, although it has been in sitemap.xml since the sitemap was submitted. This is the clearest crawl-budget signal of the week: 45 URLs are submitted and Google has fetched the homepage and one article."
-   }
-  ]
- },
- "ga": {
-  "state": "no property",
-  "checked": "2026-12-21",
-  "note": "The Analytics connector returned an empty account list again on 21 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Provisioning a GA4 property is Swati's call, not a run's."
- }
+  "property": "https://indianfminsights.site/",
+  "window": {
+    "start": "2026-11-25",
+    "end": "2026-12-22",
+    "days": 28
+  },
+  "pulled": "2026-12-22T16:30:00+05:30",
+  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final (rows returned through 20 Dec 2026)",
+  "totals": {
+    "query_rows": 0,
+    "query_impressions": 0,
+    "page_rows": 0,
+    "page_impressions": 0,
+    "clicks": 0,
+    "property_impressions": 0,
+    "property_position": null,
+    "note": "The property-level aggregation returned ZERO impressions and zero clicks for every day from 25 Nov to 20 Dec 2026, and the query and page dimensions returned no rows at all. Clicks are zero across the property for a twenty-ninth consecutive week. At this volume nothing here is a trend, and nothing is invented to fill the query read. The crawl picture is improving even though the impression picture is flat: articles/what-is-ipo.html and articles/what-is-sip.html have both been crawled successfully on mobile (17 and 15 Nov 2026) and sit at 'Crawled - currently not indexed', while lessons.html and markets.html are still 'URL is unknown to Google'. The sitemap was resubmitted on 22 Dec 2026 at 16:33 IST and Google downloaded it the same minute, 45 URLs, 0 errors, 0 warnings."
+  },
+  "striking_distance": [],
+  "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-ninth week - and there is not even an impression row to place outside the band. The only demand visible at all remains the longer window (1 Sep - 22 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), filed in fallback_window rather than treated as striking distance.",
+  "pages_this_window": [],
+  "fallback_window": {
+    "start": "2026-09-01",
+    "end": "2026-12-20",
+    "query_rows": 9,
+    "query_impressions": 32,
+    "best_position": 39.0,
+    "clicks": 0,
+    "queries": [
+      {
+        "query": "ipo in share market",
+        "impressions": 4,
+        "position": 39.0,
+        "clicks": 0
+      },
+      {
+        "query": "what is ipo in india",
+        "impressions": 9,
+        "position": 46.6,
+        "clicks": 0
+      },
+      {
+        "query": "what is ipo in share market",
+        "impressions": 3,
+        "position": 57.0,
+        "clicks": 0
+      },
+      {
+        "query": "public issue of shares",
+        "impressions": 8,
+        "position": 67.0,
+        "clicks": 0
+      },
+      {
+        "query": "monthly sip means",
+        "impressions": 2,
+        "position": 74.5,
+        "clicks": 0
+      },
+      {
+        "query": "what is xirr and cagr",
+        "impressions": 1,
+        "position": 75.0,
+        "clicks": 0
+      },
+      {
+        "query": "xirr vs cagr",
+        "impressions": 3,
+        "position": 80.0,
+        "clicks": 0
+      },
+      {
+        "query": "monthly sip meaning",
+        "impressions": 1,
+        "position": 81.0,
+        "clicks": 0
+      },
+      {
+        "query": "what is ipo",
+        "impressions": 1,
+        "position": 83.0,
+        "clicks": 0
+      }
+    ],
+    "note": "Every row sits beyond position 39, so none of it is striking distance - it is demand that exists but ranks far too low to earn a click. Filed unchanged this week: the 28-day query dimension still returns nothing and the longer window returned the identical nine rows and 32 impressions."
+  },
+  "sitemap": {
+    "path": "https://indianfminsights.site/sitemap.xml",
+    "submitted": 45,
+    "indexed": 0,
+    "errors": 0,
+    "warnings": 0,
+    "last_submitted": "2026-12-21T16:30:00+05:30",
+    "note": "Resubmitted on 21 Dec 2026 while the property still earns no impressions. Search Console accepted it and downloaded the file at 11:06 UTC the same minute, and its own record shows 45 submitted URLs, 0 errors and 0 warnings. The lastmod of the three refreshed pages is 21 Dec 2026.",
+    "inspections": [
+      {
+        "url": "https://indianfminsights.site/",
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "last_crawl": "2026-12-21T10:36:40Z",
+        "note": "Crawled today, a few hours before this run. robots.txt allowed, indexing allowed, fetch successful."
+      },
+      {
+        "url": "https://indianfminsights.site/markets.html",
+        "verdict": "NEUTRAL",
+        "coverage": "Discovered - currently not indexed",
+        "last_crawl": null,
+        "note": "Two inspections of this URL in the same run returned 'URL is unknown to Google' and 'Discovered - currently not indexed'. Either reading means the same thing for the brief: the page the brief lives on is not in the index, so no market figure on it can rank yet. Nothing on the page blocks indexing (robots.txt allows all, no noindex, canonical self-referencing), so the lever is internal links and crawl budget, not a fix."
+      },
+      {
+        "url": "https://indianfminsights.site/articles/nifty-sensex-explained.html",
+        "verdict": "NEUTRAL",
+        "coverage": "URL is unknown to Google",
+        "last_crawl": null,
+        "note": "A priority lesson page - the one that explains the two numbers the brief quotes every day - and Google has no record of it at all, although it has been in sitemap.xml since the sitemap was submitted. This is the clearest crawl-budget signal of the week: 45 URLs are submitted and Google has fetched the homepage and one article."
+      }
+    ]
+  },
+  "ga": {
+    "state": "no property",
+    "checked": "2026-12-21",
+    "note": "The Analytics connector returned an empty account list again on 21 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Provisioning a GA4 property is Swati's call, not a run's."
+  },
+  "index_state": {
+    "checked": "2026-12-22T16:30:00+05:30",
+    "source": "Search Console URL Inspection API",
+    "pages": [
+      {
+        "url": "https://indianfminsights.site/lessons.html",
+        "coverage": "URL is unknown to Google",
+        "last_crawl": null
+      },
+      {
+        "url": "https://indianfminsights.site/markets.html",
+        "coverage": "URL is unknown to Google",
+        "last_crawl": null
+      },
+      {
+        "url": "https://indianfminsights.site/articles/what-is-ipo.html",
+        "coverage": "Crawled - currently not indexed",
+        "last_crawl": "2026-11-17T11:52:13Z",
+        "robots": "ALLOWED",
+        "canonical": "self"
+      },
+      {
+        "url": "https://indianfminsights.site/articles/what-is-sip.html",
+        "coverage": "Crawled - currently not indexed",
+        "last_crawl": "2026-11-15T00:42:50Z",
+        "robots": "ALLOWED",
+        "canonical": "self"
+      }
+    ],
+    "note": "Priority lesson pages were inspected as the brief requires while the property still earns no impressions. Both crawled lesson pages are eligible and self-canonical; they are simply not being selected yet, which at 32 impressions across eleven weeks is a demand problem, not a technical one."
+  },
+  "analytics": {
+    "status": "unavailable",
+    "note": "The Google Analytics connector is authorised but returned no accounts and no properties for this user, and a property listing without an account filter is rejected by the API, so no traffic figures were read this run. The site's own page counter is still the GoatCounter snippet on index.html with the placeholder YOURCODE.goatcounter.com, so there is no working client-side counter either. Neither gap blocks the brief."
+  }
 }
