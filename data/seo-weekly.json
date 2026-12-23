@@ -1,12 +1,12 @@
 {
   "property": "https://indianfminsights.site/",
   "window": {
-    "start": "2026-11-25",
-    "end": "2026-12-22",
+    "start": "2026-11-26",
+    "end": "2026-12-23",
     "days": 28
   },
-  "pulled": "2026-12-22T16:30:00+05:30",
-  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final (rows returned through 20 Dec 2026)",
+  "pulled": "2026-12-23T16:30:00+05:30",
+  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final (rows returned through 21 Dec 2026)",
   "totals": {
     "query_rows": 0,
     "query_impressions": 0,
@@ -15,17 +15,17 @@
     "clicks": 0,
     "property_impressions": 0,
     "property_position": null,
-    "note": "The property-level aggregation returned ZERO impressions and zero clicks for every day from 25 Nov to 20 Dec 2026, and the query and page dimensions returned no rows at all. Clicks are zero across the property for a twenty-ninth consecutive week. At this volume nothing here is a trend, and nothing is invented to fill the query read. The crawl picture is improving even though the impression picture is flat: articles/what-is-ipo.html and articles/what-is-sip.html have both been crawled successfully on mobile (17 and 15 Nov 2026) and sit at 'Crawled - currently not indexed', while lessons.html and markets.html are still 'URL is unknown to Google'. The sitemap was resubmitted on 22 Dec 2026 at 16:33 IST and Google downloaded it the same minute, 45 URLs, 0 errors, 0 warnings."
+    "note": "The property-level aggregation returned ZERO impressions and zero clicks for the 28-day window 26 Nov - 23 Dec 2026, and the query and page dimensions returned no rows at all. Clicks are zero across the property for a thirtieth consecutive week. At this volume nothing here is a trend, and nothing is invented to fill the query read. The crawl picture is unchanged this week: articles/what-is-ipo.html and articles/what-is-sip.html still read 'Crawled - currently not indexed' (last crawled 17 and 15 Nov 2026), while articles/nifty-sensex-explained.html still reads 'URL is unknown to Google'. The sitemap was resubmitted on 23 Dec 2026 at 16:30 IST; Search Console records 45 submitted URLs, 0 errors and 0 warnings, last downloaded 22 Dec 2026 at 11:03 UTC."
   },
   "striking_distance": [],
-  "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a twenty-ninth week - and there is not even an impression row to place outside the band. The only demand visible at all remains the longer window (1 Sep - 22 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), filed in fallback_window rather than treated as striking distance.",
+  "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a thirtieth week - and there is not even an impression row to place outside the band. The only demand visible at all remains the longer window (1 Sep - 23 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), filed in fallback_window rather than treated as striking distance. The longer window returned the identical nine rows and the identical 32 impressions as last week, so no query moved.",
   "pages_this_window": [],
   "fallback_window": {
     "start": "2026-09-01",
-    "end": "2026-12-20",
+    "end": "2026-12-23",
     "query_rows": 9,
     "query_impressions": 32,
-    "best_position": 39.0,
+    "best_position": 39,
     "clicks": 0,
     "queries": [
       {
@@ -91,51 +91,41 @@
     "indexed": 0,
     "errors": 0,
     "warnings": 0,
-    "last_submitted": "2026-12-21T16:30:00+05:30",
-    "note": "Resubmitted on 21 Dec 2026 while the property still earns no impressions. Search Console accepted it and downloaded the file at 11:06 UTC the same minute, and its own record shows 45 submitted URLs, 0 errors and 0 warnings. The lastmod of the three refreshed pages is 21 Dec 2026.",
+    "last_submitted": "2026-12-23T16:30:00+05:30",
+    "note": "Resubmitted on 23 Dec 2026 while the property still earns no impressions. Search Console accepted it with 45 submitted URLs, 0 errors and 0 warnings; the record still shows the previous download at 22 Dec 2026 11:03 UTC, so the new submission had not yet been fetched when this file was written. The lastmod of the three refreshed pages is 23 Dec 2026.",
     "inspections": [
       {
-        "url": "https://indianfminsights.site/",
-        "verdict": "PASS",
-        "coverage": "Submitted and indexed",
-        "last_crawl": "2026-12-21T10:36:40Z",
-        "note": "Crawled today, a few hours before this run. robots.txt allowed, indexing allowed, fetch successful."
+        "url": "https://indianfminsights.site/articles/what-is-ipo.html",
+        "verdict": "NEUTRAL",
+        "coverage": "Crawled - currently not indexed",
+        "last_crawl": "2026-11-17T11:52:13Z",
+        "note": "Priority lesson page, inspected again this week. robots.txt allowed, indexing allowed, fetch successful, canonical self - Google has crawled it and is declining to select it, which at 32 impressions across eleven weeks is a demand problem, not a technical one."
       },
       {
-        "url": "https://indianfminsights.site/markets.html",
+        "url": "https://indianfminsights.site/articles/what-is-sip.html",
         "verdict": "NEUTRAL",
-        "coverage": "Discovered - currently not indexed",
-        "last_crawl": null,
-        "note": "Two inspections of this URL in the same run returned 'URL is unknown to Google' and 'Discovered - currently not indexed'. Either reading means the same thing for the brief: the page the brief lives on is not in the index, so no market figure on it can rank yet. Nothing on the page blocks indexing (robots.txt allows all, no noindex, canonical self-referencing), so the lever is internal links and crawl budget, not a fix."
+        "coverage": "Crawled - currently not indexed",
+        "last_crawl": "2026-11-15T00:42:50Z",
+        "note": "The site's own explanation of a SIP, and the page that should answer the two 'monthly sip' queries in the long window. Crawled and eligible, still not selected."
       },
       {
         "url": "https://indianfminsights.site/articles/nifty-sensex-explained.html",
         "verdict": "NEUTRAL",
         "coverage": "URL is unknown to Google",
         "last_crawl": null,
-        "note": "A priority lesson page - the one that explains the two numbers the brief quotes every day - and Google has no record of it at all, although it has been in sitemap.xml since the sitemap was submitted. This is the clearest crawl-budget signal of the week: 45 URLs are submitted and Google has fetched the homepage and one article."
+        "note": "A priority lesson page - the one that explains the two numbers the brief quotes every day - and Google still has no record of it at all, although it has been in sitemap.xml since the sitemap was first submitted. Unchanged for a third consecutive week: the clearest crawl-budget signal."
       }
     ]
   },
   "ga": {
     "state": "no property",
-    "checked": "2026-12-21",
-    "note": "The Analytics connector returned an empty account list again on 21 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Provisioning a GA4 property is Swati's call, not a run's."
+    "checked": "2026-12-23",
+    "note": "The Analytics connector returned an empty account list again on 23 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Provisioning a GA4 property is Swati's call, not a run's."
   },
   "index_state": {
-    "checked": "2026-12-22T16:30:00+05:30",
+    "checked": "2026-12-23T16:30:00+05:30",
     "source": "Search Console URL Inspection API",
     "pages": [
-      {
-        "url": "https://indianfminsights.site/lessons.html",
-        "coverage": "URL is unknown to Google",
-        "last_crawl": null
-      },
-      {
-        "url": "https://indianfminsights.site/markets.html",
-        "coverage": "URL is unknown to Google",
-        "last_crawl": null
-      },
       {
         "url": "https://indianfminsights.site/articles/what-is-ipo.html",
         "coverage": "Crawled - currently not indexed",
@@ -149,12 +139,17 @@
         "last_crawl": "2026-11-15T00:42:50Z",
         "robots": "ALLOWED",
         "canonical": "self"
+      },
+      {
+        "url": "https://indianfminsights.site/articles/nifty-sensex-explained.html",
+        "coverage": "URL is unknown to Google",
+        "last_crawl": null
       }
     ],
-    "note": "Priority lesson pages were inspected as the brief requires while the property still earns no impressions. Both crawled lesson pages are eligible and self-canonical; they are simply not being selected yet, which at 32 impressions across eleven weeks is a demand problem, not a technical one."
+    "note": "Three priority lesson pages inspected as the brief requires while the property still earns no impressions. Nothing on any of them blocks indexing; two are crawled and not selected, one has never been fetched. The lever remains internal links and crawl budget, not a fix."
   },
   "analytics": {
     "status": "unavailable",
-    "note": "The Google Analytics connector is authorised but returned no accounts and no properties for this user, and a property listing without an account filter is rejected by the API, so no traffic figures were read this run. The site's own page counter is still the GoatCounter snippet on index.html with the placeholder YOURCODE.goatcounter.com, so there is no working client-side counter either. Neither gap blocks the brief."
+    "note": "The Google Analytics connector is authorised but returned no accounts and no properties for this user on 23 Dec 2026, so no traffic figures were read this run. The site's own page counter is still the GoatCounter snippet on index.html with the placeholder YOURCODE.goatcounter.com, so there is no working client-side counter either. Neither gap blocks the brief."
   }
 }
