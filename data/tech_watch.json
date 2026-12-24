@@ -1,16 +1,16 @@
 {
   "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "gsc_loop": {
     "property": "https://indianfminsights.site/",
     "first_rows_date": "2026-11-03",
     "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-    "note": "Pull on 23 Dec 2026 (window 26 Nov - 23 Dec): ZERO query rows, ZERO page rows, ZERO impressions, zero clicks, and an empty striking-distance list for a thirtieth consecutive week. Sitemap resubmitted on 23 Dec 2026 and accepted (45 URLs, 0 errors, 0 warnings). Inspection on 23 Dec 2026: articles/what-is-ipo.html and articles/what-is-sip.html both still 'Crawled - currently not indexed' (unchanged last-crawl dates of 17 and 15 Nov), and articles/nifty-sensex-explained.html still 'URL is unknown to Google'. Nothing blocks indexing, so the constraint is crawl budget and internal links."
+    "note": "Pull on 24 Dec 2026 (window 27 Nov - 24 Dec): ZERO query rows, ZERO page rows, ZERO impressions, zero clicks, and an empty striking-distance list for a thirty-first consecutive week. Sitemap resubmitted on 24 Dec 2026 and accepted (45 URLs, 0 errors, 0 warnings). Inspection on 24 Dec 2026: articles/what-is-ipo.html and articles/what-is-sip.html both still 'Crawled - currently not indexed' (unchanged last-crawl dates of 17 and 15 Nov), and articles/nifty-sensex-explained.html still 'URL is unknown to Google'. Nothing blocks indexing, so the constraint is crawl budget and internal links."
   },
   "ga4": {
     "state": "no property",
-    "checked": "2026-12-23",
-    "note": "The Analytics connector returned an empty account list again on 23 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
+    "checked": "2026-12-24",
+    "note": "The Analytics connector returned an empty account list again on 24 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
   },
   "defects_found": [
     {
@@ -341,6 +341,11 @@
       "date": "2026-12-23",
       "what": "Site Market Brief refresh - Wednesday trading day, this session's own close",
       "detail": "Calendar gate exit 0. Five figures each verified twice on the 23 Dec date: Nifty 50 25,526.00 and Sensex 82,965.33 from Moneycontrol, Zee Business, FinMinutes, Times Now Navbharat and RTTNews (CNBC-TV18's 83,126/25,579, NDTV Profit's 82,874.19/25,455.90 and Investing.com's -0.02% Nifty are recorded as outliers and not used); the rupee from the RBI current-rates table and NSE's reference-rate statistics table, both 92.9061; bullion from IBJA's 23 Dec AM benchmark carried by Moneycontrol and mpbreakingnews (1,23,685 and 1,43,179), corroborated by Dainik Bhaskar's +44/-501 day-on-day change. Sector percentages published only where two reports agreed. GSC: zero query rows, zero page rows, zero impressions, zero clicks, empty striking-distance list for a thirtieth week; sitemap resubmitted; three priority lesson pages inspected. GA: still no property. site_check.py PASS before commit."
+    },
+    {
+      "date": "2026-12-24",
+      "what": "Site Market Brief refresh - Thursday trading day, this session's own close",
+      "detail": "Calendar gate exit 0 (trading_day.py: 2026-12-24 Thursday). Five figures each verified twice on the 24 Dec date: Nifty 50 25,280.40 (-245.60, -0.96%) and Sensex 82,179.20 (-786.13, -0.95%) from Moneycontrol Taking Stock and its closing live blog, Business Standard, PTI via Telegraph India, The Hindu BusinessLine's closing bell, Newspim, researchandinvest and Angel One - Upstox/Trendlyne's 25,263 / 82,123.37 (closing-auction snapshot), 5paisa's mismatched change, companystockprice.com's wrong previous close, mins.news and Hubo News's 82,141.19 and BusinessLine's early 82,185.83 are recorded in the Sources panel and not used. Rupee 92.8311 from the RBI current-rates table (as at 1.00pm of December 24, 2026, FBIL) and NSE's RBI reference-rate statistics table for trade date 24-Dec-2026. Bullion from IBJA's 24 Dec AM benchmark carried by ibjarates.com, The Economic Times' IBJA table, India Monitor, News2Wealth and LetsInvest: 24K gold 1,25,720 per 10 g (+2,035 vs the 23 Dec AM fixing of 1,23,685) and 999 silver 1,47,826 per kg (+4,647 vs 1,43,179). Sector percentages published only where two reports agreed (Nifty IT -2.38%, FMCG -2.09%, Realty -1.94%, Auto -1.63%, Bank -0.02%); no sector closing level published. Crude and Treasury-yield levels dropped because the reports differed. GSC: zero query rows, zero page rows, zero impressions, zero clicks, empty striking-distance list for a thirty-first week; sitemap resubmitted and accepted (45 URLs, 0 errors); three priority lesson pages inspected, all unchanged; the 1 Sep - 24 Dec window returned the same 9 queries and 32 impressions. GA: still no property. site_check.py PASS before commit."
     }
   ],
   "site_brief_log": [
@@ -511,6 +516,14 @@
       "figures": "Nifty 50 25,526.00 (+60.80, +0.24%) / Sensex 82,965.33 (+133.77, +0.16%) / USD-INR RBI-FBIL reference rate 92.9061 (+0.2556, +0.28%) / gold 24K 1,23,685 per 10 g (+146, +0.12%) / silver 999 1,43,179 per kg (-2,021, -1.39%) - each verified twice against sources carrying the 23 Dec 2026 date",
       "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, plus the inline ifm-snapshot JSON on all 46 snapshot-bearing pages, data/seo-weekly.json, data/tech_watch.json",
       "note": "Trading day, so the page carries this session's own close. Every figure was checked against two independent sources on the 23 Dec date: the two index closes from Moneycontrol, Zee Business, FinMinutes, Times Now Navbharat and RTTNews (three disagreeing readings are recorded in the Sources panel rather than used); the rupee from the RBI current-rates table and NSE's RBI reference-rate statistics table, both 92.9061; bullion from IBJA's 12:00 IST benchmark as carried by Moneycontrol and mpbreakingnews and corroborated by Dainik Bhaskar's day-on-day change. Brent was not published because the reports split on the level; only the direction is recorded. GSC filed the thirtieth empty week, the sitemap was resubmitted, three priority lesson pages were inspected, and GA still returns no property."
+    },
+    {
+      "date": "2026-12-24",
+      "session": "2026-12-24",
+      "gate": "trading_day.py exit 0 - Thursday 24 Dec 2026 is a trading day, so this is the session's own close",
+      "figures": "Nifty 50 25,280.40 (-245.60, -0.96%) / Sensex 82,179.20 (-786.13, -0.95%) / USD-INR RBI-FBIL reference rate 92.8311 (-0.0750, -0.08%) / gold 24K 1,25,720 per 10 g (+2,035, +1.65%) / silver 999 1,47,826 per kg (+4,647, +3.25%) - each verified twice against sources carrying the 24 Dec 2026 date",
+      "files": "index.html, markets.html, news.html, data/market.json, feed.xml, sitemap.xml, plus the inline ifm-snapshot JSON on all 46 snapshot-bearing pages, data/seo-weekly.json, data/tech_watch.json",
+      "note": "Trading day, so the page carries this session's own close. Every figure was checked against two independent sources on the 24 Dec date; disagreeing index readings are recorded in the Sources panel rather than used, and the crude-oil and Treasury-yield levels were dropped because the reports differed. The market is shut on Friday 25 Dec for Christmas; next session Monday 28 Dec 2026. tools/site_check.py PASS before commit. Search Console: zero impressions in 28 days, empty striking-distance list, sitemap resubmitted. GA: still no property."
     }
   ],
   "entries": [
