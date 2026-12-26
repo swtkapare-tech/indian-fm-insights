@@ -1,11 +1,11 @@
 {
  "property": "https://indianfminsights.site/",
  "window": {
-  "start": "2026-11-28",
-  "end": "2026-12-25",
+  "start": "2026-11-29",
+  "end": "2026-12-26",
   "days": 28
  },
- "pulled": "2026-12-25T16:30:00+05:30",
+ "pulled": "2026-12-26T16:30:00+05:30",
  "source": "Google Search Console, searchAnalytics by query, by page and by property, search_type web, data_state final",
  "totals": {
   "query_rows": 0,
@@ -15,14 +15,14 @@
   "clicks": 0,
   "property_impressions": 0,
   "property_position": null,
-  "note": "The property-level aggregation returned ZERO impressions and zero clicks for the 28-day window 28 Nov - 25 Dec 2026, and the query and page dimensions returned no rows at all. Clicks are zero across the property for a thirty-second consecutive week. At this volume nothing here is a trend, and nothing is invented to fill the query read. The crawl picture is unchanged this week: articles/what-is-ipo.html and articles/what-is-sip.html still read 'Crawled - currently not indexed' (last crawled 17 and 15 Nov 2026), while articles/nifty-sensex-explained.html still reads 'URL is unknown to Google'. The sitemap was resubmitted on 25 Dec 2026 at 16:36 IST; Search Console records 45 submitted URLs, 0 errors and 0 warnings, and shows the sitemap downloaded on 25 Dec 2026 at 11:06 UTC."
+  "note": "The property-level aggregation returned ZERO impressions and zero clicks for the 28-day window 29 Nov - 26 Dec 2026, and the query and page dimensions returned no rows at all. Clicks are zero across the property for a thirty-third consecutive week. At this volume nothing here is a trend, and nothing is invented to fill the query read. The crawl picture is unchanged this week: articles/what-is-ipo.html and articles/what-is-sip.html still read 'Crawled - currently not indexed' (last crawled 17 and 15 Nov 2026), while articles/nifty-sensex-explained.html still reads 'URL is unknown to Google'. The sitemap was resubmitted on 26 Dec 2026 at 16:33 IST and Search Console accepted it; the record shows 45 submitted URLs, 0 errors, 0 warnings, pending re-processing, last downloaded 25 Dec 2026 at 11:06 UTC."
  },
  "striking_distance": [],
- "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a thirty-second week - and there is not even an impression row to place outside the band. The only demand visible at all remains the longer window (1 Sep - 25 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), filed in fallback_window rather than treated as striking distance. The longer window returned the identical nine rows and the identical 32 impressions as last week, so no query moved.",
+ "striking_distance_note": "No QUERY and no PAGE sits in the 5-20 striking-distance band this week, so the filed list is empty for a thirty-third week - and there is not even an impression row to place outside the band. The only demand visible at all remains the longer window (1 Sep - 26 Dec 2026: 9 query rows, 32 impressions, best position 39.0 for 'ipo in share market', zero clicks), filed in fallback_window rather than treated as striking distance. The longer window returned the identical nine rows and the identical 32 impressions as last week, so no query moved.",
  "pages_this_window": [],
  "fallback_window": {
   "start": "2026-09-01",
-  "end": "2026-12-25",
+  "end": "2026-12-26",
   "query_rows": 9,
   "query_impressions": 32,
   "best_position": 39,
@@ -91,15 +91,15 @@
   "indexed": 0,
   "errors": 0,
   "warnings": 0,
-  "last_submitted": "2026-12-25T16:30:00+05:30",
-  "note": "Resubmitted on 25 Dec 2026 while the property still earns no impressions. Search Console accepted it with 45 submitted URLs, 0 errors and 0 warnings, and its record now shows the sitemap downloaded on 25 Dec 2026 at 11:06 UTC. The lastmod of the three refreshed pages stays 24 Dec 2026 - the published session date - because 25 December is a market holiday and no new session was published; sitemap.xml is therefore unchanged by design on a carry day.",
+  "last_submitted": "2026-12-26T16:33:00+05:30",
+  "note": "Resubmitted on 26 Dec 2026 while the property still earns no impressions. Search Console accepted it and its record shows 45 submitted URLs, 0 errors and 0 warnings, with the sitemap pending re-processing; the last download on record is still 25 Dec 2026 at 11:06 UTC. The lastmod of the three refreshed pages stays 24 Dec 2026 - the published session date - because 26 December is a weekend day with no new session published; sitemap.xml is therefore unchanged by design on a carry day.",
   "inspections": [
    {
     "url": "https://indianfminsights.site/articles/what-is-ipo.html",
     "verdict": "NEUTRAL",
     "coverage": "Crawled - currently not indexed",
     "last_crawl": "2026-11-17T11:52:13Z",
-    "note": "Priority lesson page, inspected again on 25 Dec 2026. robots.txt allowed, indexing allowed, fetch successful, canonical self - Google has crawled it and is declining to select it, which at 32 impressions across eleven weeks is a demand problem, not a technical one."
+    "note": "Priority lesson page, inspected again on 26 Dec 2026. robots.txt allowed, indexing allowed, fetch successful, canonical self - Google has crawled it and is declining to select it, which at 32 impressions across twelve weeks is a demand problem, not a technical one. State unchanged."
    },
    {
     "url": "https://indianfminsights.site/articles/what-is-sip.html",
@@ -113,17 +113,17 @@
     "verdict": "NEUTRAL",
     "coverage": "URL is unknown to Google",
     "last_crawl": null,
-    "note": "A priority lesson page - the one that explains the two numbers the brief quotes every day - and Google still has no record of it at all, although it has been in sitemap.xml since the sitemap was first submitted. Unchanged for a fourth consecutive week: the clearest crawl-budget signal."
+    "note": "A priority lesson page - the one that explains the two numbers the brief quotes every day - and Google still has no record of it at all, although it has been in sitemap.xml since the sitemap was first submitted. Unchanged for a fifth consecutive week: the clearest crawl-budget signal."
    }
   ]
  },
  "ga": {
   "state": "no property",
-  "checked": "2026-12-25",
-  "note": "The Analytics connector returned an empty account list again on 25 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Provisioning a GA4 property is Swati's call, not a run's."
+  "checked": "2026-12-26",
+  "note": "The Analytics connector returned an empty account list again on 26 Dec 2026 (no account, no property). Sessions stay unmeasurable and are never estimated. Provisioning a GA4 property is Swati's call, not a run's."
  },
  "index_state": {
-  "checked": "2026-12-25T16:30:00+05:30",
+  "checked": "2026-12-26T16:30:00+05:30",
   "source": "Search Console URL Inspection API",
   "pages": [
    {
@@ -146,10 +146,10 @@
     "last_crawl": null
    }
   ],
-  "note": "Three priority lesson pages inspected on 25 Dec 2026 as the brief requires while the property still earns no impressions. Nothing on any of them blocks indexing; two are crawled and not selected, one has never been fetched. The lever remains internal links and crawl budget, not a fix. All three states are unchanged from last week."
+  "note": "Three priority lesson pages inspected on 26 Dec 2026 as the brief requires while the property still earns no impressions. Nothing on any of them blocks indexing; two are crawled and not selected, one has never been fetched. The lever remains internal links and crawl budget, not a fix. All three states are unchanged from last week."
  },
  "analytics": {
   "status": "unavailable",
-  "note": "The Google Analytics connector is authorised but returned no accounts and no properties for this user on 25 Dec 2026, so no traffic figures were read this run. The site's own page counter is still the GoatCounter snippet on index.html with the placeholder YOURCODE.goatcounter.com, so there is no working client-side counter either. Neither gap blocks the brief."
+  "note": "The Google Analytics connector is authorised but returned no accounts and no properties for this user on 26 Dec 2026, so no traffic figures were read this run. The site's own page counter is still the GoatCounter snippet on index.html with the placeholder YOURCODE.goatcounter.com, so there is no working client-side counter either. Neither gap blocks the brief."
  }
 }
