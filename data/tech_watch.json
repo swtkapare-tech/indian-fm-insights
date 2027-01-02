@@ -1,18 +1,18 @@
 {
  "_readme": "THE CONTINUOUS-IMPROVEMENT LEDGER for indianfminsights.site. One entry per check, defect or change made to the site. A run that changes the site must add a line here; if this file has no entry for a date, the site was not worked on that day. Never record a credential here - name a tool or a file, never a token.",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "gsc_loop": {
   "property": "https://indianfminsights.site/",
   "first_rows_date": "2026-11-03",
   "state": "ON - Search Console is returning query rows since 3 Nov 2026, so the demand read is no longer empty",
-  "note": "Pull on 1 Jan 2027 (window 5 Dec 2026 - 1 Jan 2027): ZERO query rows, ONE page row - the homepage with 1 impression at position 1.0 on 28 Dec 2026 (query anonymised, 0 clicks). That is the same single impression as last week; no new impression has arrived. The striking-distance list is still empty (39th week): the only row is at position 1, outside the 5-20 band. Sitemap resubmitted on 1 Jan 2027 at 16:34 IST and accepted (45 URLs, 0 errors, 0 warnings, last downloaded 31 Dec 2026 11:02 UTC, isPending). Inspection on 1 Jan 2027: articles/what-is-ipo.html and articles/what-is-sip.html both still 'Crawled - currently not indexed' (unchanged last-crawl dates of 17 and 15 Nov), and articles/nifty-sensex-explained.html still 'URL is unknown to Google'.",
+  "note": "Pull on 2 Jan 2027 (window 6 Dec 2026 - 2 Jan 2027): ZERO query rows, ONE page row - the homepage with 1 impression at position 1.0 on 28 Dec 2026 (query anonymised, 0 clicks). That is the same single impression as last week; no new impression has arrived. The striking-distance list is still empty (40th week): the only row is at position 1, outside the 5-20 band. Sitemap resubmitted on 2 Jan 2027 at 16:34 IST and accepted (45 URLs, 0 errors, 0 warnings, last downloaded 1 Jan 2027 11:04 UTC). Inspection on 2 Jan 2027: articles/what-is-ipo.html and articles/what-is-sip.html both still 'Crawled - currently not indexed' (unchanged last-crawl dates of 17 and 15 Nov), and articles/nifty-sensex-explained.html still 'URL is unknown to Google'.",
   "first_impression_date": "2026-12-28",
   "first_impression_note": "FIRST IMPRESSION ON RECORD: the homepage returned 1 impression at position 1.0 on 28 Dec 2026 (query anonymised, 0 clicks) in the 28-day window 5 Dec 2026 - 1 Jan 2027. No query row exists, so the query-level demand read is still empty."
  },
  "ga4": {
   "state": "no property",
-  "checked": "2027-01-01",
-  "note": "The Analytics connector returned an empty account list again on 1 Jan 2027 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
+  "checked": "2027-01-02",
+  "note": "The Analytics connector returned an empty account list again on 2 Jan 2027 (no account, no property). Sessions stay unmeasurable and are never estimated; provisioning a GA4 property is Swati's call, not a run's."
  },
  "defects_found": [
   {
@@ -133,6 +133,14 @@
    "root_cause": "Every renderer assumed all five quotes exist. The drop path had been written into the rule and into the Sources panel wording but never into the code that draws the numbers.",
    "fix": "tools/site_update.py now renders a withheld quote as 'not published', skips it from the news snapshot table, and states in that block's note that the figure was withheld because two independent readings did not agree. The cards band, glance table, sidebar card, lead strip and the bullion table all say it. site_check.py still passes and warns on the missing fifth quote, which is the signal that a figure was dropped rather than lost.",
    "status": "fixed - verified on today's build, where the rupee is withheld and every other figure is published"
+  },
+  {
+   "date": "2027-01-02",
+   "id": "D-0102a",
+   "what": "The news page's newest story card was 18 Dec 2026 - 15 days old on 2 Jan 2027 - so tools/site_check.py failed the run ('the newest story card is 15 days old (limit 14)'). Separately, the checker's own date regexes were hard-coded to 2026, so a 2027-dated card could never have satisfied the age guard.",
+   "root_cause": "The year rolled over inside a checker whose DATE_RE and card-date patterns spelled out '2026', and nothing had refreshed the news cards since 18 Dec.",
+   "fix": "Three verified 1 Jan 2027 story cards added (markets close, IBJA bullion, RBI/FBIL rupee; 34 -> 37 stories, count element updated) and site_check.py's DATE_RE and card-age regex now accept 2026 or 2027 and build datetime.date from the captured year. site_check.py PASS.",
+   "status": "fixed, guarded"
   }
  ],
  "open_items": [
@@ -227,6 +235,11 @@
    "date": "2026-12-14",
    "what": "Two pages reached 'Submitted and indexed'. The 14 Dec inspection of xirr-vs-cagr and why-gold-prices-move returned coverageState 'Submitted and indexed', verdict PASS, last crawled 31 Oct - the first PASS verdicts this site has recorded, after weeks of 'Crawled - currently not indexed'.",
    "why": "It changes what the demand read means. Until now every impression was landing on pages Google had declined to index, so there was nothing to rank. Two indexed pages with an impression each is the first measurable base the striking-distance loop can ever grow from."
+  },
+  {
+   "date": "2027-01-02",
+   "what": "tools/site_check.py made year-agnostic: DATE_RE and the news-card age regex now match 2026 or 2027 and parse the captured year, and the news page was refreshed with three verified 1 Jan 2027 story cards (34 -> 37).",
+   "why": "A guard that only knows one calendar year stops guarding on 1 January - the same class of failure as a stale dated string. The news page had drifted 15 days against its own 14-day limit."
   }
  ],
  "daily_log": [
@@ -388,6 +401,11 @@
    "date": "2027-01-01",
    "what": "Site Market Brief refresh - trading day, Friday 1 January 2027 close published",
    "detail": "Calendar gate exit 0 (trading_day.py: 2027-01-01 Friday, trading day). The page carries the 1 January 2027 close on the homepage lead and glance, the markets heading, kicker, brief, movers and sources, the news snapshot, the feed entry and all 46 snapshot-bearing pages. All five figures verified against two independent sources carrying the 1 Jan 2027 date: Nifty 50 25,275.50 (-34.40, -0.14%) and Sensex 82,154.55 (-94.64, -0.12%) from News18, Business Standard, The Hindu BusinessLine, Reuters via Business Recorder, ScanX, ChiniMandi, Upstox and ResearchAndInvest; rupee 93.6409 from NSE's FBIL reference-rate statistics table for 01-Jan-2027, NSE's currency quote page, Moneycontrol and IBRLive's RBI reference-rate panel; gold 24K 1,23,675 per 10 g and silver 999 1,47,850 per kg from IBJA's own rate board, Rozbhav, Bhavflow, Plenitude, TrackLivePrice and RevAnalytic. Sector closing levels each carried by two or more of News18, ScanX and ResearchAndInvest; India VIX dropped (reports split 13.33 vs 13.28) and the Nifty IT closing level not published (one source). SEO housekeeping: Search Console 28-day window 5 Dec 2026 - 1 Jan 2027 returned zero query rows and one page row (homepage, 1 impression at position 1.0 on 28 Dec 2026, query anonymised, zero clicks) - the same single impression as last week; striking-distance list empty for a 39th week; sitemap resubmitted 1 Jan 2027 16:34 IST and accepted (45 URLs, 0 errors, 0 warnings, isPending); three priority lesson pages inspected, all unchanged. Google Analytics still returns no account and no property. tools/site_check.py PASS before commit. Next session Monday 4 January 2027."
+  },
+  {
+   "date": "2027-01-02",
+   "what": "Site Market Brief refresh - weekend, no close today; Friday 1 January 2027 close carried and labelled",
+   "detail": "Calendar gate exit 3 (trading_day.py: 2027-01-02 Saturday, weekend). No session today, so the page carries the last session's verified close - Friday 1 January 2027 - labelled with that date on the homepage lead, glance, cards, markets heading, kicker, brief, movers, bullion and sources, the news snapshot, the feed entry and all 46 snapshot-bearing pages. All five figures re-verified on 2 Jan 2027 against two independent sources each carrying the 1 Jan date: Nifty 50 25,275.50 (-34.40, -0.14%) and Sensex 82,154.55 (-94.64, -0.12%) from NSE's end-of-day index file ind_close_all_01012027.csv and The Hindu BusinessLine, corroborated by Business Standard, Moneycontrol, Sharekhan, Marketcalls, Upstox and BS Invest; rupee 93.6409 from the RBI current-rates table (FBIL, 1.00pm of January 1, 2027) and NSE's FBIL reference-rate statistics table for 01-Jan-2027, plus MSEI; gold 24K 1,23,675 per 10 g and silver 999 1,47,850 per kg from IBJA's own rate board (01/01/2027 AM row), LetsInvest, Bhavflow, HinduTone, cbonds and IndiaInData. Three new 1 Jan 2027 news cards added (34 -> 37 stories); site_check.py regexes made year-agnostic. SEO housekeeping: Search Console 28-day window 6 Dec 2026 - 2 Jan 2027 returned zero query rows and one page row (homepage, 1 impression at position 1.0 on 28 Dec 2026, query anonymised, zero clicks) - the same single impression as last week; striking-distance list empty for a fortieth week; sitemap resubmitted and accepted (45 URLs, 0 errors, 0 warnings, last downloaded 1 Jan 2027 11:04 UTC); three priority lesson pages inspected (all unchanged); GA still returns no property. tools/site_check.py PASS before commit."
   }
  ],
  "site_brief_log": [
@@ -630,6 +648,14 @@
    "figures": "Nifty 50 25,275.50 (-34.40, -0.14%) / Sensex 82,154.55 (-94.64, -0.12%) / USD-INR RBI-FBIL reference rate 93.6409 (-0.1249, -0.13%) / gold 24K 1,23,675 per 10 g (-116, -0.09%) / silver 999 1,47,850 per kg (+842, +0.57%) - all 1 January 2027 levels, each confirmed by two independent sources carrying the 1 Jan date",
    "files": "index.html (lead, glance, cards, snapshot), markets.html (head, brief, keypoints, movers, bullion, sidebar, sources), news.html (snapshot), data/market.json, feed.xml, sitemap.xml (lastmod -> 2027-01-01 on the three refreshed pages), plus the inline ifm-snapshot JSON on all 46 snapshot-bearing pages, data/seo-weekly.json, data/tech_watch.json",
    "note": "Trading day, so the page carries the 1 January 2027 close. Nifty 50 25,275.50 (-34.40, -0.14%) and Sensex 82,154.55 (-94.64, -0.12%) from News18, Business Standard, The Hindu BusinessLine, Reuters via Business Recorder, ScanX, ChiniMandi, Upstox and ResearchAndInvest. Rupee 93.6409 from NSE's FBIL reference-rate statistics table for 01-Jan-2027, NSE's currency quote page, Moneycontrol's currency table and IBRLive's RBI reference-rate panel (reference date 01 Jan 2027); previous session 93.7658. Bullion from IBJA's own rate board (1 Jan AM column: 999 gold 1,23,675, silver 999 1,47,850) and Rozbhav, Bhavflow, Plenitude, TrackLivePrice and RevAnalytic; previous AM fixing 1,23,791 and 1,47,008. Sector closes (Nifty Auto 28,273.25 +0.51%, Nifty FMCG 47,397.25 +0.40%, Nifty Private Bank 31,374.75 +0.14%, Nifty Realty 925.50 -0.97%, Nifty PSU Bank 9,036.30 -0.96%, Nifty Metal 11,207.75 -0.80%, Nifty Bank 62,838.00 -0.19%) each carried by two or more of News18, ScanX and ResearchAndInvest; Nifty IT -0.65% from News18 and ResearchAndInvest (its closing level came from one source only, so the level is not published), and India VIX was dropped because the three reports disagreed (13.33 vs 13.28). Two delayed-feed pages (PrepZen, CompanyStockPrice) still showed the previous session with a positive change and were not used. tools/site_check.py PASS before commit. Next session Monday 4 January 2027. Search Console: same single impression (homepage, 1 impression, position 1.0, 28 Dec 2026, query anonymised), striking-distance list still empty (39th week), sitemap resubmitted and accepted, three lesson pages inspected and unchanged. GA: still no property."
+  },
+  {
+   "date": "2027-01-02",
+   "session": "2027-01-01",
+   "gate": "trading_day.py exit 3 - Saturday 2 January 2027 is a weekend day, so there is no close today and the page carries the last session's verified close (Friday 1 January 2027), labelled with that date",
+   "figures": "Nifty 50 25,275.50 (-34.40, -0.14%) / Sensex 82,154.55 (-94.64, -0.12%) / USD-INR RBI-FBIL reference rate 93.6409 (-0.1249, -0.13%) / gold 24K 1,23,675 per 10 g (-116, -0.09%) / silver 999 1,47,850 per kg (+842, +0.57%) - all 1 January 2027 levels, each re-verified on 2 January 2027 against two independent sources carrying the 1 Jan date",
+   "files": "index.html (lead, glance, cards, snapshot), markets.html (head, brief, keypoints, movers, bullion, sidebar, sources), news.html (snapshot + three new 1 Jan story cards, 34 -> 37), data/market.json, feed.xml, plus the inline ifm-snapshot JSON on all 46 snapshot-bearing pages, data/seo-weekly.json, data/tech_watch.json, tools/site_check.py (year-rollover regex fix). sitemap.xml unchanged by design: its lastmod dates come from the session date, 2027-01-01.",
+   "note": "Weekend carry, and the page says so on its face. Nifty 50 25,275.50 and Sensex 82,154.55 from NSE's own end-of-day index file for 01-01-2027 (ind_close_all_01012027.csv) and The Hindu BusinessLine's 1 Jan 2027 report, corroborated by Business Standard, Moneycontrol, Sharekhan, Marketcalls, Upstox and BS Invest. Rupee 93.6409 from the RBI current-rates table (as at 1.00pm of January 1, 2027, source FBIL) and NSE's FBIL reference-rate statistics table for 01-Jan-2027, plus the MSEI archive. Bullion from IBJA's own rate board (01/01/2027 AM row: 999 gold 123675, silver 999 147850), LetsInvest, Bhavflow, HinduTone, cbonds and IndiaInData. Nothing dropped this run; every one of the five cleared the two-source rule. tools/site_check.py PASS before commit. Next session Monday 4 January 2027. Search Console: one impression (homepage, position 1.0, 28 Dec 2026, query anonymised), striking-distance list still empty for a fortieth week, sitemap resubmitted and accepted. GA: still no property."
   }
  ],
  "entries": [
@@ -743,6 +769,12 @@
    "id": "BRIEF-2027-01-01",
    "what": "16:30 site market brief published from one payload for the Friday 1 Jan 2027 close: Nifty 50 25,275.50 (-34.40, -0.14%), Sensex 82,154.55 (-94.64, -0.12%), RBI/FBIL reference rate 93.6409 (-0.1249, -0.13%), IBJA AM gold 1,23,675 per 10 g (-116, -0.09%) and silver 1,47,850 per kg (+842, +0.57%), each confirmed by two independent 1 Jan sources. Written through tools/site_update.py to every file the site reads, including the embedded ifm-snapshot JSON on all 46 snapshot-bearing pages and the sitemap lastmod; site_check.py PASS before the commit.",
    "why": "The calendar gate says Friday 1 January 2027 is a trading day, so the page carries this session's own close - the first session of 2027. The day's shape is a marginal fall after an early recovery faded: Nifty Auto (+0.51%) and Nifty FMCG (+0.40%) held up on December sales updates and defensive buying, while Realty (-0.97%), PSU Bank (-0.96%), Metal (-0.80%) and IT (-0.65%) slipped as crude oil stayed elevated, the dollar strengthened and US bond yields held high. India VIX and the Nifty IT closing level were dropped where sources split. No stock, fund, target or return is named."
+  },
+  {
+   "date": "2027-01-02",
+   "id": "BRIEF-2027-01-02",
+   "what": "16:30 site market brief refreshed from one payload on a weekend day: no close today, so the page carries Friday 1 January 2027's verified close - Nifty 50 25,275.50, Sensex 82,154.55, RBI/FBIL reference rate 93.6409, IBJA AM gold 1,23,675 per 10 g and silver 1,47,850 per kg - labelled with the 1 Jan date and re-verified against two independent sources each. Written through tools/site_update.py to every file the site reads; three verified 1 Jan news cards added; site_check.py PASS before the commit.",
+   "why": "trading_day.py exit 3: Saturday 2 January 2027 is a weekend day, so there is no close to report and a stale level must never be presented as today's. The page says on its face that the levels are Friday's. No stock, fund, target or return is named; education, not advice."
   }
  ]
 }

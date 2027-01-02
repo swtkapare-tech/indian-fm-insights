@@ -24,7 +24,7 @@ import json, os, re, sys, datetime, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = ["index.html", "markets.html", "news.html"]
 SNAPSHOT_RE = re.compile(r'<script type="application/json" id="ifm-snapshot">(.*?)</script>', re.S)
-DATE_RE = re.compile(r'\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+2026\b')
+DATE_RE = re.compile(r'\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+(2026|2027)\b')
 MONTHS = dict(Jan=1, Feb=2, Mar=3, Apr=4, May=5, Jun=6, Jul=7, Aug=8, Sep=9, Oct=10, Nov=11, Dec=12)
 
 # How old a news card may be before the page counts as stale. The page is a
@@ -135,8 +135,8 @@ def main():
         if page == "news.html":
             # news cards are deliberately historical; they are aged separately
             body = re.sub(r'<a class="card.*?</a>', "", body, flags=re.S)
-        for d, mon in DATE_RE.findall(body):
-            got = datetime.date(2026, MONTHS[mon], int(d))
+        for d, mon, yr in DATE_RE.findall(body):
+            got = datetime.date(int(yr), MONTHS[mon], int(d))
             if got < sdate:
                 fail(f"{page}: body copy carries the older date '{d} {mon} 2026' while the published session is {session}")
 
@@ -162,11 +162,11 @@ def main():
 
     # --- 7. staleness of the news cards -------------------------------------
     news = read("news.html")
-    cards = re.findall(r'<div class="meta"><span class="t">[^<]*</span><span>(\d{1,2}) (\w{3}) 2026', news)
+    cards = re.findall(r'<div class="meta"><span class="t">[^<]*</span><span>(\d{1,2}) (\w{3}) (2026|2027)', news)
     if not cards:
         fail("news.html: no dated story cards found")
     else:
-        newest = max(datetime.date(2026, MONTHS[m], int(d)) for d, m in cards if m in MONTHS)
+        newest = max(datetime.date(int(y), MONTHS[m], int(d)) for d, m, y in cards if m in MONTHS)
         card_age = (datetime.date.today() - newest).days
         if card_age > NEWS_MAX_AGE_DAYS:
             fail(f"news.html: the newest story card is {card_age} days old (limit {NEWS_MAX_AGE_DAYS}) - the page is stale")
